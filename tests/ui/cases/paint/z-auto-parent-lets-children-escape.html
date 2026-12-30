@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- Group paint: painting order, clipping and visibility, recorded as the elements at points (.points). Text uses Ahem. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+#p { position: absolute; left: 0; top: 0; width: 100px; height: 100px; background: yellow; } #c { position: absolute; left: 50px; top: 50px; width: 100px; height: 100px; background: red; z-index: 2; } #s { position: absolute; left: 100px; top: 100px; width: 100px; height: 100px; background: blue; z-index: 1; }
+</style>
+</head><body>
+<div id="p"><div id="c"></div></div><div id="s"></div>
+</body></html>

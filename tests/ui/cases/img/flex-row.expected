@@ -1,0 +1,63 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 1064.875
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; width: 300px; margin-bottom: 5px; }\n"
+    "\n"
+  body @ 0 0 400 1059.875
+    "\n"
+    div.f @ 0 0 300 48
+      img [src="picture.png"] @ 0 0 64 48
+      img [src="wide.png"] @ 64 0 24 48
+    "\n"
+    div.f @ 0 53 300 207
+      img [src="picture.png" style="flex-grow: 1"] @ 0 53 276 207
+      img [src="wide.png"] @ 276 53 24 207
+    "\n"
+    div.f [style="width: 70px"] @ 0 265 70 48
+      img [src="picture.png"] @ 0 265 64 48
+      img [src="picture.png"] @ 64 265 64 48
+    "\n"
+    div.f [style="width: 70px"] @ 0 318 70 26.25
+      img [src="picture.png" style="min-width: 0"] @ 0 318 35 26.25
+      img [src="picture.png" style="min-width: 20px"] @ 35 318 35 26.25
+    "\n"
+    div.f [style="width: 70px; align-items: flex-start"] @ 0 349.25 70 37.125
+      img [src="picture.png" style="min-width: 0"] @ 0 349.25 49.5 37.125
+      img [src="picture.png" style="min-width: 0; flex-shrink: 3"] @ 49.5 349.25 20.5 15.375
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 391.375 300 112.5
+      img [src="picture.png" style="flex: 1"] @ 0 391.375 150 112.5
+      img [src="wide.png" style="flex: 1"] @ 150 391.375 150 50
+    "\n"
+    div.f @ 0 508.875 300 75
+      img [src="picture.png" style="flex: 1"] @ 0 508.875 100 75
+      img [src="wide.png" style="flex: 2"] @ 100 508.875 200 75
+    "\n"
+    div.f [style="align-items: center"] @ 0 588.875 300 48
+      img [src="picture.png"] @ 0 588.875 64 48
+      img [src="wide.png"] @ 64 608.875 24 8
+      img [src="leaf.png" style="align-self: flex-end"] @ 88 620.875 16 16
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 641.875 300 100
+      img [src="picture.png" style="width: 100px"] @ 0 641.875 66.671875 50
+      img [src="picture.png" style="height: 100px"] @ 66.671875 641.875 133.328125 100
+      img [src="picture.png" style="width: 50%"] @ 200 641.875 100 75
+    "\n"
+    div.f @ 0 746.875 300 100
+      img [src="picture.png" style="width: 100px"] @ 0 746.875 64 100
+      img [src="wide.png" style="height: 100px"] @ 64 746.875 300 100
+    "\n"
+    div.f [style="width: 100px; align-items: flex-start"] @ 0 851.875 100 48
+      img [src="picture.png" style="width: 100px"] @ 0 851.875 64 48
+      img [src="picture.png" style="width: 100px; min-width: 0"] @ 64 851.875 36 27
+    "\n"
+    div.f [style="width: 100px; align-items: flex-start"] @ 0 904.875 100 100
+      img [src="picture.png" style="height: 100px"] @ 0 904.875 133.328125 100
+      img [src="picture.png" style="height: 100px; min-width: 0"] @ 133.328125 904.875 0 100
+    "\n"
+    div.f @ 0 1009.875 300 50
+      img [src="wide.png"] @ 0 1009.875 24 50
+      div [style="height: 50px; width: 20px"] @ 24 1009.875 20 50
+    "\n\n"

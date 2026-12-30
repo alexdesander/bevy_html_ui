@@ -1,0 +1,76 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | display: block
+  | position: static
+  head
+    | display: none
+    | position: static
+    "\n"
+    style
+      | display: none
+      | position: static
+      "\nhtml { display: inline; }\n.flex { display: flex; }\n.inline-flex { display: inline-flex; }\n.abs { position: absolute; }\n.fixed { position: fixed; display: inline-flex; }\n.ib { display: inline-block; }\n.none { display: none; }\n"
+    "\n"
+  body
+    | display: block
+    | position: static
+    "\n"
+    div.flex
+      | display: flex
+      | position: static
+      span
+        | display: block
+        | position: static
+        "span"
+      span.ib
+        | display: block
+        | position: static
+        "inline-block"
+      span.inline-flex
+        | display: flex
+        | position: static
+        "inline-flex"
+      span.none
+        | display: none
+        | position: static
+        "none"
+      div.flex
+        | display: flex
+        | position: static
+        "flex"
+    "\n"
+    div.inline-flex
+      | display: inline-flex
+      | position: static
+      span
+        | display: block
+        | position: static
+        "span "
+        span
+          | display: inline
+          | position: static
+          "grandchild"
+    "\n"
+    span.abs
+      | display: block
+      | position: absolute
+      "absolute"
+    "\n"
+    span.fixed
+      | display: flex
+      | position: fixed
+      "fixed"
+    "\n"
+    span.ib
+      | display: inline-block
+      | position: static
+      "inline-block"
+    "\n"
+    div.none
+      | display: none
+      | position: static
+      span
+        | display: inline
+        | position: static
+        "child of none"
+    "\n\n"

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 100px; }
+#f > div { height: 10px; padding: 0 6px; border: 2px solid; }
+.w { width: 90px; height: 5px; }
+#a { width: 30px; }
+#b { width: 120px; box-sizing: border-box; }
+#c { overflow: hidden; }
+#d { min-width: 0; width: 100px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"><div class="w"></div></div>
+  <div id="b"><div class="w"></div></div>
+  <div id="c"><div class="w"></div></div>
+  <div id="d"><div class="w"></div></div>
+</div>
+</body></html>

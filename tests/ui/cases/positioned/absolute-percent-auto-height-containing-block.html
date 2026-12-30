@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#cb { position: relative; width: 200px; padding: 10px 20px; border: 3px solid; }
+#flow { height: 80px; }
+#a { position: absolute; top: 10%; left: 10%; width: 50%; height: 50%; }
+#b { position: absolute; bottom: 25%; right: 25%; width: 10%; height: 10%; padding: 5%; margin: 5%; }
+#c { position: absolute; top: 0; height: 100%; min-height: 150%; width: 5px; }
+#in { height: 50%; width: 50%; }
+</style>
+</head><body>
+<div id="cb">
+  <div id="flow"></div>
+  <div id="a"><div id="in"></div></div>
+  <div id="b"></div>
+  <div id="c"></div>
+</div>
+</body></html>

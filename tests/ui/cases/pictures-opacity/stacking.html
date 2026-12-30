@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Opacity makes a stacking context: z-index inside it, above flow content, opacity 0. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; }
+div { width: 60px; height: 40px; }
+.abs, .abs div { position: absolute; }
+#a { left: 10px; top: 10px; opacity: 0.7; background: #fc8; }
+#a1 { left: 20px; top: 10px; z-index: -1; background: #c33; }
+#a2 { left: 30px; top: 20px; z-index: 5; background: #33c; }
+#b { left: 40px; top: 30px; z-index: 1; background: #282; width: 20px; height: 70px; }
+#c { margin: 110px 0 0 10px; background: #a5a; opacity: 0.6; }
+#d { margin: -20px 0 0 30px; background: #5aa; }
+#e { margin: -30px 0 0 110px; opacity: 0.5; background: #060; position: relative; z-index: -1; }
+#f { margin: -30px 0 0 130px; background: #e42; }
+#g { left: 110px; top: 10px; opacity: 0; background: #000; }
+#h { left: 110px; top: 20px; background: #48c; opacity: 0.999; }
+#i { display: flex; position: absolute; left: 110px; top: 70px; height: 30px; width: 80px; background: #ccc; }
+#i > div { width: 40px; height: 30px; }
+#i1 { background: #a00; opacity: 0.5; margin-right: -20px; }
+#i2 { background: #00a; }
+</style>
+</head><body>
+<div class="abs" id="a"><div id="a1"></div><div id="a2"></div></div>
+<div class="abs" id="b"></div>
+<div id="c"></div><div id="d"></div>
+<div id="e"></div><div id="f"></div>
+<div class="abs" id="g"><div id="a1"></div></div>
+<div class="abs" id="h"></div>
+<div id="i"><div id="i1"></div><div id="i2"></div></div>
+</body></html>

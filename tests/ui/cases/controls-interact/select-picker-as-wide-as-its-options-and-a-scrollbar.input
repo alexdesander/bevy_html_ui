@@ -1,0 +1,5 @@
+focus #a
+key Enter
+key Escape
+focus #b
+key Enter

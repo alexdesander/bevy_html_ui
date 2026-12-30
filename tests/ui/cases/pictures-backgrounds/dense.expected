@@ -1,0 +1,81 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 27px; height: 27px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(0deg, #f00, #ff0 10%, #00f) 0px 0px / 9px 8px repeat #eee; border-radius: 0px; }\n#d1 { left: 38px; top: 5px; background: radial-gradient(closest-side at 2% 98%, #fff, #15b, #000) 1px 1px / 10px 9px repeat-x #fed; border-radius: 4px; }\n#d2 { left: 71px; top: 5px; background: linear-gradient(74deg, rgb(0 0 0 / 4%), #0c8 50%, transparent) 2px 2px / 11px 10px space #def; border-radius: 8px; }\n#d3 { left: 104px; top: 5px; background: linear-gradient(111deg, #f00, #ff0 16%, #00f) 3px 3px / 12px 11px round #eee; border-radius: 12px; }\n#d4 { left: 137px; top: 5px; background: radial-gradient(circle at 8% 92%, #fff, #44c, #000) 4px 4px / 13px 12px no-repeat #fed; border-radius: 0px; }\n#d5 { left: 170px; top: 5px; background: linear-gradient(185deg, rgb(0 0 0 / 10%), #0c8 50%, transparent) 5px 0px / 14px 13px repeat #def; border-radius: 4px; }\n#d6 { left: 5px; top: 38px; background: linear-gradient(222deg, #f00, #ff0 22%, #00f) 6px 1px / 15px 14px repeat-x #eee; border-radius: 8px; }\n#d7 { left: 38px; top: 38px; background: radial-gradient(circle closest-corner at 14% 86%, #fff, #73d, #000) 0px 2px / 16px 15px space #fed; border-radius: 12px; }\n#d8 { left: 71px; top: 38px; background: linear-gradient(296deg, rgb(0 0 0 / 16%), #0c8 50%, transparent) 1px 3px / 17px 16px round #def; border-radius: 0px; }\n#d9 { left: 104px; top: 38px; background: linear-gradient(333deg, #f00, #ff0 28%, #00f) 2px 4px / 18px 8px no-repeat #eee; border-radius: 4px; }\n#d10 { left: 137px; top: 38px; background: radial-gradient(farthest-side at 20% 80%, #fff, #a2e, #000) 3px 0px / 19px 9px repeat #fed; border-radius: 8px; }\n#d11 { left: 170px; top: 38px; background: linear-gradient(47deg, rgb(0 0 0 / 22%), #0c8 50%, transparent) 4px 1px / 9px 10px repeat-x #def; border-radius: 12px; }\n#d12 { left: 5px; top: 71px; background: linear-gradient(84deg, #f00, #ff0 34%, #00f) 5px 2px / 10px 11px space #eee; border-radius: 0px; }\n#d13 { left: 38px; top: 71px; background: radial-gradient(closest-side at 26% 74%, #fff, #d1f, #000) 6px 3px / 11px 12px round #fed; border-radius: 4px; }\n#d14 { left: 71px; top: 71px; background: linear-gradient(158deg, rgb(0 0 0 / 28%), #0c8 50%, transparent) 0px 4px / 12px 13px no-repeat #def; border-radius: 8px; }\n#d15 { left: 104px; top: 71px; background: linear-gradient(195deg, #f00, #ff0 40%, #00f) 1px 0px / 13px 14px repeat #eee; border-radius: 12px; }\n#d16 { left: 137px; top: 71px; background: radial-gradient(circle at 32% 68%, #fff, #000, #000) 2px 1px / 14px 15px repeat-x #fed; border-radius: 0px; }\n#d17 { left: 170px; top: 71px; background: linear-gradient(269deg, rgb(0 0 0 / 34%), #0c8 50%, transparent) 3px 2px / 15px 16px space #def; border-radius: 4px; }\n#d18 { left: 5px; top: 104px; background: linear-gradient(306deg, #f00, #ff0 46%, #00f) 4px 3px / 16px 8px round #eee; border-radius: 8px; }\n#d19 { left: 38px; top: 104px; background: radial-gradient(circle closest-corner at 38% 62%, #fff, #3f1, #000) 5px 4px / 17px 9px no-repeat #fed; border-radius: 12px; }\n#d20 { left: 71px; top: 104px; background: linear-gradient(20deg, rgb(0 0 0 / 40%), #0c8 50%, transparent) 6px 0px / 18px 10px repeat #def; border-radius: 0px; }\n#d21 { left: 104px; top: 104px; background: linear-gradient(57deg, #f00, #ff0 52%, #00f) 0px 1px / 19px 11px repeat-x #eee; border-radius: 4px; }\n#d22 { left: 137px; top: 104px; background: radial-gradient(farthest-side at 44% 56%, #fff, #6e2, #000) 1px 2px / 9px 12px space #fed; border-radius: 8px; }\n#d23 { left: 170px; top: 104px; background: linear-gradient(131deg, rgb(0 0 0 / 46%), #0c8 50%, transparent) 2px 3px / 10px 13px round #def; border-radius: 12px; }\n#d24 { left: 5px; top: 137px; background: linear-gradient(168deg, #f00, #ff0 58%, #00f) 3px 4px / 11px 14px no-repeat #eee; border-radius: 0px; }\n#d25 { left: 38px; top: 137px; background: radial-gradient(closest-side at 50% 50%, #fff, #9d3, #000) 4px 0px / 12px 15px repeat #fed; border-radius: 4px; }\n#d26 { left: 71px; top: 137px; background: linear-gradient(242deg, rgb(0 0 0 / 52%), #0c8 50%, transparent) 5px 1px / 13px 16px repeat-x #def; border-radius: 8px; }\n#d27 { left: 104px; top: 137px; background: linear-gradient(279deg, #f00, #ff0 64%, #00f) 6px 2px / 14px 8px space #eee; border-radius: 12px; }\n#d28 { left: 137px; top: 137px; background: radial-gradient(circle at 56% 44%, #fff, #cc4, #000) 0px 3px / 15px 9px round #fed; border-radius: 0px; }\n#d29 { left: 170px; top: 137px; background: linear-gradient(353deg, rgb(0 0 0 / 58%), #0c8 50%, transparent) 1px 4px / 16px 10px no-repeat #def; border-radius: 4px; }\n#d30 { left: 5px; top: 170px; background: linear-gradient(30deg, #f00, #ff0 70%, #00f) 2px 0px / 17px 11px repeat #eee; border-radius: 8px; }\n#d31 { left: 38px; top: 170px; background: radial-gradient(circle closest-corner at 62% 38%, #fff, #fb5, #000) 3px 1px / 18px 12px repeat-x #fed; border-radius: 12px; }\n#d32 { left: 71px; top: 170px; background: linear-gradient(104deg, rgb(0 0 0 / 64%), #0c8 50%, transparent) 4px 2px / 19px 13px space #def; border-radius: 0px; }\n#d33 { left: 104px; top: 170px; background: linear-gradient(141deg, #f00, #ff0 76%, #00f) 5px 3px / 9px 14px round #eee; border-radius: 4px; }\n#d34 { left: 137px; top: 170px; background: radial-gradient(farthest-side at 68% 32%, #fff, #2a6, #000) 6px 4px / 10px 15px no-repeat #fed; border-radius: 8px; }\n#d35 { left: 170px; top: 170px; background: linear-gradient(215deg, rgb(0 0 0 / 70%), #0c8 50%, transparent) 0px 0px / 11px 16px repeat #def; border-radius: 12px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 27 27
+    "\n"
+    div#d1 @ 38 5 27 27
+    "\n"
+    div#d2 @ 71 5 27 27
+    "\n"
+    div#d3 @ 104 5 27 27
+    "\n"
+    div#d4 @ 137 5 27 27
+    "\n"
+    div#d5 @ 170 5 27 27
+    "\n"
+    div#d6 @ 5 38 27 27
+    "\n"
+    div#d7 @ 38 38 27 27
+    "\n"
+    div#d8 @ 71 38 27 27
+    "\n"
+    div#d9 @ 104 38 27 27
+    "\n"
+    div#d10 @ 137 38 27 27
+    "\n"
+    div#d11 @ 170 38 27 27
+    "\n"
+    div#d12 @ 5 71 27 27
+    "\n"
+    div#d13 @ 38 71 27 27
+    "\n"
+    div#d14 @ 71 71 27 27
+    "\n"
+    div#d15 @ 104 71 27 27
+    "\n"
+    div#d16 @ 137 71 27 27
+    "\n"
+    div#d17 @ 170 71 27 27
+    "\n"
+    div#d18 @ 5 104 27 27
+    "\n"
+    div#d19 @ 38 104 27 27
+    "\n"
+    div#d20 @ 71 104 27 27
+    "\n"
+    div#d21 @ 104 104 27 27
+    "\n"
+    div#d22 @ 137 104 27 27
+    "\n"
+    div#d23 @ 170 104 27 27
+    "\n"
+    div#d24 @ 5 137 27 27
+    "\n"
+    div#d25 @ 38 137 27 27
+    "\n"
+    div#d26 @ 71 137 27 27
+    "\n"
+    div#d27 @ 104 137 27 27
+    "\n"
+    div#d28 @ 137 137 27 27
+    "\n"
+    div#d29 @ 170 137 27 27
+    "\n"
+    div#d30 @ 5 170 27 27
+    "\n"
+    div#d31 @ 38 170 27 27
+    "\n"
+    div#d32 @ 71 170 27 27
+    "\n"
+    div#d33 @ 104 170 27 27
+    "\n"
+    div#d34 @ 137 170 27 27
+    "\n"
+    div#d35 @ 170 170 27 27
+    "\n\n"

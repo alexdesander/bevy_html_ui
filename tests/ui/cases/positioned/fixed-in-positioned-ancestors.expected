@@ -1,0 +1,24 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 220
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#r { position: relative; margin: 50px; width: 200px; height: 100px; padding: 10px; }\n#abs { position: absolute; left: 20px; top: 20px; width: 100px; height: 50px; }\n#f1 { position: fixed; left: 10%; top: 10%; width: 25%; height: 25%; }\n#f2 { position: fixed; right: 5px; bottom: 5px; width: 10px; height: 10px; margin: 2px 3px; }\n#f3 { position: fixed; width: 10px; height: 10px; }\n#f4 { position: fixed; left: 0; right: 0; bottom: 0; height: 5%; padding: 1%; margin: 0 2%; }\n#in { position: absolute; right: 0; bottom: 0; width: 50%; height: 50%; }\n"
+    "\n"
+  body @ 0 50 800 120
+    "\n"
+    div#r @ 50 50 220 120
+      "\n  "
+      div#abs @ 70 70 100 50
+        "\n    "
+        div#f1 @ 80 60 200 150
+          div#in @ 180 135 100 75
+        "\n    "
+        div#f2 @ 782 583 10 10
+        "\n    "
+        div#f3 @ 70 70 10 10
+        "\n    "
+        div#f4 @ 16 554 768 46
+        "\n  "
+      "\n"
+    "\n\n"

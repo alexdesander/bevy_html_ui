@@ -1,0 +1,142 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-image: none
+  | background-color: rgba(0, 0, 0, 0)
+  | background-repeat: repeat
+  | background-size: auto
+  head
+    | background-image: none
+    | background-color: rgba(0, 0, 0, 0)
+    | background-repeat: repeat
+    | background-size: auto
+    "\n"
+    link [href="image-urls.css" rel="stylesheet"]
+      | background-image: none
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    "\n"
+    style
+      | background-image: none
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+      "\n#quoted { background-image: url(\"tile.png\") }\n#single { background-image: url('tile.png') }\n#bare { background-image: url(tile.png) }\n#spaced { background-image: url(  tile.png  ) }\n#escaped { background-image: url(t\\69le.png) }\n#escaped-quoted { background-image: url(\"t\\000069 le.png\") }\n#upper { background-image: URL(tile.png) }\n#list { background-image: url(tile.png), none, linear-gradient(red, blue), url(\"wide.png\") }\n#shorthand { background: no-repeat url(tile.png) 5px / 10px, url(wide.png) red }\n#missing { background-image: url(missing.png) }\n#sheet { background-image: none }\n#kept { background-image: url(tile.png); background-image: url(tile .png) }\n#kept-two { background-image: url(tile.png); background-image: url(\"a.png\" b) }\n#variable { --image: url(tile.png); background-image: var(--image) }\n#in-variable { --image: url(\"wide.png\"), none; background: var(--image) 5px red }\n#reset { background-image: url(tile.png); background: red }\n#parent { background-image: url(tile.png) }\n#inherits { background: inherit }\n#initial { background-image: initial }\n"
+    "\n"
+  "\n"
+  body
+    | background-image: none
+    | background-color: rgba(0, 0, 0, 0)
+    | background-repeat: repeat
+    | background-size: auto
+    "\n"
+    p#quoted
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#single
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#bare
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#spaced
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#escaped
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#escaped-quoted
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    "\n"
+    p#upper
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#list
+      | background-image: url("tile.png"), none, linear-gradient(rgb(255, 0, 0), rgb(0, 0, 255)), url("wide.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat, repeat, repeat, repeat
+      | background-size: auto, auto, auto, auto
+    p#shorthand
+      | background-image: url("tile.png"), url("wide.png")
+      | background-color: rgb(255, 0, 0)
+      | background-repeat: no-repeat, repeat
+      | background-size: 10px auto, auto
+    p#missing
+      | background-image: url("missing.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#sheet
+      | background-image: none
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#linked
+      | background-image: url("wide.png")
+      | background-color: rgb(1, 2, 3)
+      | background-repeat: repeat
+      | background-size: 5px auto
+    "\n"
+    p#kept
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#kept-two
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#variable
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    p#in-variable
+      | background-image: url("wide.png"), none
+      | background-color: rgb(255, 0, 0)
+      | background-repeat: repeat, repeat
+      | background-size: auto, auto
+    p#reset
+      | background-image: none
+      | background-color: rgb(255, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+    "\n"
+    div#parent
+      | background-image: url("tile.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: repeat
+      | background-size: auto
+      p#inherits
+        | background-image: url("tile.png")
+        | background-color: rgba(0, 0, 0, 0)
+        | background-repeat: repeat
+        | background-size: auto
+      p#initial
+        | background-image: none
+        | background-color: rgba(0, 0, 0, 0)
+        | background-repeat: repeat
+        | background-size: auto
+    "\n"
+    p#attribute [style="background: url('wide.png') round"]
+      | background-image: url("wide.png")
+      | background-color: rgba(0, 0, 0, 0)
+      | background-repeat: round
+      | background-size: auto
+    "\n\n\n"

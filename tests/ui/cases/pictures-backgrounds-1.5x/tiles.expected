@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 58px; height: 38px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px repeat; }\n#d1 { left: 69px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px repeat-x; }\n#d2 { left: 133px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px repeat-y; }\n#d3 { left: 5px; top: 49px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px no-repeat; }\n#d4 { left: 69px; top: 49px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px space; }\n#d5 { left: 133px; top: 49px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px round; }\n#d6 { left: 5px; top: 93px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px space round; }\n#d7 { left: 69px; top: 93px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px round space; }\n#d8 { left: 133px; top: 93px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px space no-repeat; }\n#d9 { left: 5px; top: 137px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px no-repeat round; }\n#d10 { left: 69px; top: 137px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px repeat space; }\n#d11 { left: 133px; top: 137px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 16px 12px round repeat; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 58 38
+    "\n"
+    div#d1 @ 69 5 58 38
+    "\n"
+    div#d2 @ 133 5 58 38
+    "\n"
+    div#d3 @ 5 49 58 38
+    "\n"
+    div#d4 @ 69 49 58 38
+    "\n"
+    div#d5 @ 133 49 58 38
+    "\n"
+    div#d6 @ 5 93 58 38
+    "\n"
+    div#d7 @ 69 93 58 38
+    "\n"
+    div#d8 @ 133 93 58 38
+    "\n"
+    div#d9 @ 5 137 58 38
+    "\n"
+    div#d10 @ 69 137 58 38
+    "\n"
+    div#d11 @ 133 137 58 38
+    "\n\n"

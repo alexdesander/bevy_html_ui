@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- Opaque fills: whole pixels, every color syntax, touching and overlapping boxes. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 10px; top: 10px; width: 40px; height: 30px; background: red; }
+#b { left: 50px; top: 10px; width: 40px; height: 30px; background: #0a8; }
+#c { left: 10px; top: 40px; width: 80px; height: 1px; background: rgb(0 0 255); }
+#d { left: 10px; top: 41px; width: 1px; height: 60px; background: hsl(120deg 60% 35%); }
+#e { left: 120px; top: 20px; width: 60px; height: 60px; background: rebeccapurple; }
+#f { left: 150px; top: 50px; width: 45px; height: 45px; background: #808080; }
+#g { left: 20px; top: 120px; width: 160px; height: 60px; background: hsla(200, 80%, 45%, 1); }
+#h { left: 30px; top: 130px; width: 3px; height: 3px; background: black; }
+#i { left: -10px; top: 190px; width: 30px; height: 30px; background: #123456; }
+#j { left: 190px; top: 190px; width: 30px; height: 30px; background: transparent; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+<div id="h"></div>
+<div id="i"></div>
+<div id="j"></div>
+</body></html>

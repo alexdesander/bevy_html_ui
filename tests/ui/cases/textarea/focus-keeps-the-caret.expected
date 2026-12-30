@@ -1,0 +1,482 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 224
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ninput, textarea { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 224
+    "\n"
+    input#i [value="abcd"] @ 0 0 408 26
+    "\n"
+    textarea#t [autofocus="" rows="6"] @ 0 26 421 126
+      "a\nb\nc\nd\ne\nf"
+    "\n"
+    input#j [value="efgh"] @ 0 152 408 26
+    "\n"
+    textarea#s @ 0 178 421 46
+      "a\nb"
+    "\n\n"
+steps:
+- load
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- type x
+  event keydown 0/1/3
+  event input 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key ArrowRight
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 2 2 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Shift+ArrowRight
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 2 3 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Shift+ArrowRight
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 2 4 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Tab
+  event keydown 0/1/3
+  event change 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/5
+  event focusin 0/1/5
+  event keyup 0/1/5
+  :hover
+  :active
+  :focus 0/1/5
+  :focus-visible 0/1/5
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 selection 0 4 forward scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Shift+Tab
+  event keydown 0/1/5
+  event blur 0/1/5
+  event focusout 0/1/5
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 2 4 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Shift+Tab
+  event keydown 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 selection 0 4 forward scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key ArrowRight
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 selection 4 4 forward scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 selection 3 3 forward scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Tab
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 2 4 forward scrollLeft 0 value "xa\nb\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- type y
+  event keydown 0/1/3
+  event input 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 3 3 forward scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- select #s 2 2
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 3 3 forward scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Tab
+  event keydown 0/1/3
+  event change 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/5
+  event focusin 0/1/5
+  event keyup 0/1/5
+  :hover
+  :active
+  :focus 0/1/5
+  :focus-visible 0/1/5
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 selection 0 4 forward scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nb"
+- key Tab
+  event keydown 0/1/5
+  event blur 0/1/5
+  event focusout 0/1/5
+  event focus 0/1/7
+  event focusin 0/1/7
+  event keyup 0/1/7
+  :hover
+  :active
+  :focus 0/1/7
+  :focus-visible 0/1/7
+  :focus-within 0 0/1 0/1/7
+  activeElement 0/1/7
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 selection 2 2 forward scrollLeft 0 value "a\nb"
+- type z
+  event keydown 0/1/7
+  event input 0/1/7
+  event keyup 0/1/7
+  :hover
+  :active
+  :focus 0/1/7
+  :focus-visible 0/1/7
+  :focus-within 0 0/1 0/1/7
+  activeElement 0/1/7
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 selection 3 3 forward scrollLeft 0 value "a\nzb"
+- focus #i
+  event change 0/1/7
+  event blur 0/1/7
+  event focusout 0/1/7
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nzb"
+- focus #t
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 selection 3 3 forward scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 scrollLeft 0 value "a\nzb"
+- click 60 185 1
+  event pointerover 0/1/7
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/7
+  event pointerdown 0/1/7
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/7
+  event focusin 0/1/7
+  event pointerup 0/1/7
+  event click 0/1/7
+  :hover 0 0/1 0/1/7
+  :active
+  :focus 0/1/7
+  :focus-visible 0/1/7
+  :focus-within 0 0/1 0/1/7
+  activeElement 0/1/7
+  at 0/1/7 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 selection 1 1 forward scrollLeft 0 value "a\nzb"
+- key ArrowRight
+  event keydown 0/1/7
+  event keyup 0/1/7
+  :hover 0 0/1 0/1/7
+  :active
+  :focus 0/1/7
+  :focus-visible 0/1/7
+  :focus-within 0 0/1 0/1/7
+  activeElement 0/1/7
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3 0/1/5 0/1/7
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3 0/1/5 0/1/7
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd"
+  control 0/1/3 scrollLeft 0 value "xay\nc\nd\ne\nf"
+  control 0/1/5 scrollLeft 0 value "efgh"
+  control 0/1/7 selection 2 2 forward scrollLeft 0 value "a\nzb"

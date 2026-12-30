@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flight plan</title>
+<link rel="stylesheet" href="world.css">
+</head>
+<body>
+<div class="panel flight">
+<div class="kicker">FLIGHT PLAN &nbsp; / &nbsp; 02</div>
+<h1>{{route.destination ? route.destination : 'Standing by'}}</h1>
+<img src="planet.png" alt="Ringed planet">
+<p>Pilot &nbsp; / &nbsp; {{route.call_sign ? route.call_sign : 'Guest'}}</p>
+<button data-on-click="plot('')">Clear course</button>
+</div>
+</body>
+</html>

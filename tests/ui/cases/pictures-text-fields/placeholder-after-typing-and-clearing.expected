@@ -1,0 +1,174 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 68
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; background: white; }\ninput { font: 10px Ahem; display: block; margin: 6px; color: rgb(0, 0, 0); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 160); padding: 3px; }\ninput::placeholder { color: rgb(200, 0, 0); }\n#b::placeholder { color: rgb(0, 140, 0); }\n#end { width: 10px; height: 10px; outline: none; }\n"
+    "\n"
+  body @ 0 6 800 62
+    "\n"
+    input#a [placeholder="xxx xx" size="8"] @ 6 6 90 20
+    input#b [placeholder="xx xxx" size="8" value="xx"] @ 6 32 90 20
+    div#end [tabindex="0"] @ 0 58 10 10
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown 0/1/1
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value ""
+  control 0/1/2 scrollLeft 0 value "xx"
+- focus #a
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown 0/1/1
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value ""
+  control 0/1/2 scrollLeft 0 value "xx"
+- type x xx
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 selection 4 4 forward scrollLeft 0 value "x xx"
+  control 0/1/2 scrollLeft 0 value "xx"
+- focus #b
+  event change 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value "x xx"
+  control 0/1/2 selection 0 0 forward scrollLeft 0 value "xx"
+- key End
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value "x xx"
+  control 0/1/2 selection 2 2 forward scrollLeft 0 value "xx"
+- key Backspace
+  event keydown 0/1/2
+  event input 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value "x xx"
+  control 0/1/2 selection 1 1 forward scrollLeft 0 value "x"
+- key Backspace
+  event keydown 0/1/2
+  event input 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown 0/1/2
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value "x xx"
+  control 0/1/2 selection 0 0 forward scrollLeft 0 value ""
+- focus #end
+  event change 0/1/2
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2
+  :placeholder-shown 0/1/2
+  :indeterminate
+  :read-write 0/1/1 0/1/2
+  :open
+  control 0/1/1 scrollLeft 0 value "x xx"
+  control 0/1/2 scrollLeft 0 value ""

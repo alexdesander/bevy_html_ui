@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Entry from @starting-style: top level, nested in a style rule and inside @media (one whose @media does not apply left out), for elements shown by show steps, a child whose parent is shown by a class change, and an element there at load; an element without a matching @starting-style starts nothing when shown, and neither does one whose @starting-style rule comes before the rule it would override. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { width: 10px; height: 10px; }
+#a { opacity: 1; transition: opacity 400ms linear; }
+@starting-style { #a { opacity: 0; } }
+#b { opacity: 1; transition: opacity 400ms linear; @starting-style { opacity: 0.5; } }
+@media (min-width: 100px) { @starting-style { #c { opacity: 0.2; } } }
+#c { opacity: 1; transition: opacity 400ms linear; }
+#d { opacity: 1; transition: opacity 400ms linear; }
+#p.hidden { display: none; }
+#e { opacity: 1; transition: opacity 400ms linear; }
+@starting-style { #e { opacity: 0; } }
+#f { opacity: 1; transition: opacity 400ms linear; }
+@starting-style { #f { opacity: 0.6; } }
+#g { opacity: 1; transition: opacity 400ms linear; }
+@media (min-width: 100px) { @starting-style { #g { opacity: 0.2; } } }
+@media (max-width: 100px) { @starting-style { #g { opacity: 0.9; } } }
+</style>
+</head><body>
+<div id="a" style="display: none"></div><div id="b" style="display: none"></div><div id="c" style="display: none"></div><div id="d" style="display: none"></div><div id="p" class="hidden"><div id="e"></div></div><div id="f"></div><div id="g" style="display: none"></div>
+</body></html>

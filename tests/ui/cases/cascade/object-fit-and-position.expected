@@ -1,0 +1,118 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | object-fit: fill
+  | object-position: 50% 50%
+  head
+    | object-fit: fill
+    | object-position: 50% 50%
+    "\n"
+    style
+      | object-fit: fill
+      | object-position: 50% 50%
+      "\nhtml { font-family: Ahem; font-size: 10px; }\n#p { object-fit: cover; object-position: 10px 20%; }\n"
+    "\n"
+  body
+    | object-fit: fill
+    | object-position: 50% 50%
+    "\n"
+    img#p [height="10" src="wide.png" width="10"]
+      | object-fit: cover
+      | object-position: 10px 20%
+    p#p2 [style="object-fit: contain"]
+      | object-fit: contain
+      | object-position: 50% 50%
+      b
+        | object-fit: fill
+        | object-position: 50% 50%
+        "a"
+      b [style="object-fit: inherit; object-position: inherit"]
+        | object-fit: contain
+        | object-position: 50% 50%
+        "b"
+    "\n"
+    i [style="object-fit: fill"]
+      | object-fit: fill
+      | object-position: 50% 50%
+    i [style="object-fit: none"]
+      | object-fit: none
+      | object-position: 50% 50%
+    i [style="object-fit: scale-down"]
+      | object-fit: scale-down
+      | object-position: 50% 50%
+    i [style="object-fit: Cover"]
+      | object-fit: cover
+      | object-position: 50% 50%
+    "\n"
+    i [style="object-fit: cover; object-fit: bogus"]
+      | object-fit: cover
+      | object-position: 50% 50%
+    i [style="object-fit: cover; object-fit: contain scale-down"]
+      | object-fit: cover
+      | object-position: 50% 50%
+    i [style="object-fit: cover; object-fit: initial"]
+      | object-fit: fill
+      | object-position: 50% 50%
+    "\n"
+    i [style="object-position: left"]
+      | object-fit: fill
+      | object-position: 0% 50%
+    i [style="object-position: top"]
+      | object-fit: fill
+      | object-position: 50% 0%
+    i [style="object-position: center"]
+      | object-fit: fill
+      | object-position: 50% 50%
+    i [style="object-position: right bottom"]
+      | object-fit: fill
+      | object-position: 100% 100%
+    i [style="object-position: bottom right"]
+      | object-fit: fill
+      | object-position: 100% 100%
+    "\n"
+    i [style="object-position: 10px"]
+      | object-fit: fill
+      | object-position: 10px 50%
+    i [style="object-position: 1em 2rem"]
+      | object-fit: fill
+      | object-position: 10px 20px
+    i [style="object-position: right 10px bottom 20%"]
+      | object-fit: fill
+      | object-position: calc(100% - 10px) 80%
+    i [style="object-position: top 10px left 20%"]
+      | object-fit: fill
+      | object-position: 20% 10px
+    i [style="object-position: calc(50% + 1em) calc(1px + 1px)"]
+      | object-fit: fill
+      | object-position: calc(50% + 10px) 2px
+    i [style="object-position: -5px 120%"]
+      | object-fit: fill
+      | object-position: -5px 120%
+    i [style="object-position: left 1em top"]
+      | object-fit: fill
+      | object-position: 50% 50%
+    i [style="object-position: left center"]
+      | object-fit: fill
+      | object-position: 0% 50%
+    i [style="object-position: center 10px"]
+      | object-fit: fill
+      | object-position: 50% 10px
+    "\n"
+    i [style="object-position: 1px 2px; object-position: left left"]
+      | object-fit: fill
+      | object-position: 1px 2px
+    i [style="object-position: 1px 2px; object-position: 1px 2px 3px"]
+      | object-fit: fill
+      | object-position: 1px 2px
+    i [style="object-position: 1px 2px; object-position: left, top"]
+      | object-fit: fill
+      | object-position: 1px 2px
+    i [style="object-position: 1px 2px; object-position: 10px left"]
+      | object-fit: fill
+      | object-position: 1px 2px
+    i [style="object-position: 1px 2px; object-position: auto"]
+      | object-fit: fill
+      | object-position: 1px 2px
+    i [style="object-position: 1px 2px; object-position: unset"]
+      | object-fit: fill
+      | object-position: 50% 50%
+    "\n\n"

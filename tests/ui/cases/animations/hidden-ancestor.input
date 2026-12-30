@@ -1,0 +1,10 @@
+wait 300
+class #p -hidden
+wait 300
+class #p +hidden
+wait 300
+class #q +hidden
+wait 100
+class #p -hidden
+class #q -hidden
+wait 200

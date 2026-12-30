@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- `transition-behavior` keywords and lists. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal; }
+#p1 { transition-behavior: allow-discrete, normal, normal; transition-behavior: allow-discrete; }
+#p2 { transition-behavior: allow-discrete, normal, normal; transition-behavior: ALLOW-DISCRETE; }
+#p3 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal, allow-discrete; }
+#p4 { transition-behavior: allow-discrete, normal, normal; transition-behavior: allow-discrete, allow-discrete, normal; }
+#p5 { transition-behavior: allow-discrete, normal, normal; transition-behavior: discrete; }
+#p6 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal allow-discrete; }
+#p7 { transition-behavior: allow-discrete, normal, normal; transition-behavior: none; }
+#p8 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal,; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+</body></html>

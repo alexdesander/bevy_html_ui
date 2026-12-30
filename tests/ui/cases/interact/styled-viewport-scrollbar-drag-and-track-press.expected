@@ -1,0 +1,113 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 785 3000
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\nhtml { overflow: auto; }\nhtml::-webkit-scrollbar { width: 15px; }\nhtml::-webkit-scrollbar-thumb { background: #555; }\n#tall { height: 3000px; background: #ccc; }\n"
+    "\n"
+  body @ 0 0 785 3000
+    "\n"
+    div#tall @ 0 0 785 3000
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 792 30
+  event pointerover 0
+  event pointerenter 0
+  event pointermove 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at
+- down 792 30 left
+  event pointerdown 0
+  :hover 0
+  :active 0
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at
+- move 792 90
+  event scroll document
+  :hover 0
+  :active 0
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 300
+  at
+- move 400 50
+  event scroll document
+  :hover 0
+  :active 0
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 100
+  at 0/1/1 0/1 0
+- move 792 595
+  event scroll document
+  :hover 0
+  :active 0
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 2400
+  at
+- up 792 595 left
+  event pointerup 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 2400
+  at
+- move 792 100
+  event pointermove 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 2400
+  at
+- click 792 25 1
+  event pointerdown 0
+  event pointerup 0
+  event scroll document
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 1875
+  at
+- click 792 590 1
+  event pointerdown 0
+  event pointerup 0
+  event scroll document
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 2400
+  at

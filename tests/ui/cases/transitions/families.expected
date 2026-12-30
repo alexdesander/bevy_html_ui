@@ -1,0 +1,1103 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 100
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | width: 800px
+  | margin-left: 0px
+  | border-top-right-radius: 0px
+  | opacity: 1
+  | z-index: auto
+  | font-weight: 400
+  | transform: none
+  | box-shadow: none
+  | border-top-left-radius: 0px
+  | flex-basis: auto
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | width: auto
+    | margin-left: 0px
+    | border-top-right-radius: 0px
+    | opacity: 1
+    | z-index: auto
+    | font-weight: 400
+    | transform: none
+    | box-shadow: none
+    | border-top-left-radius: 0px
+    | flex-basis: auto
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: auto
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+      "\nhtml, body { width: 800px; }\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; transition: all 1s linear; }\n#a { color: rgb(0, 0, 0); background-color: rgba(255, 0, 0, 0); }\n.on #a { color: rgb(255, 255, 255); background-color: rgb(0, 0, 255); }\n#b { width: 10px; margin-left: 0px; border-top-right-radius: 0px; }\n.on #b { width: 50px; margin-left: 20px; border-top-right-radius: 10%; }\n#c { opacity: 1; z-index: 0; position: relative; font-weight: 400; }\n.on #c { opacity: 0.2; z-index: 5; font-weight: 700; }\n#d { transform: translateX(0px) rotate(0deg); }\n.on #d { transform: translateX(100px) rotate(90deg); }\n#e { transform: none; }\n.on #e { transform: scale(2); }\n#f { box-shadow: none; }\n.on #f { box-shadow: 2px 4px 6px rgb(255, 0, 0); }\n#g { box-shadow: 2px 2px 2px rgb(0, 0, 0); }\n.on #g { box-shadow: inset 4px 4px 4px rgb(0, 0, 0); }\n#h { border-top-left-radius: 0px; }\n.on #h { border-top-left-radius: 10px; }\n#i { flex-basis: auto; }\n.on #i { flex-basis: 100px; }\n#j { opacity: 1; transition: opacity 1s ease; }\n.on #j { opacity: 0; }\n"
+    "\n"
+  body @ 0 0 800 100
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | width: 800px
+    | margin-left: 0px
+    | border-top-right-radius: 0px
+    | opacity: 1
+    | z-index: auto
+    | font-weight: 400
+    | transform: none
+    | box-shadow: none
+    | border-top-left-radius: 0px
+    | flex-basis: auto
+    "\n"
+    div#a @ 0 0 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(255, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#b @ 0 10 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#c @ 0 20 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: 0
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#d @ 0 30 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: matrix(1, 0, 0, 1, 0, 0)
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#e @ 0 40 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#f @ 0 50 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#g @ 0 60 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: rgb(0, 0, 0) 2px 2px 2px 0px
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#h @ 0 70 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#i @ 0 80 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    div#j @ 0 90 10 10
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | width: 10px
+      | margin-left: 0px
+      | border-top-right-radius: 0px
+      | opacity: 1
+      | z-index: auto
+      | font-weight: 400
+      | transform: none
+      | box-shadow: none
+      | border-top-left-radius: 0px
+      | flex-basis: auto
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 width: 800px
+  | 0 margin-left: 0px
+  | 0 border-top-right-radius: 0px
+  | 0 opacity: 1
+  | 0 z-index: auto
+  | 0 font-weight: 400
+  | 0 transform: none
+  | 0 box-shadow: none
+  | 0 border-top-left-radius: 0px
+  | 0 flex-basis: auto
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 margin-left: 0px
+  | 0/0 border-top-right-radius: 0px
+  | 0/0 opacity: 1
+  | 0/0 z-index: auto
+  | 0/0 font-weight: 400
+  | 0/0 transform: none
+  | 0/0 box-shadow: none
+  | 0/0 border-top-left-radius: 0px
+  | 0/0 flex-basis: auto
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 border-top-right-radius: 0px
+  | 0/0/1 opacity: 1
+  | 0/0/1 z-index: auto
+  | 0/0/1 font-weight: 400
+  | 0/0/1 transform: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 border-top-left-radius: 0px
+  | 0/0/1 flex-basis: auto
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 margin-left: 0px
+  | 0/1 border-top-right-radius: 0px
+  | 0/1 opacity: 1
+  | 0/1 z-index: auto
+  | 0/1 font-weight: 400
+  | 0/1 transform: none
+  | 0/1 box-shadow: none
+  | 0/1 border-top-left-radius: 0px
+  | 0/1 flex-basis: auto
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 background-color: rgba(255, 0, 0, 0)
+  | 0/1/1 width: 10px
+  | 0/1/1 margin-left: 0px
+  | 0/1/1 border-top-right-radius: 0px
+  | 0/1/1 opacity: 1
+  | 0/1/1 z-index: auto
+  | 0/1/1 font-weight: 400
+  | 0/1/1 transform: none
+  | 0/1/1 box-shadow: none
+  | 0/1/1 border-top-left-radius: 0px
+  | 0/1/1 flex-basis: auto
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 background-color: rgba(0, 0, 0, 0)
+  | 0/1/2 width: 10px
+  | 0/1/2 margin-left: 0px
+  | 0/1/2 border-top-right-radius: 0px
+  | 0/1/2 opacity: 1
+  | 0/1/2 z-index: auto
+  | 0/1/2 font-weight: 400
+  | 0/1/2 transform: none
+  | 0/1/2 box-shadow: none
+  | 0/1/2 border-top-left-radius: 0px
+  | 0/1/2 flex-basis: auto
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 width: 10px
+  | 0/1/3 margin-left: 0px
+  | 0/1/3 border-top-right-radius: 0px
+  | 0/1/3 opacity: 1
+  | 0/1/3 z-index: 0
+  | 0/1/3 font-weight: 400
+  | 0/1/3 transform: none
+  | 0/1/3 box-shadow: none
+  | 0/1/3 border-top-left-radius: 0px
+  | 0/1/3 flex-basis: auto
+  | 0/1/4 color: rgb(0, 0, 0)
+  | 0/1/4 background-color: rgba(0, 0, 0, 0)
+  | 0/1/4 width: 10px
+  | 0/1/4 margin-left: 0px
+  | 0/1/4 border-top-right-radius: 0px
+  | 0/1/4 opacity: 1
+  | 0/1/4 z-index: auto
+  | 0/1/4 font-weight: 400
+  | 0/1/4 transform: matrix(1, 0, 0, 1, 0, 0)
+  | 0/1/4 box-shadow: none
+  | 0/1/4 border-top-left-radius: 0px
+  | 0/1/4 flex-basis: auto
+  | 0/1/5 color: rgb(0, 0, 0)
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 width: 10px
+  | 0/1/5 margin-left: 0px
+  | 0/1/5 border-top-right-radius: 0px
+  | 0/1/5 opacity: 1
+  | 0/1/5 z-index: auto
+  | 0/1/5 font-weight: 400
+  | 0/1/5 transform: none
+  | 0/1/5 box-shadow: none
+  | 0/1/5 border-top-left-radius: 0px
+  | 0/1/5 flex-basis: auto
+  | 0/1/6 color: rgb(0, 0, 0)
+  | 0/1/6 background-color: rgba(0, 0, 0, 0)
+  | 0/1/6 width: 10px
+  | 0/1/6 margin-left: 0px
+  | 0/1/6 border-top-right-radius: 0px
+  | 0/1/6 opacity: 1
+  | 0/1/6 z-index: auto
+  | 0/1/6 font-weight: 400
+  | 0/1/6 transform: none
+  | 0/1/6 box-shadow: none
+  | 0/1/6 border-top-left-radius: 0px
+  | 0/1/6 flex-basis: auto
+  | 0/1/7 color: rgb(0, 0, 0)
+  | 0/1/7 background-color: rgba(0, 0, 0, 0)
+  | 0/1/7 width: 10px
+  | 0/1/7 margin-left: 0px
+  | 0/1/7 border-top-right-radius: 0px
+  | 0/1/7 opacity: 1
+  | 0/1/7 z-index: auto
+  | 0/1/7 font-weight: 400
+  | 0/1/7 transform: none
+  | 0/1/7 box-shadow: rgb(0, 0, 0) 2px 2px 2px 0px
+  | 0/1/7 border-top-left-radius: 0px
+  | 0/1/7 flex-basis: auto
+  | 0/1/8 color: rgb(0, 0, 0)
+  | 0/1/8 background-color: rgba(0, 0, 0, 0)
+  | 0/1/8 width: 10px
+  | 0/1/8 margin-left: 0px
+  | 0/1/8 border-top-right-radius: 0px
+  | 0/1/8 opacity: 1
+  | 0/1/8 z-index: auto
+  | 0/1/8 font-weight: 400
+  | 0/1/8 transform: none
+  | 0/1/8 box-shadow: none
+  | 0/1/8 border-top-left-radius: 0px
+  | 0/1/8 flex-basis: auto
+  | 0/1/9 color: rgb(0, 0, 0)
+  | 0/1/9 background-color: rgba(0, 0, 0, 0)
+  | 0/1/9 width: 10px
+  | 0/1/9 margin-left: 0px
+  | 0/1/9 border-top-right-radius: 0px
+  | 0/1/9 opacity: 1
+  | 0/1/9 z-index: auto
+  | 0/1/9 font-weight: 400
+  | 0/1/9 transform: none
+  | 0/1/9 box-shadow: none
+  | 0/1/9 border-top-left-radius: 0px
+  | 0/1/9 flex-basis: auto
+  | 0/1/10 color: rgb(0, 0, 0)
+  | 0/1/10 background-color: rgba(0, 0, 0, 0)
+  | 0/1/10 width: 10px
+  | 0/1/10 margin-left: 0px
+  | 0/1/10 border-top-right-radius: 0px
+  | 0/1/10 opacity: 1
+  | 0/1/10 z-index: auto
+  | 0/1/10 font-weight: 400
+  | 0/1/10 transform: none
+  | 0/1/10 box-shadow: none
+  | 0/1/10 border-top-left-radius: 0px
+  | 0/1/10 flex-basis: auto
+- class body +on
+  event transitionrun 0/1/1 background-color 0
+  event transitionstart 0/1/1 background-color 0
+  event transitionrun 0/1/1 color 0
+  event transitionstart 0/1/1 color 0
+  event transitionrun 0/1/6 box-shadow 0
+  event transitionstart 0/1/6 box-shadow 0
+  event transitionrun 0/1/4 transform 0
+  event transitionstart 0/1/4 transform 0
+  event transitionrun 0/1/2 width 0
+  event transitionstart 0/1/2 width 0
+  event transitionrun 0/1/2 border-top-right-radius 0
+  event transitionstart 0/1/2 border-top-right-radius 0
+  event transitionrun 0/1/2 margin-left 0
+  event transitionstart 0/1/2 margin-left 0
+  event transitionrun 0/1/3 font-weight 0
+  event transitionstart 0/1/3 font-weight 0
+  event transitionrun 0/1/3 opacity 0
+  event transitionstart 0/1/3 opacity 0
+  event transitionrun 0/1/3 z-index 0
+  event transitionstart 0/1/3 z-index 0
+  event transitionrun 0/1/5 transform 0
+  event transitionstart 0/1/5 transform 0
+  event transitionrun 0/1/8 border-top-left-radius 0
+  event transitionstart 0/1/8 border-top-left-radius 0
+  event transitionrun 0/1/10 opacity 0
+  event transitionstart 0/1/10 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 width: 800px
+  | 0 margin-left: 0px
+  | 0 border-top-right-radius: 0px
+  | 0 opacity: 1
+  | 0 z-index: auto
+  | 0 font-weight: 400
+  | 0 transform: none
+  | 0 box-shadow: none
+  | 0 border-top-left-radius: 0px
+  | 0 flex-basis: auto
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 margin-left: 0px
+  | 0/0 border-top-right-radius: 0px
+  | 0/0 opacity: 1
+  | 0/0 z-index: auto
+  | 0/0 font-weight: 400
+  | 0/0 transform: none
+  | 0/0 box-shadow: none
+  | 0/0 border-top-left-radius: 0px
+  | 0/0 flex-basis: auto
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 border-top-right-radius: 0px
+  | 0/0/1 opacity: 1
+  | 0/0/1 z-index: auto
+  | 0/0/1 font-weight: 400
+  | 0/0/1 transform: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 border-top-left-radius: 0px
+  | 0/0/1 flex-basis: auto
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 margin-left: 0px
+  | 0/1 border-top-right-radius: 0px
+  | 0/1 opacity: 1
+  | 0/1 z-index: auto
+  | 0/1 font-weight: 400
+  | 0/1 transform: none
+  | 0/1 box-shadow: none
+  | 0/1 border-top-left-radius: 0px
+  | 0/1 flex-basis: auto
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 width: 10px
+  | 0/1/1 margin-left: 0px
+  | 0/1/1 border-top-right-radius: 0px
+  | 0/1/1 opacity: 1
+  | 0/1/1 z-index: auto
+  | 0/1/1 font-weight: 400
+  | 0/1/1 transform: none
+  | 0/1/1 box-shadow: none
+  | 0/1/1 border-top-left-radius: 0px
+  | 0/1/1 flex-basis: auto
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 background-color: rgba(0, 0, 0, 0)
+  | 0/1/2 width: 10px
+  | 0/1/2 margin-left: 0px
+  | 0/1/2 border-top-right-radius: 0%
+  | 0/1/2 opacity: 1
+  | 0/1/2 z-index: auto
+  | 0/1/2 font-weight: 400
+  | 0/1/2 transform: none
+  | 0/1/2 box-shadow: none
+  | 0/1/2 border-top-left-radius: 0px
+  | 0/1/2 flex-basis: auto
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 width: 10px
+  | 0/1/3 margin-left: 0px
+  | 0/1/3 border-top-right-radius: 0px
+  | 0/1/3 opacity: 1
+  | 0/1/3 z-index: 0
+  | 0/1/3 font-weight: 400
+  | 0/1/3 transform: none
+  | 0/1/3 box-shadow: none
+  | 0/1/3 border-top-left-radius: 0px
+  | 0/1/3 flex-basis: auto
+  | 0/1/4 color: rgb(0, 0, 0)
+  | 0/1/4 background-color: rgba(0, 0, 0, 0)
+  | 0/1/4 width: 10px
+  | 0/1/4 margin-left: 0px
+  | 0/1/4 border-top-right-radius: 0px
+  | 0/1/4 opacity: 1
+  | 0/1/4 z-index: auto
+  | 0/1/4 font-weight: 400
+  | 0/1/4 transform: matrix(1, 0, 0, 1, 0, 0)
+  | 0/1/4 box-shadow: none
+  | 0/1/4 border-top-left-radius: 0px
+  | 0/1/4 flex-basis: auto
+  | 0/1/5 color: rgb(0, 0, 0)
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 width: 10px
+  | 0/1/5 margin-left: 0px
+  | 0/1/5 border-top-right-radius: 0px
+  | 0/1/5 opacity: 1
+  | 0/1/5 z-index: auto
+  | 0/1/5 font-weight: 400
+  | 0/1/5 transform: matrix(1, 0, 0, 1, 0, 0)
+  | 0/1/5 box-shadow: none
+  | 0/1/5 border-top-left-radius: 0px
+  | 0/1/5 flex-basis: auto
+  | 0/1/6 color: rgb(0, 0, 0)
+  | 0/1/6 background-color: rgba(0, 0, 0, 0)
+  | 0/1/6 width: 10px
+  | 0/1/6 margin-left: 0px
+  | 0/1/6 border-top-right-radius: 0px
+  | 0/1/6 opacity: 1
+  | 0/1/6 z-index: auto
+  | 0/1/6 font-weight: 400
+  | 0/1/6 transform: none
+  | 0/1/6 box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px
+  | 0/1/6 border-top-left-radius: 0px
+  | 0/1/6 flex-basis: auto
+  | 0/1/7 color: rgb(0, 0, 0)
+  | 0/1/7 background-color: rgba(0, 0, 0, 0)
+  | 0/1/7 width: 10px
+  | 0/1/7 margin-left: 0px
+  | 0/1/7 border-top-right-radius: 0px
+  | 0/1/7 opacity: 1
+  | 0/1/7 z-index: auto
+  | 0/1/7 font-weight: 400
+  | 0/1/7 transform: none
+  | 0/1/7 box-shadow: rgb(0, 0, 0) 4px 4px 4px 0px inset
+  | 0/1/7 border-top-left-radius: 0px
+  | 0/1/7 flex-basis: auto
+  | 0/1/8 color: rgb(0, 0, 0)
+  | 0/1/8 background-color: rgba(0, 0, 0, 0)
+  | 0/1/8 width: 10px
+  | 0/1/8 margin-left: 0px
+  | 0/1/8 border-top-right-radius: 0px
+  | 0/1/8 opacity: 1
+  | 0/1/8 z-index: auto
+  | 0/1/8 font-weight: 400
+  | 0/1/8 transform: none
+  | 0/1/8 box-shadow: none
+  | 0/1/8 border-top-left-radius: 0px
+  | 0/1/8 flex-basis: auto
+  | 0/1/9 color: rgb(0, 0, 0)
+  | 0/1/9 background-color: rgba(0, 0, 0, 0)
+  | 0/1/9 width: 10px
+  | 0/1/9 margin-left: 0px
+  | 0/1/9 border-top-right-radius: 0px
+  | 0/1/9 opacity: 1
+  | 0/1/9 z-index: auto
+  | 0/1/9 font-weight: 400
+  | 0/1/9 transform: none
+  | 0/1/9 box-shadow: none
+  | 0/1/9 border-top-left-radius: 0px
+  | 0/1/9 flex-basis: 100px
+  | 0/1/10 color: rgb(0, 0, 0)
+  | 0/1/10 background-color: rgba(0, 0, 0, 0)
+  | 0/1/10 width: 10px
+  | 0/1/10 margin-left: 0px
+  | 0/1/10 border-top-right-radius: 0px
+  | 0/1/10 opacity: 1
+  | 0/1/10 z-index: auto
+  | 0/1/10 font-weight: 400
+  | 0/1/10 transform: none
+  | 0/1/10 box-shadow: none
+  | 0/1/10 border-top-left-radius: 0px
+  | 0/1/10 flex-basis: auto
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 width: 800px
+  | 0 margin-left: 0px
+  | 0 border-top-right-radius: 0px
+  | 0 opacity: 1
+  | 0 z-index: auto
+  | 0 font-weight: 400
+  | 0 transform: none
+  | 0 box-shadow: none
+  | 0 border-top-left-radius: 0px
+  | 0 flex-basis: auto
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 margin-left: 0px
+  | 0/0 border-top-right-radius: 0px
+  | 0/0 opacity: 1
+  | 0/0 z-index: auto
+  | 0/0 font-weight: 400
+  | 0/0 transform: none
+  | 0/0 box-shadow: none
+  | 0/0 border-top-left-radius: 0px
+  | 0/0 flex-basis: auto
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 border-top-right-radius: 0px
+  | 0/0/1 opacity: 1
+  | 0/0/1 z-index: auto
+  | 0/0/1 font-weight: 400
+  | 0/0/1 transform: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 border-top-left-radius: 0px
+  | 0/0/1 flex-basis: auto
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 margin-left: 0px
+  | 0/1 border-top-right-radius: 0px
+  | 0/1 opacity: 1
+  | 0/1 z-index: auto
+  | 0/1 font-weight: 400
+  | 0/1 transform: none
+  | 0/1 box-shadow: none
+  | 0/1 border-top-left-radius: 0px
+  | 0/1 flex-basis: auto
+  | 0/1/1 color: rgb(64, 64, 64)
+  | 0/1/1 background-color: rgba(0, 0, 255, 0.25)
+  | 0/1/1 width: 10px
+  | 0/1/1 margin-left: 0px
+  | 0/1/1 border-top-right-radius: 0px
+  | 0/1/1 opacity: 1
+  | 0/1/1 z-index: auto
+  | 0/1/1 font-weight: 400
+  | 0/1/1 transform: none
+  | 0/1/1 box-shadow: none
+  | 0/1/1 border-top-left-radius: 0px
+  | 0/1/1 flex-basis: auto
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 background-color: rgba(0, 0, 0, 0)
+  | 0/1/2 width: 20px
+  | 0/1/2 margin-left: 5px
+  | 0/1/2 border-top-right-radius: 2.5%
+  | 0/1/2 opacity: 1
+  | 0/1/2 z-index: auto
+  | 0/1/2 font-weight: 400
+  | 0/1/2 transform: none
+  | 0/1/2 box-shadow: none
+  | 0/1/2 border-top-left-radius: 0px
+  | 0/1/2 flex-basis: auto
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 width: 10px
+  | 0/1/3 margin-left: 0px
+  | 0/1/3 border-top-right-radius: 0px
+  | 0/1/3 opacity: 0.8
+  | 0/1/3 z-index: 1
+  | 0/1/3 font-weight: 475
+  | 0/1/3 transform: none
+  | 0/1/3 box-shadow: none
+  | 0/1/3 border-top-left-radius: 0px
+  | 0/1/3 flex-basis: auto
+  | 0/1/4 color: rgb(0, 0, 0)
+  | 0/1/4 background-color: rgba(0, 0, 0, 0)
+  | 0/1/4 width: 10px
+  | 0/1/4 margin-left: 0px
+  | 0/1/4 border-top-right-radius: 0px
+  | 0/1/4 opacity: 1
+  | 0/1/4 z-index: auto
+  | 0/1/4 font-weight: 400
+  | 0/1/4 transform: matrix(0.92388, 0.382683, -0.382683, 0.92388, 25, 0)
+  | 0/1/4 box-shadow: none
+  | 0/1/4 border-top-left-radius: 0px
+  | 0/1/4 flex-basis: auto
+  | 0/1/5 color: rgb(0, 0, 0)
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 width: 10px
+  | 0/1/5 margin-left: 0px
+  | 0/1/5 border-top-right-radius: 0px
+  | 0/1/5 opacity: 1
+  | 0/1/5 z-index: auto
+  | 0/1/5 font-weight: 400
+  | 0/1/5 transform: matrix(1.25, 0, 0, 1.25, 0, 0)
+  | 0/1/5 box-shadow: none
+  | 0/1/5 border-top-left-radius: 0px
+  | 0/1/5 flex-basis: auto
+  | 0/1/6 color: rgb(0, 0, 0)
+  | 0/1/6 background-color: rgba(0, 0, 0, 0)
+  | 0/1/6 width: 10px
+  | 0/1/6 margin-left: 0px
+  | 0/1/6 border-top-right-radius: 0px
+  | 0/1/6 opacity: 1
+  | 0/1/6 z-index: auto
+  | 0/1/6 font-weight: 400
+  | 0/1/6 transform: none
+  | 0/1/6 box-shadow: rgba(255, 0, 0, 0.25) 0.5px 1px 1.5px 0px
+  | 0/1/6 border-top-left-radius: 0px
+  | 0/1/6 flex-basis: auto
+  | 0/1/7 color: rgb(0, 0, 0)
+  | 0/1/7 background-color: rgba(0, 0, 0, 0)
+  | 0/1/7 width: 10px
+  | 0/1/7 margin-left: 0px
+  | 0/1/7 border-top-right-radius: 0px
+  | 0/1/7 opacity: 1
+  | 0/1/7 z-index: auto
+  | 0/1/7 font-weight: 400
+  | 0/1/7 transform: none
+  | 0/1/7 box-shadow: rgb(0, 0, 0) 4px 4px 4px 0px inset
+  | 0/1/7 border-top-left-radius: 0px
+  | 0/1/7 flex-basis: auto
+  | 0/1/8 color: rgb(0, 0, 0)
+  | 0/1/8 background-color: rgba(0, 0, 0, 0)
+  | 0/1/8 width: 10px
+  | 0/1/8 margin-left: 0px
+  | 0/1/8 border-top-right-radius: 0px
+  | 0/1/8 opacity: 1
+  | 0/1/8 z-index: auto
+  | 0/1/8 font-weight: 400
+  | 0/1/8 transform: none
+  | 0/1/8 box-shadow: none
+  | 0/1/8 border-top-left-radius: 2.5px
+  | 0/1/8 flex-basis: auto
+  | 0/1/9 color: rgb(0, 0, 0)
+  | 0/1/9 background-color: rgba(0, 0, 0, 0)
+  | 0/1/9 width: 10px
+  | 0/1/9 margin-left: 0px
+  | 0/1/9 border-top-right-radius: 0px
+  | 0/1/9 opacity: 1
+  | 0/1/9 z-index: auto
+  | 0/1/9 font-weight: 400
+  | 0/1/9 transform: none
+  | 0/1/9 box-shadow: none
+  | 0/1/9 border-top-left-radius: 0px
+  | 0/1/9 flex-basis: 100px
+  | 0/1/10 color: rgb(0, 0, 0)
+  | 0/1/10 background-color: rgba(0, 0, 0, 0)
+  | 0/1/10 width: 10px
+  | 0/1/10 margin-left: 0px
+  | 0/1/10 border-top-right-radius: 0px
+  | 0/1/10 opacity: 0.591489
+  | 0/1/10 z-index: auto
+  | 0/1/10 font-weight: 400
+  | 0/1/10 transform: none
+  | 0/1/10 box-shadow: none
+  | 0/1/10 border-top-left-radius: 0px
+  | 0/1/10 flex-basis: auto
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 width: 800px
+  | 0 margin-left: 0px
+  | 0 border-top-right-radius: 0px
+  | 0 opacity: 1
+  | 0 z-index: auto
+  | 0 font-weight: 400
+  | 0 transform: none
+  | 0 box-shadow: none
+  | 0 border-top-left-radius: 0px
+  | 0 flex-basis: auto
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 margin-left: 0px
+  | 0/0 border-top-right-radius: 0px
+  | 0/0 opacity: 1
+  | 0/0 z-index: auto
+  | 0/0 font-weight: 400
+  | 0/0 transform: none
+  | 0/0 box-shadow: none
+  | 0/0 border-top-left-radius: 0px
+  | 0/0 flex-basis: auto
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 border-top-right-radius: 0px
+  | 0/0/1 opacity: 1
+  | 0/0/1 z-index: auto
+  | 0/0/1 font-weight: 400
+  | 0/0/1 transform: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 border-top-left-radius: 0px
+  | 0/0/1 flex-basis: auto
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 margin-left: 0px
+  | 0/1 border-top-right-radius: 0px
+  | 0/1 opacity: 1
+  | 0/1 z-index: auto
+  | 0/1 font-weight: 400
+  | 0/1 transform: none
+  | 0/1 box-shadow: none
+  | 0/1 border-top-left-radius: 0px
+  | 0/1 flex-basis: auto
+  | 0/1/1 color: rgb(128, 128, 128)
+  | 0/1/1 background-color: rgba(0, 0, 255, 0.5)
+  | 0/1/1 width: 10px
+  | 0/1/1 margin-left: 0px
+  | 0/1/1 border-top-right-radius: 0px
+  | 0/1/1 opacity: 1
+  | 0/1/1 z-index: auto
+  | 0/1/1 font-weight: 400
+  | 0/1/1 transform: none
+  | 0/1/1 box-shadow: none
+  | 0/1/1 border-top-left-radius: 0px
+  | 0/1/1 flex-basis: auto
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 background-color: rgba(0, 0, 0, 0)
+  | 0/1/2 width: 30px
+  | 0/1/2 margin-left: 10px
+  | 0/1/2 border-top-right-radius: 5%
+  | 0/1/2 opacity: 1
+  | 0/1/2 z-index: auto
+  | 0/1/2 font-weight: 400
+  | 0/1/2 transform: none
+  | 0/1/2 box-shadow: none
+  | 0/1/2 border-top-left-radius: 0px
+  | 0/1/2 flex-basis: auto
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 width: 10px
+  | 0/1/3 margin-left: 0px
+  | 0/1/3 border-top-right-radius: 0px
+  | 0/1/3 opacity: 0.6
+  | 0/1/3 z-index: 3
+  | 0/1/3 font-weight: 550
+  | 0/1/3 transform: none
+  | 0/1/3 box-shadow: none
+  | 0/1/3 border-top-left-radius: 0px
+  | 0/1/3 flex-basis: auto
+  | 0/1/4 color: rgb(0, 0, 0)
+  | 0/1/4 background-color: rgba(0, 0, 0, 0)
+  | 0/1/4 width: 10px
+  | 0/1/4 margin-left: 0px
+  | 0/1/4 border-top-right-radius: 0px
+  | 0/1/4 opacity: 1
+  | 0/1/4 z-index: auto
+  | 0/1/4 font-weight: 400
+  | 0/1/4 transform: matrix(0.707107, 0.707107, -0.707107, 0.707107, 50, 0)
+  | 0/1/4 box-shadow: none
+  | 0/1/4 border-top-left-radius: 0px
+  | 0/1/4 flex-basis: auto
+  | 0/1/5 color: rgb(0, 0, 0)
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 width: 10px
+  | 0/1/5 margin-left: 0px
+  | 0/1/5 border-top-right-radius: 0px
+  | 0/1/5 opacity: 1
+  | 0/1/5 z-index: auto
+  | 0/1/5 font-weight: 400
+  | 0/1/5 transform: matrix(1.5, 0, 0, 1.5, 0, 0)
+  | 0/1/5 box-shadow: none
+  | 0/1/5 border-top-left-radius: 0px
+  | 0/1/5 flex-basis: auto
+  | 0/1/6 color: rgb(0, 0, 0)
+  | 0/1/6 background-color: rgba(0, 0, 0, 0)
+  | 0/1/6 width: 10px
+  | 0/1/6 margin-left: 0px
+  | 0/1/6 border-top-right-radius: 0px
+  | 0/1/6 opacity: 1
+  | 0/1/6 z-index: auto
+  | 0/1/6 font-weight: 400
+  | 0/1/6 transform: none
+  | 0/1/6 box-shadow: rgba(255, 0, 0, 0.5) 1px 2px 3px 0px
+  | 0/1/6 border-top-left-radius: 0px
+  | 0/1/6 flex-basis: auto
+  | 0/1/7 color: rgb(0, 0, 0)
+  | 0/1/7 background-color: rgba(0, 0, 0, 0)
+  | 0/1/7 width: 10px
+  | 0/1/7 margin-left: 0px
+  | 0/1/7 border-top-right-radius: 0px
+  | 0/1/7 opacity: 1
+  | 0/1/7 z-index: auto
+  | 0/1/7 font-weight: 400
+  | 0/1/7 transform: none
+  | 0/1/7 box-shadow: rgb(0, 0, 0) 4px 4px 4px 0px inset
+  | 0/1/7 border-top-left-radius: 0px
+  | 0/1/7 flex-basis: auto
+  | 0/1/8 color: rgb(0, 0, 0)
+  | 0/1/8 background-color: rgba(0, 0, 0, 0)
+  | 0/1/8 width: 10px
+  | 0/1/8 margin-left: 0px
+  | 0/1/8 border-top-right-radius: 0px
+  | 0/1/8 opacity: 1
+  | 0/1/8 z-index: auto
+  | 0/1/8 font-weight: 400
+  | 0/1/8 transform: none
+  | 0/1/8 box-shadow: none
+  | 0/1/8 border-top-left-radius: 5px
+  | 0/1/8 flex-basis: auto
+  | 0/1/9 color: rgb(0, 0, 0)
+  | 0/1/9 background-color: rgba(0, 0, 0, 0)
+  | 0/1/9 width: 10px
+  | 0/1/9 margin-left: 0px
+  | 0/1/9 border-top-right-radius: 0px
+  | 0/1/9 opacity: 1
+  | 0/1/9 z-index: auto
+  | 0/1/9 font-weight: 400
+  | 0/1/9 transform: none
+  | 0/1/9 box-shadow: none
+  | 0/1/9 border-top-left-radius: 0px
+  | 0/1/9 flex-basis: 100px
+  | 0/1/10 color: rgb(0, 0, 0)
+  | 0/1/10 background-color: rgba(0, 0, 0, 0)
+  | 0/1/10 width: 10px
+  | 0/1/10 margin-left: 0px
+  | 0/1/10 border-top-right-radius: 0px
+  | 0/1/10 opacity: 0.197597
+  | 0/1/10 z-index: auto
+  | 0/1/10 font-weight: 400
+  | 0/1/10 transform: none
+  | 0/1/10 box-shadow: none
+  | 0/1/10 border-top-left-radius: 0px
+  | 0/1/10 flex-basis: auto
+- wait 600
+  event transitionend 0/1/1 background-color 1
+  event transitionend 0/1/1 color 1
+  event transitionend 0/1/2 border-top-right-radius 1
+  event transitionend 0/1/2 margin-left 1
+  event transitionend 0/1/2 width 1
+  event transitionend 0/1/3 font-weight 1
+  event transitionend 0/1/3 opacity 1
+  event transitionend 0/1/3 z-index 1
+  event transitionend 0/1/4 transform 1
+  event transitionend 0/1/5 transform 1
+  event transitionend 0/1/6 box-shadow 1
+  event transitionend 0/1/8 border-top-left-radius 1
+  event transitionend 0/1/10 opacity 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 width: 800px
+  | 0 margin-left: 0px
+  | 0 border-top-right-radius: 0px
+  | 0 opacity: 1
+  | 0 z-index: auto
+  | 0 font-weight: 400
+  | 0 transform: none
+  | 0 box-shadow: none
+  | 0 border-top-left-radius: 0px
+  | 0 flex-basis: auto
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 margin-left: 0px
+  | 0/0 border-top-right-radius: 0px
+  | 0/0 opacity: 1
+  | 0/0 z-index: auto
+  | 0/0 font-weight: 400
+  | 0/0 transform: none
+  | 0/0 box-shadow: none
+  | 0/0 border-top-left-radius: 0px
+  | 0/0 flex-basis: auto
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 border-top-right-radius: 0px
+  | 0/0/1 opacity: 1
+  | 0/0/1 z-index: auto
+  | 0/0/1 font-weight: 400
+  | 0/0/1 transform: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 border-top-left-radius: 0px
+  | 0/0/1 flex-basis: auto
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 margin-left: 0px
+  | 0/1 border-top-right-radius: 0px
+  | 0/1 opacity: 1
+  | 0/1 z-index: auto
+  | 0/1 font-weight: 400
+  | 0/1 transform: none
+  | 0/1 box-shadow: none
+  | 0/1 border-top-left-radius: 0px
+  | 0/1 flex-basis: auto
+  | 0/1/1 color: rgb(255, 255, 255)
+  | 0/1/1 background-color: rgb(0, 0, 255)
+  | 0/1/1 width: 10px
+  | 0/1/1 margin-left: 0px
+  | 0/1/1 border-top-right-radius: 0px
+  | 0/1/1 opacity: 1
+  | 0/1/1 z-index: auto
+  | 0/1/1 font-weight: 400
+  | 0/1/1 transform: none
+  | 0/1/1 box-shadow: none
+  | 0/1/1 border-top-left-radius: 0px
+  | 0/1/1 flex-basis: auto
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 background-color: rgba(0, 0, 0, 0)
+  | 0/1/2 width: 50px
+  | 0/1/2 margin-left: 20px
+  | 0/1/2 border-top-right-radius: 10%
+  | 0/1/2 opacity: 1
+  | 0/1/2 z-index: auto
+  | 0/1/2 font-weight: 400
+  | 0/1/2 transform: none
+  | 0/1/2 box-shadow: none
+  | 0/1/2 border-top-left-radius: 0px
+  | 0/1/2 flex-basis: auto
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 width: 10px
+  | 0/1/3 margin-left: 0px
+  | 0/1/3 border-top-right-radius: 0px
+  | 0/1/3 opacity: 0.2
+  | 0/1/3 z-index: 5
+  | 0/1/3 font-weight: 700
+  | 0/1/3 transform: none
+  | 0/1/3 box-shadow: none
+  | 0/1/3 border-top-left-radius: 0px
+  | 0/1/3 flex-basis: auto
+  | 0/1/4 color: rgb(0, 0, 0)
+  | 0/1/4 background-color: rgba(0, 0, 0, 0)
+  | 0/1/4 width: 10px
+  | 0/1/4 margin-left: 0px
+  | 0/1/4 border-top-right-radius: 0px
+  | 0/1/4 opacity: 1
+  | 0/1/4 z-index: auto
+  | 0/1/4 font-weight: 400
+  | 0/1/4 transform: matrix(0, 1, -1, 0, 100, 0)
+  | 0/1/4 box-shadow: none
+  | 0/1/4 border-top-left-radius: 0px
+  | 0/1/4 flex-basis: auto
+  | 0/1/5 color: rgb(0, 0, 0)
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 width: 10px
+  | 0/1/5 margin-left: 0px
+  | 0/1/5 border-top-right-radius: 0px
+  | 0/1/5 opacity: 1
+  | 0/1/5 z-index: auto
+  | 0/1/5 font-weight: 400
+  | 0/1/5 transform: matrix(2, 0, 0, 2, 0, 0)
+  | 0/1/5 box-shadow: none
+  | 0/1/5 border-top-left-radius: 0px
+  | 0/1/5 flex-basis: auto
+  | 0/1/6 color: rgb(0, 0, 0)
+  | 0/1/6 background-color: rgba(0, 0, 0, 0)
+  | 0/1/6 width: 10px
+  | 0/1/6 margin-left: 0px
+  | 0/1/6 border-top-right-radius: 0px
+  | 0/1/6 opacity: 1
+  | 0/1/6 z-index: auto
+  | 0/1/6 font-weight: 400
+  | 0/1/6 transform: none
+  | 0/1/6 box-shadow: rgb(255, 0, 0) 2px 4px 6px 0px
+  | 0/1/6 border-top-left-radius: 0px
+  | 0/1/6 flex-basis: auto
+  | 0/1/7 color: rgb(0, 0, 0)
+  | 0/1/7 background-color: rgba(0, 0, 0, 0)
+  | 0/1/7 width: 10px
+  | 0/1/7 margin-left: 0px
+  | 0/1/7 border-top-right-radius: 0px
+  | 0/1/7 opacity: 1
+  | 0/1/7 z-index: auto
+  | 0/1/7 font-weight: 400
+  | 0/1/7 transform: none
+  | 0/1/7 box-shadow: rgb(0, 0, 0) 4px 4px 4px 0px inset
+  | 0/1/7 border-top-left-radius: 0px
+  | 0/1/7 flex-basis: auto
+  | 0/1/8 color: rgb(0, 0, 0)
+  | 0/1/8 background-color: rgba(0, 0, 0, 0)
+  | 0/1/8 width: 10px
+  | 0/1/8 margin-left: 0px
+  | 0/1/8 border-top-right-radius: 0px
+  | 0/1/8 opacity: 1
+  | 0/1/8 z-index: auto
+  | 0/1/8 font-weight: 400
+  | 0/1/8 transform: none
+  | 0/1/8 box-shadow: none
+  | 0/1/8 border-top-left-radius: 10px
+  | 0/1/8 flex-basis: auto
+  | 0/1/9 color: rgb(0, 0, 0)
+  | 0/1/9 background-color: rgba(0, 0, 0, 0)
+  | 0/1/9 width: 10px
+  | 0/1/9 margin-left: 0px
+  | 0/1/9 border-top-right-radius: 0px
+  | 0/1/9 opacity: 1
+  | 0/1/9 z-index: auto
+  | 0/1/9 font-weight: 400
+  | 0/1/9 transform: none
+  | 0/1/9 box-shadow: none
+  | 0/1/9 border-top-left-radius: 0px
+  | 0/1/9 flex-basis: 100px
+  | 0/1/10 color: rgb(0, 0, 0)
+  | 0/1/10 background-color: rgba(0, 0, 0, 0)
+  | 0/1/10 width: 10px
+  | 0/1/10 margin-left: 0px
+  | 0/1/10 border-top-right-radius: 0px
+  | 0/1/10 opacity: 0
+  | 0/1/10 z-index: auto
+  | 0/1/10 font-weight: 400
+  | 0/1/10 transform: none
+  | 0/1/10 box-shadow: none
+  | 0/1/10 border-top-left-radius: 0px
+  | 0/1/10 flex-basis: auto

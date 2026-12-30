@@ -1,0 +1,167 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px/1 Ahem; }\nbody { margin: 0; }\nselect, ::picker(select) { appearance: base-select; }\nselect { position: absolute; left: 20px; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    select#s @ 20 20 60 24
+      option
+        span#a
+          "aa"
+      option
+        "b"
+        span#b
+          b
+            "bb"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- click 25 25 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1/0
+  event focusin 0/1/1/0
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- move 45 60
+  event pointerout 0/1/1
+  event pointerover 0/1/1/0/0
+  event pointerenter 0/1/1/0
+  event pointerenter 0/1/1/0/0
+  event pointermove 0/1/1/0/0
+  :hover 0/1/1/0 0/1/1/0/0
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- move 30 60
+  event pointerout 0/1/1/0/0
+  event pointerleave 0/1/1/0/0
+  event pointerover 0/1/1/0
+  event pointermove 0/1/1/0
+  :hover 0/1/1/0
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1/0 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- move 60 80
+  event pointerout 0/1/1/0
+  event pointerleave 0/1/1/0
+  event pointerover 0/1/1/1/1/0
+  event pointerenter 0/1/1/1
+  event pointerenter 0/1/1/1/1
+  event pointerenter 0/1/1/1/1/0
+  event pointermove 0/1/1/1/1/0
+  :hover 0/1/1/1 0/1/1/1/1 0/1/1/1/1/0
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1/1/1/0 0/1/1/1/1 0/1/1/1 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- move 30 80
+  event pointerout 0/1/1/1/1/0
+  event pointerleave 0/1/1/1/1/0
+  event pointerleave 0/1/1/1/1
+  event pointerover 0/1/1/1
+  event pointermove 0/1/1/1
+  :hover 0/1/1/1
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1/1 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- move 45 60
+  event pointerout 0/1/1/1
+  event pointerleave 0/1/1/1
+  event pointerover 0/1/1/0/0
+  event pointerenter 0/1/1/0
+  event pointerenter 0/1/1/0/0
+  event pointermove 0/1/1/0/0
+  :hover 0/1/1/0 0/1/1/0/0
+  :active
+  :focus 0/1/1/0
+  :focus-visible
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"

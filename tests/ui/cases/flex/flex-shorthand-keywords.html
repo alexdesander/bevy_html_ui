@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 600px; }
+#f > div { height: 10px; width: 100px; }
+#i1 { flex: auto; }
+#i2 { flex: none; }
+#i3 { flex: initial; }
+#i4 { flex: 1 1 50px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="i1"></div>
+  <div id="i2"></div>
+  <div id="i3"></div>
+  <div id="i4"></div>
+</div>
+</body></html>

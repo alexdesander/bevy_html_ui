@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- A slider thumb transitions its background color and border radius toward its :hover style, halfway after 200 ms of 400. -->
+<html><head>
+<style>
+body { margin: 0; background: white; }
+input { appearance: none; display: block; margin: 20px 10px; width: 160px; }
+input::-webkit-slider-runnable-track { height: 8px; background: rgb(120, 120, 120); }
+input::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -6px; background: rgb(0, 0, 0); transition: background-color 400ms linear, border-radius 400ms linear; }
+input::-webkit-slider-thumb:hover { background: rgb(200, 0, 200); border-radius: 8px; }
+</style>
+</head><body><input type="range" value="50"></body></html>

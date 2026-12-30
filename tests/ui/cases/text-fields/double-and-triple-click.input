@@ -1,0 +1,15 @@
+click 30 15 1
+click 30 15 2
+click 30 15 3
+key ArrowRight
+click 110 15 1
+click 110 15 2
+key ArrowRight
+click 170 15 1
+click 170 15 2
+key ArrowRight
+click 330 15 1
+click 330 15 2
+key ArrowRight
+click 380 15 1
+click 380 15 2

@@ -1,0 +1,47 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | padding-left: 0px
+  head
+    | color: rgb(0, 0, 0)
+    | padding-left: 0px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | padding-left: 0px
+      "\nbody { color: rgb(1, 1, 1); }\n.a { color: var(--missing, rgb(2, 2, 2)); }\n.b { color: var(--missing, var(--also-missing, rgb(3, 3, 3))); }\n.c { --c: rgb(4, 4, 4); color: var(--c, rgb(5, 5, 5)); }\n.d { padding-left: var(--missing, 6px); }\n.e { padding-left: var(--missing); color: var(--missing); }\n.f { --f: var(--missing, 7px); padding-left: var(--f); }\n"
+    "\n"
+  body
+    | color: rgb(1, 1, 1)
+    | padding-left: 0px
+    "\n"
+    p.a
+      | color: rgb(2, 2, 2)
+      | padding-left: 0px
+      "a"
+    "\n"
+    p.b
+      | color: rgb(3, 3, 3)
+      | padding-left: 0px
+      "b"
+    "\n"
+    p.c
+      | color: rgb(4, 4, 4)
+      | padding-left: 0px
+      "c"
+    "\n"
+    p.d
+      | color: rgb(1, 1, 1)
+      | padding-left: 6px
+      "d"
+    "\n"
+    p.e
+      | color: rgb(1, 1, 1)
+      | padding-left: 0px
+      "e"
+    "\n"
+    p.f
+      | color: rgb(1, 1, 1)
+      | padding-left: 7px
+      "f"
+    "\n\n"

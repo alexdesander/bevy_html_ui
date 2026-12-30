@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group interact: input steps (.input) recorded with the events, states, focus and scroll offsets after each. `::-webkit-scrollbar` width and height size the scrollbars, `display: none` on it and `scrollbar-width: none` hide them, and `scrollbar-width: thin` gives 10 px. -->
+<html><head>
+<style>
+body { margin: 0; }
+div.s { position: absolute; width: 100px; height: 100px; overflow: scroll; }
+.fill { height: 50px; background: #888; }
+#a { left: 10px; top: 10px; } #a::-webkit-scrollbar { width: 8px; height: 20px; }
+#b { left: 150px; top: 10px; } #b::-webkit-scrollbar { display: none; }
+#c { left: 290px; top: 10px; scrollbar-width: none; }
+#d { left: 430px; top: 10px; scrollbar-width: thin; }
+#e { left: 570px; top: 10px; } #e::-webkit-scrollbar { width: 0; height: 30px; }
+</style>
+</head><body>
+<div class="s" id="a"><div class="fill"></div></div>
+<div class="s" id="b"><div class="fill"></div></div>
+<div class="s" id="c"><div class="fill"></div></div>
+<div class="s" id="d"><div class="fill"></div></div>
+<div class="s" id="e"><div class="fill"></div></div>
+</body></html>

@@ -1,0 +1,541 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | animation-name: none
+  | animation-duration: 0s
+  | animation-timing-function: ease
+  | animation-delay: 0s
+  | animation-iteration-count: 1
+  | animation-direction: normal
+  | animation-fill-mode: none
+  | animation-play-state: running
+  head
+    | animation-name: none
+    | animation-duration: 0s
+    | animation-timing-function: ease
+    | animation-delay: 0s
+    | animation-iteration-count: 1
+    | animation-direction: normal
+    | animation-fill-mode: none
+    | animation-play-state: running
+    "\n"
+    style
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { animation: spin; }\n#p1 { animation: spin 1s; }\n#p2 { animation: 1s spin; }\n#p3 { animation: spin 1s 2s; }\n#p4 { animation: spin 1s ease-in 2s infinite alternate both paused; }\n#p5 { animation: paused both alternate infinite 2s ease-in 1s spin; }\n#p6 { animation: none; }\n#p7 { animation: ease; }\n#p8 { animation: ease ease; }\n#p9 { animation: ease ease ease; }\n#p10 { animation: infinite; }\n#p11 { animation: infinite infinite; }\n#p12 { animation: forwards; }\n#p13 { animation: forwards forwards; }\n#p14 { animation: both forwards; }\n#p15 { animation: reverse; }\n#p16 { animation: reverse reverse; }\n#p17 { animation: paused; }\n#p18 { animation: paused paused; }\n#p19 { animation: running running; }\n#p20 { animation: normal; }\n#p21 { animation: normal normal; }\n#p22 { animation: normal normal normal; }\n#p23 { animation: none none; }\n#p24 { animation: spin, fade 2s; }\n#p25 { animation: spin 1s, none; }\n#p26 { animation: none, spin; }\n#p27 { animation: 2 spin; }\n#p28 { animation: spin 2; }\n#p29 { animation: spin 2.5 1s; }\n#p30 { animation: spin, ; }\n#p31 { animation: spin fade; }\n#p32 { animation: \"spin\" 1s; }\n#p33 { animation: initial; }\n#p34 { animation: default; }\n#p35 { animation: inherit 1s; }\n#p36 { animation: 1s 2s 3s; }\n#p37 { animation: linear spin; }\n#p38 { animation: spin linear; }\n#p39 { animation: steps(2) spin; }\n#p40 { animation: spin -1s; }\n#p41 { animation: spin 1s -1s; }\n#p42 { animation: auto spin; }\n#p43 { animation: spin auto; }\n#p44 { animation: none 1s; }\n#p45 { animation: 1s none; }\n#p46 { animation: infinite 1s infinite; }\n#p47 { animation-duration: 9s; animation: spin; }\n#p48 { animation: spin 1s; animation-delay: 3s, 4s; }\n#p49 { animation: a 1s, b 2s, c 3s; animation-iteration-count: 2, 3; }\n"
+    "\n"
+  body
+    | animation-name: none
+    | animation-duration: 0s
+    | animation-timing-function: ease
+    | animation-delay: 0s
+    | animation-iteration-count: 1
+    | animation-direction: normal
+    | animation-fill-mode: none
+    | animation-play-state: running
+    "\n"
+    p#p0
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p1
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p2
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p3
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 2s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p4
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease-in
+      | animation-delay: 2s
+      | animation-iteration-count: infinite
+      | animation-direction: alternate
+      | animation-fill-mode: both
+      | animation-play-state: paused
+    "\n"
+    p#p5
+      | animation-name: spin
+      | animation-duration: 2s
+      | animation-timing-function: ease-in
+      | animation-delay: 1s
+      | animation-iteration-count: infinite
+      | animation-direction: alternate
+      | animation-fill-mode: both
+      | animation-play-state: paused
+    "\n"
+    p#p6
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p7
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p8
+      | animation-name: ease
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p9
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p10
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: infinite
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p11
+      | animation-name: infinite
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: infinite
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p12
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: forwards
+      | animation-play-state: running
+    "\n"
+    p#p13
+      | animation-name: forwards
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: forwards
+      | animation-play-state: running
+    "\n"
+    p#p14
+      | animation-name: forwards
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: both
+      | animation-play-state: running
+    "\n"
+    p#p15
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: reverse
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p16
+      | animation-name: reverse
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: reverse
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p17
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: paused
+    "\n"
+    p#p18
+      | animation-name: paused
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: paused
+    "\n"
+    p#p19
+      | animation-name: running
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p20
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p21
+      | animation-name: normal
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p22
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p23
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p24
+      | animation-name: spin, fade
+      | animation-duration: 0s, 2s
+      | animation-timing-function: ease, ease
+      | animation-delay: 0s, 0s
+      | animation-iteration-count: 1, 1
+      | animation-direction: normal, normal
+      | animation-fill-mode: none, none
+      | animation-play-state: running, running
+    "\n"
+    p#p25
+      | animation-name: spin, none
+      | animation-duration: 1s, 0s
+      | animation-timing-function: ease, ease
+      | animation-delay: 0s, 0s
+      | animation-iteration-count: 1, 1
+      | animation-direction: normal, normal
+      | animation-fill-mode: none, none
+      | animation-play-state: running, running
+    "\n"
+    p#p26
+      | animation-name: none, spin
+      | animation-duration: 0s, 0s
+      | animation-timing-function: ease, ease
+      | animation-delay: 0s, 0s
+      | animation-iteration-count: 1, 1
+      | animation-direction: normal, normal
+      | animation-fill-mode: none, none
+      | animation-play-state: running, running
+    "\n"
+    p#p27
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 2
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p28
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 2
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p29
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 2.5
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p30
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p31
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p32
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p33
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p34
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p35
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p36
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p37
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: linear
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p38
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: linear
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p39
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: steps(2)
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p40
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: -1s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p41
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: -1s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p42
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p43
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p44
+      | animation-name: none
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p45
+      | animation-name: none
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p46
+      | animation-name: infinite
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: infinite
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p47
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p48
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 3s, 4s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p49
+      | animation-name: a, b, c
+      | animation-duration: 1s, 2s, 3s
+      | animation-timing-function: ease, ease, ease
+      | animation-delay: 0s, 0s, 0s
+      | animation-iteration-count: 2, 3
+      | animation-direction: normal, normal, normal
+      | animation-fill-mode: none, none, none
+      | animation-play-state: running, running, running
+    "\n\n"

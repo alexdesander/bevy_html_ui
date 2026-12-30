@@ -1,0 +1,4 @@
+focus #a
+select #a 1 6
+class #a +on
+wait 200

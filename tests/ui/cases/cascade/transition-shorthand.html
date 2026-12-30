@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- What `transition` sets: each part, defaults, lists, and invalid values. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { transition: opacity 1s; }
+#p1 { transition: 1s; }
+#p2 { transition: 1s 2s; }
+#p3 { transition: opacity 1s 2s ease-in; }
+#p4 { transition: ease-in 1s opacity 2s; }
+#p5 { transition: all 0s ease 0s; }
+#p6 { transition: none; }
+#p7 { transition: none 1s; }
+#p8 { transition: opacity; }
+#p9 { transition: linear; }
+#p10 { transition: 2s linear 1s color; }
+#p11 { transition: opacity 1s, color 2s; }
+#p12 { transition: opacity 1s, none; }
+#p13 { transition: none, opacity 1s; }
+#p14 { transition: all, opacity; }
+#p15 { transition: allow-discrete; }
+#p16 { transition: display 1s allow-discrete; }
+#p17 { transition: allow-discrete opacity 1s; }
+#p18 { transition: normal 1s; }
+#p19 { transition: opacity 1s, transform 2s allow-discrete, color; }
+#p20 { transition: 1s 2s 3s; }
+#p21 { transition: opacity color; }
+#p22 { transition: ease ease; }
+#p23 { transition: 1s linear ease; }
+#p24 { transition: opacity 1s,; }
+#p25 { transition: bogus 1s; }
+#p26 { transition: steps(2, start) 100ms margin-left; }
+#p27 { transition: cubic-bezier(0, 1, 1, 0) 1s width; }
+#p28 { transition: initial; }
+#p29 { transition: inherit; }
+#p30 { transition: opacity 1s initial; }
+#p31 { transition: -1s opacity; }
+#p32 { transition: 1s -1s; }
+#p33 { transition: allow-discrete normal; }
+#p34 { transition: opacity 1s allow-discrete, opacity 2s normal; }
+#p35 { transition-duration: 9s; transition: opacity; }
+#p36 { transition: opacity 1s; transition-delay: 3s, 4s; }
+#p37 { transition: opacity 1s; transition-property: color, width; }
+#p38 { transition: opacity 1s 2s; transition: bogus bogus; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+</body></html>

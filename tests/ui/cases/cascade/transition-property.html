@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- `transition-property`: keywords, names and lists; invalid lists are dropped whole. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { transition-property: left; transition-property: all; }
+#p1 { transition-property: left; transition-property: none; }
+#p2 { transition-property: left; transition-property: opacity; }
+#p3 { transition-property: left; transition-property: OPACITY; }
+#p4 { transition-property: left; transition-property: Color, opacity; }
+#p5 { transition-property: left; transition-property: opacity, all; }
+#p6 { transition-property: left; transition-property: all, all; }
+#p7 { transition-property: left; transition-property: bogus; }
+#p8 { transition-property: left; transition-property: opacity, bogus, -x-y; }
+#p9 { transition-property: left; transition-property: width, none; }
+#p10 { transition-property: left; transition-property: none, width; }
+#p11 { transition-property: left; transition-property: initial; }
+#p12 { transition-property: left; transition-property: inherit; }
+#p13 { transition-property: left; transition-property: opacity, initial; }
+#p14 { transition-property: left; transition-property: default; }
+#p15 { transition-property: left; transition-property: opacity,; }
+#p16 { transition-property: left; transition-property: , opacity; }
+#p17 { transition-property: left; transition-property: 1px; }
+#p18 { transition-property: left; transition-property: "opacity"; }
+#p19 { transition-property: left; transition-property: opacity color; }
+#p20 { transition-property: left; transition-property: --custom; }
+#p21 { transition-property: left; transition-property: margin; }
+#p22 { transition-property: left; transition-property: background; }
+#p23 { transition-property: left; transition-property: transition; }
+#p24 { transition-property: left; transition-property: unset, opacity; }
+#p25 { transition-property: left; transition-property: inherit, opacity; }
+#p26 { transition-property: left; transition-property: revert; }
+#p27 { transition-property: left; transition-property: opacity, revert; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+</body></html>

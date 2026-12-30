@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Boxes thinner than a pixel, down to the size at which nothing is painted,
+     and an ordinary one. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+div { height: 30px; top: 10px; background: red; }
+#a { left: 10px; width: 0.4px; }
+#b { left: 20.4px; width: 0.4px; }
+#c { left: 30.5px; width: 0.5px; }
+#d { left: 40px; width: 0.07px; }
+#e { left: 50px; width: 0.06px; }
+#f { left: 60px; width: 30px; height: 0.3px; }
+#g { left: 10px; top: 60px; width: 100px; height: 100px; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+</body></html>

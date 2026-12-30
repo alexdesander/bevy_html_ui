@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!-- Background longhands inherited, reset and overridden one at a time: none of it reaches other elements. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+section { color: rgb(9, 8, 7); background: linear-gradient(red, currentcolor) right 1em top 2px / 3px 4px space round content-box padding-box, radial-gradient(blue 1em, lime) rgb(4, 5, 6); }
+#i0 { background-image: inherit; }
+#i1 { background-position-x: inherit; }
+#i2 { background-position-y: inherit; background-image: linear-gradient(red), none, none; }
+#i3 { background-size: inherit; background-image: inherit; font-size: 30px; }
+#i4 { background-repeat: inherit; background-image: none, none; }
+#i5 { background-origin: inherit; background-clip: inherit; background-image: inherit; color: lime; }
+#i6 { background: inherit; background-size: 7px; }
+#i7 { background-size: 7px; background: inherit; }
+#i8 { background: inherit; background-image: initial; background-color: unset; }
+#i9 { background: inherit; background: unset; }
+#i10 { background: initial; background-color: inherit; }
+#i11 { background-position: inherit; background-position-x: 9px; background-image: inherit; }
+#i12 { background: inherit; }
+#i12 b { background-image: inherit; background-size: inherit; background-position: 1px 1px; color: lime; }
+#i12 b i { background-repeat: inherit; background-position: inherit; background-image: none, none, none; }
+#i13 { background: linear-gradient(red) 5px 6px / 7px !important; background-size: 1px; background-repeat: space !important; background-image: none; }
+#i14 { background-size: 1px !important; background: linear-gradient(red) 5px 6px / 7px 8px; }
+#i15 { background-position-y: 1px !important; background: linear-gradient(red) 5px 6px !important; }
+#i16 { background: linear-gradient(red) 5px 6px !important; background-position-y: 1px !important; }
+#i17 { --a: linear-gradient(red) 5px 6px / 7px no-repeat, content-box blue; background: var(--a); background-clip: border-box; }
+#i18 { --a: linear-gradient(red) 5px 6px 7px; background: lime; background: var(--a); }
+#i19 { --s: inherit; background-image: inherit; background-size: 1px; background-size: var(--s); }
+#i20 { --s: initial; background-image: inherit; background-size: 1px; background-size: var(--s, 9px); }
+#i21 { background-repeat: round; background-repeat: var(--missing); background-image: inherit; }
+#i22 { --r: 3px; background: radial-gradient(var(--r) calc(var(--r) * 2) at var(--r), red var(--r), blue) var(--r) / var(--r); background-origin: var(--r); }
+#i23 { --n: none; background-image: var(--n), linear-gradient(red), var(--n); background-size: var(--x, 1px, 2px), 3px; }
+#i24 { --p: right; background-position: var(--p) 1px top 2px; background-position-x: 4px; }
+#i25 { --p: right; background-position-x: 4px; background-position: var(--p) 1px top 2px; }
+p { background: linear-gradient(lime) 1px 2px / 3px round; }
+p.q { background-size: initial; }
+p.q.r { background-image: unset; background-repeat: space; }
+</style>
+</head><body>
+<section><div></div><div id="i0"></div><div id="i1"></div><div id="i2"></div><div id="i3"></div><div id="i4"></div><div id="i5"></div><div id="i6"></div><div id="i7"></div><div id="i8"></div><div id="i9"></div><div id="i10"></div><div id="i11"></div><div id="i12"><b><i></i></b><b></b></div><div id="i13"></div><div id="i14"></div><div id="i15"></div><div id="i16"></div><div id="i17"></div><div id="i18"></div><div id="i19"></div><div id="i20"></div><div id="i21"></div><div id="i22"></div><div id="i23"></div><div id="i24"></div><div id="i25"></div><p></p><p class="q"></p><p class="q r"></p><p style="background: none"></p><p style="background-image: inherit"></p><div></div></section>
+</body></html>

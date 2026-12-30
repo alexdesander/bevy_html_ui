@@ -1,0 +1,9 @@
+li:first-child
+li:last-child
+:only-child
+span:only-child
+p:only-child
+body > :first-child
+body > :last-child
+li:first-child:last-child
+:first-child:last-child

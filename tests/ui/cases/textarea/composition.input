@@ -1,0 +1,9 @@
+focus #t
+select #t 6 10
+compose ka
+compose か
+commit 蚊
+key Enter
+compose ki
+commit 木
+focus #b

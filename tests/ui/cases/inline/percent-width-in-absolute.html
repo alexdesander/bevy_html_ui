@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; }
+.c { position: relative; width: 200px; height: 60px; }
+.a { position: absolute; }
+i { display: inline-block; width: 50%; height: 10px; }
+</style>
+</head><body>
+<div class="c"><div class="a">aa <i>b</i></div></div>
+<div class="c"><div class="a">aaaa aaaa aaaa <i></i></div></div>
+<div class="c"><div class="a"><i style="width: 100%">bb</i></div></div>
+<div class="c"><div class="a">aaa bbbb cccc</div></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; width: 200px"><div>aaa bbbb cccc</div></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; width: 200px"><div>aa <i>b</i></div></div>
+</body></html>

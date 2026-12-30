@@ -1,0 +1,24 @@
+focus #t
+type ab cd ef gh
+style #t white-space nowrap
+key ArrowLeft
+style #t white-space pre-wrap
+key ArrowRight
+compose kl
+style #t white-space pre
+compose klm
+style #t white-space pre-line
+compose klmn
+compose-cancel
+style #t white-space nowrap
+type x
+focus #i
+type ab cd ef gh
+style #i white-space nowrap
+key ArrowLeft
+compose kl
+style #i white-space pre-wrap
+compose klm
+commit klm
+style #i white-space pre
+type z

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- maxlength stops typing at its length in UTF-16 code units; a readonly field moves its caret but takes no text and no deletion. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; }
+input { font: 20px Ahem; display: block; margin: 4px; }
+</style>
+</head><body>
+<input id="m" maxlength="3" size="6"><input id="r" readonly value="abc" size="6"><input id="z" maxlength="0" size="6">
+</body></html>

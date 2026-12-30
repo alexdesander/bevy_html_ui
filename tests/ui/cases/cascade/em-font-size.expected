@@ -1,0 +1,68 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-size: 16px
+  | padding-left: 0px
+  | margin-left: 0px
+  | border-top-width: 0px
+  head
+    | font-size: 16px
+    | padding-left: 0px
+    | margin-left: 0px
+    | border-top-width: 0px
+    "\n"
+    style
+      | font-size: 16px
+      | padding-left: 0px
+      | margin-left: 0px
+      | border-top-width: 0px
+      "\nbody { font-size: 10px; }\n.a { font-size: 2em; padding-left: 1em; margin-left: 0.5em; }\n.b { font-size: 150%; padding-left: 2em; }\n.c { font-size: 1.5em; }\n.d { font-size: 0.5em; border: 0.1em solid; }\n"
+    "\n"
+  body
+    | font-size: 10px
+    | padding-left: 0px
+    | margin-left: 8px
+    | border-top-width: 0px
+    "\n"
+    div.a
+      | font-size: 20px
+      | padding-left: 20px
+      | margin-left: 10px
+      | border-top-width: 0px
+      "a"
+      div.a
+        | font-size: 40px
+        | padding-left: 40px
+        | margin-left: 20px
+        | border-top-width: 0px
+        "nested a"
+      div.b
+        | font-size: 30px
+        | padding-left: 60px
+        | margin-left: 0px
+        | border-top-width: 0px
+        "b in a"
+    "\n"
+    div.c
+      | font-size: 15px
+      | padding-left: 0px
+      | margin-left: 0px
+      | border-top-width: 0px
+      div.c
+        | font-size: 22.5px
+        | padding-left: 0px
+        | margin-left: 0px
+        | border-top-width: 0px
+        div.c
+          | font-size: 33.75px
+          | padding-left: 0px
+          | margin-left: 0px
+          | border-top-width: 0px
+          "ccc"
+    "\n"
+    div.d
+      | font-size: 5px
+      | padding-left: 0px
+      | margin-left: 0px
+      | border-top-width: 1px
+      "d"
+    "\n\n"

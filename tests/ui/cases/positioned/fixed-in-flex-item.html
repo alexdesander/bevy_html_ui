@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; position: relative; width: 300px; height: 100px; margin: 20px; justify-content: center; align-items: center; }
+#i { width: 100px; height: 50px; position: relative; }
+#x { position: fixed; width: 10px; height: 10px; }
+#y { position: fixed; right: 0; top: 50%; width: 10px; height: 10px; }
+#z { position: fixed; width: 10px; height: 10px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="i">
+    <div id="x"></div>
+    <div id="y"></div>
+  </div>
+  <div id="z"></div>
+</div>
+</body></html>

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Group viewport-bars: the viewport's scrollbars, styled by ::-webkit-scrollbar rules that reach the root scroller as in Chromium (the body's where they style it, else the root element's), with elementsFromPoint over them. html::-webkit-scrollbar gives the horizontal bar its height. -->
+<html><head>
+<style>
+html { overflow: auto; }
+body { margin: 0; }
+html::-webkit-scrollbar { height: 14px; }
+.fill { width: 3000px; height: 100px; background: #888; }
+</style>
+</head><body>
+<div class="fill"></div>
+</body></html>

@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 50px; height: 40px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 5px 5px / 20px 16px; }\n#d1 { left: 63px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -5px -5px / 20px 16px; }\n#d2 { left: 121px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 45px 30px / 20px 16px no-repeat; }\n#d3 { left: 5px; top: 53px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -12px -10px / 20px 16px no-repeat; }\n#d4 { left: 63px; top: 53px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 50% / 20px 16px no-repeat; }\n#d5 { left: 121px; top: 53px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 100% 100% / 20px 16px no-repeat; }\n#d6 { left: 5px; top: 101px; background: linear-gradient(125deg, #f00 45%, #00f 45%) right 5px bottom 3px / 20px 16px no-repeat; }\n#d7 { left: 63px; top: 101px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 70px 0 / 20px 16px no-repeat; }\n#d8 { left: 121px; top: 101px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 70px 10px / 20px 16px repeat-x; }\n#d9 { left: 5px; top: 149px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 25% 75% / 20px 16px; }\n#d10 { left: 63px; top: 149px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 7px 3px / 20px 16px space; }\n#d11 { left: 121px; top: 149px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 7px 3px / 17px 14px round; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 50 40
+    "\n"
+    div#d1 @ 63 5 50 40
+    "\n"
+    div#d2 @ 121 5 50 40
+    "\n"
+    div#d3 @ 5 53 50 40
+    "\n"
+    div#d4 @ 63 53 50 40
+    "\n"
+    div#d5 @ 121 53 50 40
+    "\n"
+    div#d6 @ 5 101 50 40
+    "\n"
+    div#d7 @ 63 101 50 40
+    "\n"
+    div#d8 @ 121 101 50 40
+    "\n"
+    div#d9 @ 5 149 50 40
+    "\n"
+    div#d10 @ 63 149 50 40
+    "\n"
+    div#d11 @ 121 149 50 40
+    "\n\n"

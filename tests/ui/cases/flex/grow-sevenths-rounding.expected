@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 15
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; width: 100px; }\n#f > div { flex: 1; height: 5px; }\n#g { display: flex; width: 100px; }\n#g > div { flex: 1 1 0; height: 5px; }\n#g > :nth-child(odd) { flex-grow: 2.5; }\n#h { display: flex; width: 100px; }\n#h > div { width: 20px; flex-shrink: 1; height: 5px; }\n"
+    "\n"
+  body @ 0 0 800 15
+    "\n"
+    div#f @ 0 0 100 5
+      "\n  "
+      div#a1 @ 0 0 14.28125 5
+      div#a2 @ 14.28125 0 14.296875 5
+      div#a3 @ 28.578125 0 14.28125 5
+      div#a4 @ 42.859375 0 14.296875 5
+      div#a5 @ 57.15625 0 14.28125 5
+      div#a6 @ 71.4375 0 14.28125 5
+      div#a7 @ 85.71875 0 14.28125 5
+      "\n"
+    "\n"
+    div#g @ 0 5 100 5
+      "\n  "
+      div#b1 @ 0 5 19.234375 5
+      div#b2 @ 19.234375 5 7.6875 5
+      div#b3 @ 26.921875 5 19.234375 5
+      div#b4 @ 46.15625 5 7.6875 5
+      div#b5 @ 53.84375 5 19.234375 5
+      div#b6 @ 73.078125 5 7.6875 5
+      div#b7 @ 80.765625 5 19.234375 5
+      "\n"
+    "\n"
+    div#h @ 0 10 100 5
+      "\n  "
+      div#c1 @ 0 10 14.296875 5
+      div#c2 @ 14.296875 10 14.28125 5
+      div#c3 @ 28.578125 10 14.296875 5
+      div#c4 @ 42.875 10 14.28125 5
+      div#c5 @ 57.15625 10 14.28125 5
+      div#c6 @ 71.4375 10 14.28125 5
+      div#c7 @ 85.71875 10 14.28125 5
+      "\n"
+    "\n\n"

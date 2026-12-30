@@ -1,0 +1,86 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#s { position: absolute; left: 0; top: 0; width: 200px; height: 200px; overflow-y: scroll; overflow-x: hidden; background: #ccc; }\n#s div { height: 1000px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#s @ 0 0 200 200
+      div @ 0 0 185 1000
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 192 30
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- down 192 30 left
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- move 192 80
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 305
+  at 0/1/1 0
+- up 192 80 left
+  event pointerup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 305
+  at 0/1/1 0
+- click 192 180 1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 480
+  at 0/1/1 0
+- click 192 25 1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 305
+  at 0/1/1 0

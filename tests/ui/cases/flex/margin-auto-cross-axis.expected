@@ -1,0 +1,31 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 200
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n.f { display: flex; width: 300px; height: 100px; }\n.f > div { width: 40px; height: 20px; }\n#a { margin-top: auto; }\n#b { margin-bottom: auto; }\n#c { margin: auto 0; }\n#d { margin: auto; }\n#e { margin-top: auto; align-self: flex-start; }\n#g { display: flex; flex-direction: column; width: 300px; height: 100px; }\n#g > div { width: 40px; height: 20px; }\n#h { margin-left: auto; }\n#i { margin: 0 auto; }\n#j { margin-right: auto; align-self: flex-end; }\n"
+    "\n"
+  body @ 0 0 800 200
+    "\n"
+    div.f @ 0 0 300 100
+      "\n  "
+      div#a @ 0 80 40 20
+      "\n  "
+      div#b @ 40 0 40 20
+      "\n  "
+      div#c @ 80 40 40 20
+      "\n  "
+      div#d @ 170 40 40 20
+      "\n  "
+      div#e @ 260 80 40 20
+      "\n"
+    "\n"
+    div#g @ 0 100 300 100
+      "\n  "
+      div#h @ 260 100 40 20
+      "\n  "
+      div#i @ 130 120 40 20
+      "\n  "
+      div#j @ 0 140 40 20
+      "\n"
+    "\n\n"

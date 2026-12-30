@@ -1,0 +1,91 @@
+@font-face { font-family: Archivo; src: url(../settings/Archivo.ttf) }
+
+html {
+    --yellow: #ffc83d;
+    --ink: #2f2e3a;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    font: 700 26px/1 Archivo;
+    color: var(--ink);
+}
+
+/* The plate */
+.plate {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid var(--ink);
+    border-left-width: 26px;
+    border-radius: 12px;
+    background: white;
+    font-size: 48px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* The screen */
+.screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 26px 32px;
+    background: var(--yellow);
+}
+
+.row { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+
+input, button { font: inherit; color: inherit; margin: 0; cursor: pointer; }
+
+input[type=text] {
+    width: 250px;
+    box-sizing: border-box;
+    padding: 11px 14px;
+    border: 4px solid var(--ink);
+    border-radius: 10px;
+    background: white;
+    cursor: text;
+}
+input[type=text]:focus { background: #fff3d0; }
+
+.paints { display: flex; justify-content: space-between; width: 250px; }
+input[type=radio] {
+    appearance: none;
+    width: 50px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 4px solid var(--ink);
+    border-radius: 25px;
+    transition: transform 120ms;
+}
+input[type=radio]:hover { transform: scale(1.12); }
+input[type=radio]:checked { box-shadow: 0 0 0 5px var(--yellow), 0 0 0 9px var(--ink); }
+[value=yellow] { background: #ffb52e; }
+[value=red] { background: #e4503c; }
+[value=green] { background: #3fae7c; }
+[value=purple] { background: #8457d6; }
+
+input[type=range] { appearance: none; width: 250px; height: 44px; background: none; }
+input[type=range]::-webkit-slider-runnable-track { height: 12px; border-radius: 6px; background: var(--ink); }
+input[type=range]::-webkit-slider-thumb {
+    appearance: none;
+    width: 28px;
+    height: 44px;
+    margin-top: -16px;
+    border: 4px solid var(--ink);
+    border-radius: 8px;
+    background: white;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: var(--ink);
+    color: white;
+}
+button:hover, button:focus { background: #e0522d; }
+button:active { transform: translateY(3px); }

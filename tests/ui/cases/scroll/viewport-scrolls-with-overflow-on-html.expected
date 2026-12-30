@@ -1,0 +1,13 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 785 1020
+  head
+    "\n"
+    style
+      "\nhtml { overflow: auto; }\nbody { margin: 0; }\n.tall { height: 1000px; background: #888; }\n.fix { position: fixed; right: 0; top: 0; width: 30px; height: 30px; background: #c00; }\n.pct { width: 50%; height: 20px; background: #444; }\n"
+    "\n"
+  body @ 0 0 785 1020
+    "\n"
+    div.pct @ 0 0 392.5 20
+    div.tall @ 0 20 785 1000
+    div.fix @ 755 0 30 30
+    "\n\n"

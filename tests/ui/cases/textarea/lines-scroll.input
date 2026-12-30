@@ -1,0 +1,40 @@
+focus #t
+key Ctrl+a
+select #t 19 19
+key ArrowRight
+key ArrowLeft
+key ArrowUp
+key ArrowUp
+key Shift+ArrowUp
+key Shift+ArrowUp
+key Shift+ArrowUp
+scroll #t 0 60
+select #t 0 0
+key ArrowLeft
+key Backspace
+select #t 1 1
+key ArrowDown
+key Shift+ArrowDown
+key Shift+ArrowDown
+key Shift+ArrowDown
+key Shift+ArrowDown
+key Ctrl+Home
+key Ctrl+End
+scroll #t 0 0
+key ArrowRight
+key Shift+ArrowRight
+key Shift+ArrowDown
+key Delete
+scroll #t 0 20
+click 23 33
+down 23 33
+move 43 21
+up 43 21
+focus #i
+key Ctrl+a
+select #i 12 12
+key ArrowRight
+key ArrowLeft
+select #i 0 0
+key ArrowLeft
+key Backspace

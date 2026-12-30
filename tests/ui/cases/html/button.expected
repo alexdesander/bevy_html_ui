@@ -1,0 +1,17 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    button [type="button"]
+      "Press "
+      b
+        "me"
+    "\n"
+    div
+      button.a
+        "one"
+      " "
+      button.b
+        "two"
+    "\n\n"

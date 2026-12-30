@@ -1,0 +1,79 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | box-shadow: none
+  head
+    | box-shadow: none
+    "\n"
+    style
+      | box-shadow: none
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { box-shadow: 1px 2px }\n#p1 { box-shadow: 1px 2px 3px 4px red inset }\n#p2 { box-shadow: inset red 1px 2px }\n#p3 { box-shadow: red inset 1px 2px 3px }\n#p4 { box-shadow: 1px 2px inset red }\n#p5 { box-shadow: 1em -2em .5em -1em }\n#p6 { box-shadow: 0 0 5px, inset 1px 1px blue, 2px 2px 2px rgba(0, 0, 0, .5) }\n#p7 { box-shadow: none }\n#p8 { box-shadow: 1px 1px; box-shadow: 1px }\n#p9 { box-shadow: 1px 1px -1px }\n#p10 { box-shadow: 1px 1px 1px 1px 1px }\n#p11 { box-shadow: 1px 1px inset inset }\n#p12 { box-shadow: red 1px 1px blue }\n#p13 { box-shadow: none, 1px 1px }\n#p14 { box-shadow: 1px red 1px }\n#p15 { box-shadow: 1px 1px, }\n#p16 { box-shadow: 10% 1px }\n#p17 { box-shadow: calc(1em + 1px) calc(2px - 1em) calc(1px - 1em) 1vw }\n#p18 { box-shadow: 1px 1px currentcolor; color: lime }\n#p19 { box-shadow: 1px 1px transparent }\n#p20 { box-shadow: 1 1 }\n#p21 { box-shadow: 0 0 0 1px red; box-shadow: initial }\n"
+    "\n"
+  body
+    | box-shadow: none
+    "\n"
+    p#p0
+      | box-shadow: rgb(1, 2, 3) 1px 2px 0px 0px
+    "\n"
+    p#p1
+      | box-shadow: rgb(255, 0, 0) 1px 2px 3px 4px inset
+    "\n"
+    p#p2
+      | box-shadow: rgb(255, 0, 0) 1px 2px 0px 0px inset
+    "\n"
+    p#p3
+      | box-shadow: rgb(255, 0, 0) 1px 2px 3px 0px inset
+    "\n"
+    p#p4
+      | box-shadow: rgb(255, 0, 0) 1px 2px 0px 0px inset
+    "\n"
+    p#p5
+      | box-shadow: rgb(1, 2, 3) 10px -20px 5px -10px
+    "\n"
+    p#p6
+      | box-shadow: rgb(1, 2, 3) 0px 0px 5px 0px, rgb(0, 0, 255) 1px 1px 0px 0px inset, rgba(0, 0, 0, 0.5) 2px 2px 2px 0px
+    "\n"
+    p#p7
+      | box-shadow: none
+    "\n"
+    p#p8
+      | box-shadow: rgb(1, 2, 3) 1px 1px 0px 0px
+    "\n"
+    p#p9
+      | box-shadow: none
+    "\n"
+    p#p10
+      | box-shadow: none
+    "\n"
+    p#p11
+      | box-shadow: none
+    "\n"
+    p#p12
+      | box-shadow: none
+    "\n"
+    p#p13
+      | box-shadow: none
+    "\n"
+    p#p14
+      | box-shadow: none
+    "\n"
+    p#p15
+      | box-shadow: none
+    "\n"
+    p#p16
+      | box-shadow: none
+    "\n"
+    p#p17
+      | box-shadow: rgb(1, 2, 3) 11px -8px 0px 8px
+    "\n"
+    p#p18
+      | box-shadow: rgb(0, 255, 0) 1px 1px 0px 0px
+    "\n"
+    p#p19
+      | box-shadow: rgba(0, 0, 0, 0) 1px 1px 0px 0px
+    "\n"
+    p#p20
+      | box-shadow: none
+    "\n"
+    p#p21
+      | box-shadow: none
+    "\n\n"

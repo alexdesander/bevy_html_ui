@@ -1,0 +1,15 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 58
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { font: 20px Ahem; }\ndiv { width: 400px; line-height: 40px; } span { font-size: 10px; vertical-align: middle; }\n"
+    "\n"
+  body @ 8 8 784 42
+    "\n"
+    div @ 8 8 400 42
+      "aa " @ 8 20 60 20
+      span @ 68 23 20 10
+        "bb" @ 68 23 20 10
+      " cc" @ 88 20 60 20
+    "\n\n"

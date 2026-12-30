@@ -1,0 +1,217 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 10
+  | opacity: 1
+  head
+    | opacity: 1
+    "\n"
+    style
+      | opacity: 1
+      "\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; }\n#a { opacity: 1; transition: opacity 400ms linear; }\n@starting-style { #a { opacity: 0; } }\n#b { opacity: 1; transition: opacity 400ms linear; @starting-style { opacity: 0.5; } }\n@media (min-width: 100px) { @starting-style { #c { opacity: 0.2; } } }\n#c { opacity: 1; transition: opacity 400ms linear; }\n#d { opacity: 1; transition: opacity 400ms linear; }\n#p.hidden { display: none; }\n#e { opacity: 1; transition: opacity 400ms linear; }\n@starting-style { #e { opacity: 0; } }\n#f { opacity: 1; transition: opacity 400ms linear; }\n@starting-style { #f { opacity: 0.6; } }\n#g { opacity: 1; transition: opacity 400ms linear; }\n@media (min-width: 100px) { @starting-style { #g { opacity: 0.2; } } }\n@media (max-width: 100px) { @starting-style { #g { opacity: 0.9; } } }\n"
+    "\n"
+  body @ 0 0 800 10
+    | opacity: 1
+    "\n"
+    div#a [style="display: none"]
+      | opacity: 1
+    div#b [style="display: none"]
+      | opacity: 1
+    div#c [style="display: none"]
+      | opacity: 1
+    div#d [style="display: none"]
+      | opacity: 1
+    div#p.hidden
+      | opacity: 1
+      div#e
+        | opacity: 1
+    div#f @ 0 0 10 10
+      | opacity: 0.6
+    div#g [style="display: none"]
+      | opacity: 1
+    "\n\n"
+steps:
+- load
+  event transitionrun 0/1/6 opacity 0
+  event transitionstart 0/1/6 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 1
+  | 0/1/2 opacity: 1
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- show #a
+  event transitionrun 0/1/1 opacity 0
+  event transitionstart 0/1/1 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 1
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- show #b
+  event transitionrun 0/1/2 opacity 0
+  event transitionstart 0/1/2 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 0.5
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- show #c
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 0.5
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- show #d
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 0.5
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- class #p -hidden
+  event transitionrun 0/1/5/0 opacity 0
+  event transitionstart 0/1/5/0 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 0.5
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 0
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 1
+- show #g
+  event transitionrun 0/1/7 opacity 0
+  event transitionstart 0/1/7 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/2 opacity: 0.5
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 0
+  | 0/1/6 opacity: 0.6
+  | 0/1/7 opacity: 0.2
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.25
+  | 0/1/2 opacity: 0.625
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 0.25
+  | 0/1/6 opacity: 0.7
+  | 0/1/7 opacity: 0.4
+- wait 300
+  event transitionend 0/1/1 opacity 0.4
+  event transitionend 0/1/2 opacity 0.4
+  event transitionend 0/1/5/0 opacity 0.4
+  event transitionend 0/1/6 opacity 0.4
+  event transitionend 0/1/7 opacity 0.4
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 1
+  | 0/1/2 opacity: 1
+  | 0/1/3 opacity: 1
+  | 0/1/4 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/5/0 opacity: 1
+  | 0/1/6 opacity: 1
+  | 0/1/7 opacity: 1

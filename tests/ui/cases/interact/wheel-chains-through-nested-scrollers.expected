@@ -1,0 +1,117 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#outer { position: absolute; left: 10px; top: 10px; width: 300px; height: 300px; overflow: auto; background: #eee; }\n#inner { margin: 20px; width: 200px; height: 150px; overflow: auto; background: #ccc; }\n.tall { height: 400px; } .spacer { height: 600px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#outer @ 10 10 300 300
+      div#inner @ 30 30 200 150
+        div.tall @ 30 30 185 400
+      div.spacer @ 10 200 285 600
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 100 100
+  event pointerover 0/1/1/0/0
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerenter 0/1/1/0
+  event pointerenter 0/1/1/0/0
+  event pointermove 0/1/1/0/0
+  :hover 0 0/1 0/1/1 0/1/1/0 0/1/1/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+- wheel 100 100 0 120
+  event wheel 0/1/1/0/0
+  event scroll 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0 0/1/1/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1/0 0 120
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+- wheel 100 100 0 120
+  event wheel 0/1/1/0/0
+  event scroll 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0 0/1/1/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1/0 0 240
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+- wheel 100 100 0 120
+  event wheel 0/1/1/0/0
+  event scroll 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0 0/1/1/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1/0 0 250
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+- wheel 100 100 0 120
+  event wheel 0/1/1/1
+  event pointerout 0/1/1/0/0
+  event pointerleave 0/1/1/0/0
+  event pointerleave 0/1/1/0
+  event pointerover 0/1/1/1
+  event pointerenter 0/1/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1 0/1/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 120
+  offset 0/1/1/0 0 250
+  at 0/1/1/1 0/1/1 0
+- wheel 100 100 0 -40
+  event wheel 0/1/1
+  event pointerout 0/1/1/1
+  event pointerleave 0/1/1/1
+  event pointerover 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 80
+  offset 0/1/1/0 0 250
+  at 0/1/1 0
+- wheel 250 250 0 80
+  event wheel 0/1/1/1
+  event pointerout 0/1/1
+  event pointerover 0/1/1/1
+  event pointerenter 0/1/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1 0/1/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 160
+  offset 0/1/1/0 0 250
+  at 0/1/1/1 0/1/1 0

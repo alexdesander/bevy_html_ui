@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      "\n@import \"import-first.css\";\n@import url(import-print.css) print;\n@import \"import-wide.css\" (min-width: 500px);\n.b { color: rgb(2, 0, 0); }\n"
+    "\n"
+    link [href="import-linked.css" rel="stylesheet"]
+      | color: rgb(0, 0, 0)
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    "\n"
+    p.a
+      | color: rgb(1, 0, 0)
+      "a"
+    p.b
+      | color: rgb(2, 0, 0)
+      "b"
+    p.c
+      | color: rgb(3, 0, 0)
+      "c"
+    p.d
+      | color: rgb(0, 0, 0)
+      "d"
+    p.e
+      | color: rgb(5, 0, 0)
+      "e"
+    p.f
+      | color: rgb(6, 0, 0)
+      "f"
+    "\n\n"

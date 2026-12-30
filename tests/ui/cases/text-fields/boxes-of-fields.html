@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Group text-fields: text and password fields, their boxes, typing and editing keys with the values, selections and scroll offsets after each step. Fields with size, fonts, padding and author widths; a long value stays on one clipped line. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font-family: Ahem; }
+input { font-family: Ahem; }
+div { margin: 4px 0; }
+.big { font-size: 20px; }
+.pad { padding: 5px 9px; }
+.wide { width: 150px; }
+</style>
+</head><body>
+<div><input size="1"><input size="5"><input size="12" value="a long value that does not fit"></div>
+<div><input class="big" size="3"><input type="password" class="big" size="4" value="secret"><input class="pad" size="2" placeholder="ab cd ef"></div>
+<div><input class="wide" value="x"><input class="wide big pad" value="aa bb cc dd ee ff gg"> after</div>
+<div class="big">a <input size="2" value="b c d e"> b</div>
+</body></html>

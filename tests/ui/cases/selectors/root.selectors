@@ -1,0 +1,7 @@
+:root
+html:root
+:root > body
+:root body p
+body:root
+:ROOT
+*:root

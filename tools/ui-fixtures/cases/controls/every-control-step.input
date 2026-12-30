@@ -1,0 +1,15 @@
+focus #t
+type ab cd
+key Ctrl+A
+key Backspace
+key Ctrl+Z
+key Shift+ArrowLeft
+key Ctrl+Shift+ArrowLeft
+select #t 1 2
+key Delete
+key Insert
+value #t a "b" c
+check #c on
+check #c off
+value #s b
+key Alt+Tab

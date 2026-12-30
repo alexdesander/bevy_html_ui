@@ -1,0 +1,89 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 34
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ninput { font: 20px Ahem; display: block; margin: 4px; }\n"
+    "\n"
+  body @ 0 4 800 26
+    "\n"
+    input#t [readonly="" size="16" value="abc"] @ 4 4 328 26
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 scrollLeft 0 value "abc"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abc"
+- compose test
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abc"
+- compose-cancel
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abc"
+- commit y
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abc"

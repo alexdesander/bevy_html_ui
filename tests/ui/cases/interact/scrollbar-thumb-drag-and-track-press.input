@@ -1,0 +1,6 @@
+move 192 30
+down 192 30
+move 192 80
+up 192 80
+click 192 180
+click 192 25

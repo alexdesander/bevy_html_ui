@@ -1,0 +1,59 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 32
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; background: white; }\ninput { font: 10px Ahem; display: block; margin: 6px; color: rgb(0, 0, 0); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 160); padding: 3px; outline: none; }\ninput::selection { color: rgb(255, 255, 0); background-color: rgb(0, 120, 0); }\n"
+    "\n"
+  body @ 0 6 800 20
+    "\n"
+    input#a [size="12" value="xx xxx xx"] @ 6 6 130 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xx xxx xx"
+- focus #a
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "xx xxx xx"
+- select #a 1 6
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 6 forward scrollLeft 0 value "xx xxx xx"

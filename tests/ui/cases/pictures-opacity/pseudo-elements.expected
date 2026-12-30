@@ -1,0 +1,15 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 60px; height: 60px; background: #cde; }\ndiv::before, div::after { content: \"\"; position: absolute; width: 40px; height: 40px; }\ndiv::before { left: 10px; top: 10px; background: #c33; }\ndiv::after { left: 30px; top: 30px; background: #282; }\n#a { left: 20px; top: 20px; }\n#a::before { opacity: 0.5; }\n#b { left: 110px; top: 20px; opacity: 0.5; }\n#c { left: 20px; top: 110px; opacity: 0.8; }\n#c::after { opacity: 0.3; z-index: -1; }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+    "\n"
+    div#b
+    "\n"
+    div#c
+    "\n\n"

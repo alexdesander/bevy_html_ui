@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 400px; height: 100px; align-items: flex-start; }
+#a { width: 50px; height: 20px; margin: 5% 10%; }
+#b { width: 50px; height: 20px; padding: 5% 10% 2% 1%; }
+#g { display: flex; flex-direction: column; width: 400px; height: 200px; align-items: flex-start; }
+#c { width: 50px; height: 20px; margin: 5% 10%; padding-top: 5%; }
+#d { width: 50px; height: 20px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"></div>
+  <div id="b"></div>
+</div>
+<div id="g">
+  <div id="c"></div>
+  <div id="d"></div>
+</div>
+</body></html>

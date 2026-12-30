@@ -1,0 +1,358 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 300
+  | width: 800px
+  | height: 300px
+  | margin-top: 0px
+  head
+    | width: auto
+    | height: auto
+    | margin-top: 0px
+    "\n"
+    style
+      | width: auto
+      | height: auto
+      | margin-top: 0px
+      "\n@keyframes missing { 50% { width: 100px; } }\n@keyframes merged { from { width: 0px; height: 0px; } 50% { width: 10px; } 50% { height: 40px; width: 20px; } to { width: 40px; height: 0px; } }\n@keyframes list { from, 50% { width: 10px; animation-timing-function: steps(2, end); } to { width: 50px; } }\n@keyframes important { from { width: 0px; height: 30px !important; } to { width: 40px; height: 30px; } }\n@keyframes vars { from { width: var(--w); margin: var(--m) 0px; } to { width: 0px; margin: 0px; } }\n@keyframes last { from { width: 1px; } to { width: 2px; } }\n@keyframes last { from { width: 10px; } to { width: 90px; } }\n@media (min-width: 100px) { @keyframes media { from { height: 20px; } to { height: 60px; } } }\n@media (max-width: 100px) { @keyframes media { from { height: 0px; } to { height: 1px; } } }\nhtml, body { width: 800px; height: 300px; }\nbody { margin: 0; }\ndiv { width: 60px; height: 10px; margin: 0px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }\n#a { animation-name: missing; }\n#b { animation-name: merged; }\n#c { animation-name: list; }\n#d { animation-name: important; height: 5px !important; }\n#e { animation-name: vars; --w: 80px; --m: 6px; }\n#f { animation-name: last; }\n#g { animation-name: media; }\n@keyframes inherited { from { width: 0px; animation-timing-function: inherit; } to { width: 40px; } }\n#hp { animation-timing-function: steps(2, end); }\n#h { animation-name: inherited; }\n"
+    "\n"
+  body @ 0 0 800 300
+    | width: 800px
+    | height: 300px
+    | margin-top: 0px
+    "\n"
+    div#a @ 0 0 60 10
+      | width: 60px
+      | height: 10px
+      | margin-top: 0px
+    "\n"
+    div#b @ 0 10 0 0
+      | width: 0px
+      | height: 0px
+      | margin-top: 0px
+    "\n"
+    div#c @ 0 10 10 10
+      | width: 10px
+      | height: 10px
+      | margin-top: 0px
+    "\n"
+    div#d @ 0 20 0 5
+      | width: 0px
+      | height: 5px
+      | margin-top: 0px
+    "\n"
+    div#e @ 0 31 80 10
+      | width: 80px
+      | height: 10px
+      | margin-top: 6px
+    "\n"
+    div#f @ 0 47 10 10
+      | width: 10px
+      | height: 10px
+      | margin-top: 0px
+    "\n"
+    div#g @ 0 57 60 20
+      | width: 60px
+      | height: 20px
+      | margin-top: 0px
+    "\n"
+    div#hp @ 0 77 60 10
+      | width: 60px
+      | height: 10px
+      | margin-top: 0px
+      div#h @ 0 77 0 10
+        | width: 0px
+        | height: 10px
+        | margin-top: 0px
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 missing 0
+  event animationstart 0/1/3 merged 0
+  event animationstart 0/1/5 list 0
+  event animationstart 0/1/7 important 0
+  event animationstart 0/1/9 vars 0
+  event animationstart 0/1/11 last 0
+  event animationstart 0/1/13 media 0
+  event animationstart 0/1/15/0 inherited 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 60px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 0px
+  | 0/1/3 height: 0px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 10px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 0px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 80px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 6px
+  | 0/1/11 width: 10px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 20px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 0px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 80px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 10px
+  | 0/1/3 height: 20px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 10px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 10px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 60px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 4.5px
+  | 0/1/11 width: 30px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 30px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 0px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 100px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 20px
+  | 0/1/3 height: 40px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 10px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 20px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 40px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 3px
+  | 0/1/11 width: 50px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 40px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 20px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 80px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 30px
+  | 0/1/3 height: 20px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 30px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 30px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 20px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 1.5px
+  | 0/1/11 width: 70px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 50px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 20px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px
+- wait 250
+  event animationend 0/1/1 missing 1
+  event animationend 0/1/3 merged 1
+  event animationend 0/1/5 list 1
+  event animationend 0/1/7 important 1
+  event animationend 0/1/9 vars 1
+  event animationend 0/1/11 last 1
+  event animationend 0/1/13 media 1
+  event animationend 0/1/15/0 inherited 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 60px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 40px
+  | 0/1/3 height: 0px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 50px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 40px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 0px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 0px
+  | 0/1/11 width: 90px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 60px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 40px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 height: 300px
+  | 0 margin-top: 0px
+  | 0/0 width: auto
+  | 0/0 height: auto
+  | 0/0 margin-top: 0px
+  | 0/0/1 width: auto
+  | 0/0/1 height: auto
+  | 0/0/1 margin-top: 0px
+  | 0/1 width: 800px
+  | 0/1 height: 300px
+  | 0/1 margin-top: 0px
+  | 0/1/1 width: 60px
+  | 0/1/1 height: 10px
+  | 0/1/1 margin-top: 0px
+  | 0/1/3 width: 40px
+  | 0/1/3 height: 0px
+  | 0/1/3 margin-top: 0px
+  | 0/1/5 width: 50px
+  | 0/1/5 height: 10px
+  | 0/1/5 margin-top: 0px
+  | 0/1/7 width: 40px
+  | 0/1/7 height: 5px
+  | 0/1/7 margin-top: 0px
+  | 0/1/9 width: 0px
+  | 0/1/9 height: 10px
+  | 0/1/9 margin-top: 0px
+  | 0/1/11 width: 90px
+  | 0/1/11 height: 10px
+  | 0/1/11 margin-top: 0px
+  | 0/1/13 width: 60px
+  | 0/1/13 height: 60px
+  | 0/1/13 margin-top: 0px
+  | 0/1/15 width: 60px
+  | 0/1/15 height: 10px
+  | 0/1/15 margin-top: 0px
+  | 0/1/15/0 width: 40px
+  | 0/1/15/0 height: 10px
+  | 0/1/15/0 margin-top: 0px

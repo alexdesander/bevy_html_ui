@@ -1,0 +1,17 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    link [href="missing.css" rel="stylesheet"]
+    "\n"
+    link [href="alt.css" rel="alternate stylesheet" title="alt"]
+    "\n"
+    link [href=" spaced.css " media="print" rel="stylesheet"]
+    "\n"
+    link [href="data:," rel="icon"]
+    "\n"
+  body
+    "\n"
+    p
+      "text"
+    "\n\n"

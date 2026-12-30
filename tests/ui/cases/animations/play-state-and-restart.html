@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- animation-play-state paused at load holds the time (and the animation still starts), running resumes from the held time, pausing again holds it; a removed animation name cancels it and adding it back starts it anew from the clock of that step. -->
+<html><head>
+<style>
+@keyframes grow { from { width: 0px; } to { width: 100px; } }
+html, body { width: 800px; }
+body { margin: 0; }
+div { width: 50px; height: 5px; animation: grow 1s linear; }
+#a { animation-play-state: paused; }
+.stopped { animation-name: none; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+</body></html>

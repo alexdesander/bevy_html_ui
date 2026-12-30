@@ -1,0 +1,56 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 40
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; background: white; }\ninput { font: 20px Ahem; display: block; margin: 10px; width: 160px; border: none; padding: 0; background: white; outline: none; }\ninput::placeholder { color: rgb(0, 0, 0); transition: color 400ms linear; }\ninput.on::placeholder { color: rgb(200, 0, 200); }\n"
+    "\n"
+  body @ 0 10 800 20
+    input#i [placeholder="xxxx"] @ 10 10 160 20
+    "\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/0
+  :placeholder-shown 0/1/0
+  :indeterminate
+  :read-write 0/1/0
+  :open
+  control 0/1/0 scrollLeft 0 value ""
+- class #i +on
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/0
+  :placeholder-shown 0/1/0
+  :indeterminate
+  :read-write 0/1/0
+  :open
+  control 0/1/0 scrollLeft 0 value ""
+- wait 200
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/0
+  :placeholder-shown 0/1/0
+  :indeterminate
+  :read-write 0/1/0
+  :open
+  control 0/1/0 scrollLeft 0 value ""

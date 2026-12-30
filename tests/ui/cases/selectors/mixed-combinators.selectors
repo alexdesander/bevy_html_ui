@@ -1,0 +1,8 @@
+ul > li.x + li span
+li.x ~ li > span
+.list li ~ li
+ol li + li span
+body > * > .x
+ul ~ ol > li
+li ~ li ~ li ~ li
+.x + li > span

@@ -1,0 +1,14 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 160
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; background: white; }\ninput { appearance: none; display: block; margin: 8px 10px; width: 160px; background: rgb(230, 230, 255); }\ninput::-webkit-slider-runnable-track { height: 6px; background: rgb(120, 120, 120); }\ninput::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; background: rgb(0, 120, 0); }\n.h { height: 30px; }\n.t::-webkit-slider-runnable-track { height: 50%; }\n.u::-webkit-slider-thumb { height: 50%; }\n"
+    "\n"
+  body @ 0 8 800 144
+    input.t [type="range" value="50"] @ 10 8 160 16
+    input.t.h [type="range" value="50"] @ 10 32 160 30
+    input.u [type="range" value="50"] @ 10 70 160 6
+    input.u.h [type="range" value="50"] @ 10 84 160 30
+    input.t.u.h [type="range" value="50"] @ 10 122 160 30
+    "\n"

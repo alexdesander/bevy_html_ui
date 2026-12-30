@@ -1,0 +1,20 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 200
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; flex-wrap: wrap; column-gap: 10%; row-gap: 5%; width: 300px; height: 200px; }\n#f > div { width: 100px; height: 20px; }\n"
+    "\n"
+  body @ 0 0 800 200
+    "\n"
+    div#f @ 0 0 300 200
+      "\n  "
+      div#i1 @ 0 0 100 20
+      "\n  "
+      div#i2 @ 130 0 100 20
+      "\n  "
+      div#i3 @ 0 105 100 20
+      "\n  "
+      div#i4 @ 130 105 100 20
+      "\n"
+    "\n\n"

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Group pictures-viewport-bars: the viewport's scrollbars styled with ::-webkit-scrollbar, in pictures, fixed to the viewport above all content, their thumbs at several offsets. Both thumbs scrolled as far as they go, styled with borders and a minimum length. -->
+<html><head>
+<style>
+html { overflow: scroll; }
+body { margin: 0; background: #fff; }
+::-webkit-scrollbar { width: 16px; height: 10px; }
+::-webkit-scrollbar-track { background: #eee; border: 2px solid #777; }
+::-webkit-scrollbar-thumb { background: #c60; border: 3px solid #333; }
+::-webkit-scrollbar-corner { background: #36c; }
+.fill { width: 5000px; height: 5000px; background: #fdd; }
+.mark { position: absolute; left: 4880px; top: 4900px; width: 60px; height: 60px; background: #333; }
+</style>
+</head><body>
+<div class="fill"></div>
+<div class="mark"></div>
+</body></html>

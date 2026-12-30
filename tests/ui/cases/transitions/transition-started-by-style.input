@@ -1,0 +1,10 @@
+style #a background-color rgb(200, 100, 50)
+style #b visibility hidden
+wait 100
+style #c animation-play-state paused
+wait 150
+wait 250
+style #c animation-play-state running
+wait 250
+style #a background-color
+wait 100

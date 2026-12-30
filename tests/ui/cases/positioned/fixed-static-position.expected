@@ -1,0 +1,16 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 80
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#cb { position: relative; margin: 20px; padding: 5px; }\n#s { height: 30px; }\n#a { position: fixed; width: 30px; height: 40px; }\n"
+    "\n"
+  body @ 0 20 800 40
+    "\n"
+    div#cb @ 20 20 760 40
+      "\n  "
+      div#s @ 25 25 750 30
+      "\n  "
+      div#a @ 25 55 30 40
+      "\n"
+    "\n\n"

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#auto { image-rendering: auto }
+#pixelated { image-rendering: pixelated }
+#crisp { image-rendering: crisp-edges }
+#upper { image-rendering: PIXELATED }
+#invalid { image-rendering: pixelated; image-rendering: pixel }
+#two { image-rendering: pixelated; image-rendering: auto pixelated }
+#smooth { image-rendering: pixelated; image-rendering: smooth }
+#initial { image-rendering: initial }
+#unset { image-rendering: unset }
+#inherit { image-rendering: inherit }
+#variable { --r: crisp-edges; image-rendering: var(--r) }
+#bad-variable { --r: 1px; image-rendering: var(--r) }
+</style>
+</head>
+<body>
+<p id="auto"></p><p id="crisp"></p><p id="upper"></p><p id="invalid"></p><p id="two"></p><p id="smooth"></p>
+<div id="pixelated"><p></p><p id="initial"></p><p id="unset"></p><p id="inherit"></p><p id="variable"></p><p id="bad-variable"></p></div>
+</body>
+</html>

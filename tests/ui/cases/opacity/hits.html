@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Elements of any opacity are hit, in the order of their stacking contexts; they contain no fixed or absolute boxes. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/20px Ahem; position: relative; }
+#a { opacity: 0; width: 100px; height: 40px; }
+#b { margin: -20px 0 0 20px; width: 100px; height: 40px; }
+#c { opacity: 0.5; width: 60px; height: 40px; }
+#d { position: absolute; right: 0; top: 0; width: 50px; height: 50px; }
+#e { position: fixed; right: 100px; bottom: 0; width: 50px; height: 50px; }
+#f { width: 100px; }
+#g { opacity: 0.5; } #h { display: inline-block; width: 30px; height: 20px; margin-left: -30px; }
+#n { position: relative; z-index: -1; width: 50px; height: 50px; margin-top: -20px; }
+</style>
+</head><body>
+<div id="a">x</div><div id="b"></div>
+<div id="c"><div id="d"></div><div id="e"></div><div id="n"></div></div>
+<div id="f">ab<span id="g">cd ef</span><i id="h"></i></div>
+</body></html>

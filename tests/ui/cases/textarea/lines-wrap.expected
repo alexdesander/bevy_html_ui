@@ -1,0 +1,410 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 146
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea, input { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 146
+    "\n"
+    textarea#t [cols="5" rows="7"] @ 0 0 121 146
+      "abcdefghijkl\nab cd efgh\nz"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- click 45 13 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 5 5 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 5 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 13 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Ctrl+Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 5 5 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 12 12 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 18 18 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 19 19 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 23 23 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 19 19 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 23 23 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Ctrl+End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 25 25 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 20 25 backward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 14 25 backward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Shift+Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 25 backward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"
+- key Ctrl+Shift+End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 25 25 forward scrollLeft 0 value "abcdefghijkl\nab cd efgh\nz"

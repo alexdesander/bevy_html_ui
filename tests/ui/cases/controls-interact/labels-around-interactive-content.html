@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- A click inside a label on interactive content other than its control (a link, a button, another checkbox) is not forwarded; a click on its plain text is; a label that wraps a button forwards to the button. -->
+<html><head>
+<style>
+body { margin: 0; }
+input, button, a { position: absolute; margin: 0; width: 20px; height: 20px; padding: 0; border: 0; display: block; background: #888; }
+label { position: absolute; display: block; width: 200px; height: 30px; background: #ccc; }
+#l1 { left: 10px; top: 10px; } #l2 { left: 10px; top: 60px; }
+#a { left: 170px; top: 5px; } #link { left: 40px; top: 5px; } #btn { left: 80px; top: 5px; } #other { left: 120px; top: 5px; }
+#b { left: 300px; top: 65px; } #btn2 { left: 40px; top: 5px; }
+</style>
+</head><body>
+<label id="l1"><input type="checkbox" id="a"><a id="link" href="#"></a><button id="btn"></button><span id="s"><input type="checkbox" id="other"></span></label>
+<label id="l2" for="b"><button id="btn2"></button></label><input type="checkbox" id="b">
+<label id="l3" style="left: 10px; top: 110px"><button id="btn3" style="left: 300px; top: 5px"></button></label>
+</body></html>

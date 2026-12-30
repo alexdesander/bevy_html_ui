@@ -1,0 +1,9 @@
+:is(header, footer) > *
+:is(h1, p)
+main :is(h1, p)
+:is(header h1, footer p)
+:is(:unknown, h1)
+:is()
+:is(::before)
+h1:is(main *)
+:is(:is(main, footer) p)

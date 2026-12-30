@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | cursor: auto
+  head
+    | cursor: auto
+    "\n"
+    style
+      | cursor: auto
+      "\n.a { cursor: -webkit-grab; }\n.b { cursor: -webkit-grabbing; }\n.c { cursor: -webkit-zoom-in; }\n.d { cursor: -webkit-zoom-out; }\n"
+    "\n"
+  body
+    | cursor: auto
+    "\n"
+    div.a
+      | cursor: grab
+      "a"
+    div.b
+      | cursor: grabbing
+      "b"
+    div.c
+      | cursor: zoom-in
+      "c"
+    div.d
+      | cursor: zoom-out
+      "d"
+    "\n\n"

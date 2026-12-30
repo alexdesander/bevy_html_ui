@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { color: rgb(1, 2, 3); font-size: 10px; text-align: center; margin-left: 4px; --x: 7px } p::before { content: "a"; font-size: 2em; padding-left: 1em; border-left: 1px solid } p::after { content: "b"; color: inherit; margin-left: inherit; padding-left: var(--x); --x: 9px; text-align: initial } div { color: blue } div::before { content: "c" }
+</style>
+</head>
+<body>
+<p>t<b>u</b></p>
+<div><span>s</span></div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | padding-left: 0px
+  head
+    | color: rgb(0, 0, 0)
+    | padding-left: 0px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | padding-left: 0px
+      "\nbody { color: rgb(1, 1, 1); padding-left: 2px; }\n.a { --a: var(--b); --b: var(--a); color: var(--a, rgb(3, 3, 3)); padding-left: var(--b); }\n.b { --self: var(--self); color: var(--self); }\n.c { --x: var(--y, 4px); --y: var(--z); --z: var(--x); --out: var(--x, 5px); padding-left: var(--out); }\n.d { --ok: 6px; --uses-ok: var(--ok); padding-left: var(--uses-ok); }\n"
+    "\n"
+  body
+    | color: rgb(1, 1, 1)
+    | padding-left: 2px
+    "\n"
+    p.a
+      | color: rgb(3, 3, 3)
+      | padding-left: 0px
+      "a"
+    "\n"
+    p.b
+      | color: rgb(1, 1, 1)
+      | padding-left: 0px
+      "b"
+    "\n"
+    p.c
+      | color: rgb(1, 1, 1)
+      | padding-left: 5px
+      "c"
+    "\n"
+    p.d
+      | color: rgb(1, 1, 1)
+      | padding-left: 6px
+      "d"
+    "\n\n"

@@ -1,0 +1,8 @@
+move 100 100
+wheel 100 100 0 120
+wheel 100 100 0 120
+wheel 100 100 0 120
+# The inner scroller is at its end: this one chains to the outer one.
+wheel 100 100 0 120
+wheel 100 100 0 -40
+wheel 250 250 0 80

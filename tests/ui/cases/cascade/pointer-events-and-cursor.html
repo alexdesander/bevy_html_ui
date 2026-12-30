@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+.none { pointer-events: none; }
+.auto { pointer-events: AUTO; }
+.pe-inherit { pointer-events: inherit; }
+.pe-initial { pointer-events: initial; }
+.pe-unset { pointer-events: unset; }
+.pe-bad { pointer-events: never; }
+.pe-two { pointer-events: none auto; }
+.pointer { cursor: pointer; }
+.c-inherit { cursor: inherit; }
+.c-initial { cursor: initial; }
+.c-unset { cursor: unset; }
+.c-bad { cursor: hand; }
+.c-url { cursor: url(a.png); }
+.c-two { cursor: pointer text; }
+.k1 { cursor: default; } .k2 { cursor: none; } .k3 { cursor: context-menu; } .k4 { cursor: help; }
+.k5 { cursor: Progress; } .k6 { cursor: wait; } .k7 { cursor: cell; } .k8 { cursor: crosshair; }
+.k9 { cursor: text; } .k10 { cursor: vertical-text; } .k11 { cursor: alias; } .k12 { cursor: copy; }
+.k13 { cursor: move; } .k14 { cursor: no-drop; } .k15 { cursor: not-allowed; } .k16 { cursor: grab; }
+.k17 { cursor: grabbing; } .k18 { cursor: e-resize; } .k19 { cursor: n-resize; } .k20 { cursor: ne-resize; }
+.k21 { cursor: nw-resize; } .k22 { cursor: s-resize; } .k23 { cursor: se-resize; } .k24 { cursor: sw-resize; }
+.k25 { cursor: w-resize; } .k26 { cursor: ew-resize; } .k27 { cursor: ns-resize; } .k28 { cursor: nesw-resize; }
+.k29 { cursor: nwse-resize; } .k30 { cursor: col-resize; } .k31 { cursor: row-resize; } .k32 { cursor: all-scroll; }
+.k33 { cursor: zoom-in; } .k34 { cursor: zoom-out; } .k35 { cursor: auto; }
+</style>
+</head><body>
+<div class="none pointer">a
+  <span>inherits</span>
+  <span class="auto">auto</span>
+  <span class="pe-inherit c-inherit">inherit</span>
+  <span class="pe-initial c-initial">initial</span>
+  <span class="pe-unset c-unset">unset</span>
+  <span class="pe-bad c-bad">bad</span>
+  <span class="pe-two c-two">two</span>
+  <span class="c-url">url</span>
+</div>
+<div class="k1">1</div><div class="k2">2</div><div class="k3">3</div><div class="k4">4</div>
+<div class="k5">5</div><div class="k6">6</div><div class="k7">7</div><div class="k8">8</div>
+<div class="k9">9</div><div class="k10">10</div><div class="k11">11</div><div class="k12">12</div>
+<div class="k13">13</div><div class="k14">14</div><div class="k15">15</div><div class="k16">16</div>
+<div class="k17">17</div><div class="k18">18</div><div class="k19">19</div><div class="k20">20</div>
+<div class="k21">21</div><div class="k22">22</div><div class="k23">23</div><div class="k24">24</div>
+<div class="k25">25</div><div class="k26">26</div><div class="k27">27</div><div class="k28">28</div>
+<div class="k29">29</div><div class="k30">30</div><div class="k31">31</div><div class="k32">32</div>
+<div class="k33">33</div><div class="k34">34</div><div class="k35 pointer">35</div>
+</body></html>

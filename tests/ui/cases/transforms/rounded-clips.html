@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Overflow clipped to round corners, turned and scaled, recorded as the elements at points (.points). Text uses Ahem. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+div { box-sizing: border-box; }
+#e { position: absolute; left: 0; top: 0; width: 100px; height: 100px; border-radius: 50px; overflow: hidden; transform: scale(2, 1); transform-origin: 0 0; }
+#e1 { width: 100px; height: 100px; }
+#d { position: absolute; left: 600px; top: 0; width: 100px; height: 100px; border-radius: 30px; overflow: hidden; transform: rotate(45deg); }
+#d1 { width: 100px; height: 100px; }
+</style>
+</head><body>
+<div id="e"><div id="e1"></div></div>
+<div id="d"><div id="d1"></div></div>
+</body></html>

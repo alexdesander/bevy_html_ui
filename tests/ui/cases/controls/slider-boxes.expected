@@ -1,0 +1,270 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 201
+  | appearance: none
+  | display: block
+  | margin-top: 0px
+  | margin-left: 0px
+  | padding-top: 0px
+  | padding-left: 0px
+  | border-top-width: 0px
+  | color: rgb(0, 0, 0)
+  | cursor: auto
+  head
+    | appearance: none
+    | display: none
+    | margin-top: 0px
+    | margin-left: 0px
+    | padding-top: 0px
+    | padding-left: 0px
+    | border-top-width: 0px
+    | color: rgb(0, 0, 0)
+    | cursor: auto
+    "\n"
+    style
+      | appearance: none
+      | display: none
+      | margin-top: 0px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\nbody { margin: 0; }\ndiv { margin: 4px 0; }\n.block > * { display: block; }\n.flex { display: flex; align-items: flex-start; }\n.sized { width: 50px; height: 30px; }\n.padded { padding: 3px 5px; border: 2px solid; }\n.n { appearance: none; margin: 0; }\n.t1::-webkit-slider-runnable-track { height: 6px; }\n.t1::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; }\n.t2::-webkit-slider-runnable-track { height: 6px; padding: 2px; border: 1px solid; }\n.t2::-webkit-slider-thumb { appearance: none; width: 10px; height: 10px; margin-top: -3px; }\n.t3::-webkit-slider-thumb { appearance: none; width: 12px; height: 30px; }\n.t4::-webkit-slider-runnable-track { height: 40px; }\n.t5 { width: 100px; }\n.t5::-webkit-slider-thumb { appearance: none; width: 8px; height: 8px; }\n"
+    "\n"
+  body @ 0 4 800 193
+    | appearance: none
+    | display: block
+    | margin-top: 0px
+    | margin-left: 0px
+    | padding-top: 0px
+    | padding-left: 0px
+    | border-top-width: 0px
+    | color: rgb(0, 0, 0)
+    | cursor: auto
+    "\n"
+    div @ 0 4 800 21
+      | appearance: none
+      | display: block
+      | margin-top: 4px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      input [type="range"] @ 2 6 129 16
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input [max="10" min="-10" step="0.5" type="range" value="-3.5"] @ 135 6 129 16
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input [max="1" min="0" step="0.1" type="range" value="0.35"] @ 268 6 129 16
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input [step="any" type="range" value="33.3"] @ 401 6 129 16
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input [max="1" min="5" type="range"] @ 534 6 129 16
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+    "\n"
+    div.block @ 0 29 800 44
+      | appearance: none
+      | display: block
+      | margin-top: 4px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      input [type="range"] @ 2 29 129 16
+        | appearance: auto
+        | display: block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.padded [type="range"] @ 2 47 143 26
+        | appearance: auto
+        | display: block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 3px
+        | padding-left: 5px
+        | border-top-width: 2px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+    "\n"
+    div.flex @ 0 77 800 34
+      | appearance: none
+      | display: flex
+      | margin-top: 4px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      input [type="range"] @ 2 79 129 16
+        | appearance: auto
+        | display: block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.sized [type="range"] @ 135 79 50 30
+        | appearance: auto
+        | display: block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+    "\n"
+    div @ 0 115 800 35
+      | appearance: none
+      | display: block
+      | margin-top: 4px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      input.sized [type="range"] @ 2 117 50 30
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.padded [type="range"] @ 56 121 143 26
+        | appearance: auto
+        | display: inline-block
+        | margin-top: 2px
+        | margin-left: 2px
+        | padding-top: 3px
+        | padding-left: 5px
+        | border-top-width: 2px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+    "\n"
+    div @ 0 154 800 43
+      | appearance: none
+      | display: block
+      | margin-top: 4px
+      | margin-left: 0px
+      | padding-top: 0px
+      | padding-left: 0px
+      | border-top-width: 0px
+      | color: rgb(0, 0, 0)
+      | cursor: auto
+      input.n [type="range"] @ 0 178 129 16
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.n.t1 [type="range"] @ 129 188 129 6
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.n.t2 [type="range"] @ 258 188 129 6
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.n.t3 [type="range"] @ 387 164 129 30
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.n.t4 [type="range"] @ 516 154 129 40
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+      input.n.t5 [type="range"] @ 645 186 100 8
+        | appearance: none
+        | display: inline-block
+        | margin-top: 0px
+        | margin-left: 0px
+        | padding-top: 0px
+        | padding-left: 0px
+        | border-top-width: 0px
+        | color: rgb(157, 150, 142)
+        | cursor: default
+    "\n\n"

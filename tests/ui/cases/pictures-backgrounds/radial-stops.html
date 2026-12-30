@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Radial gradients with lengths, hard stops, hints, stops inside the center and past the edge. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 55px; height: 50px; }
+#d0 { left: 5px; top: 5px; background-image: radial-gradient(circle, #f00 10px, #00f 20px); }
+#d1 { left: 68px; top: 5px; background-image: radial-gradient(circle 20px, #f00 50%, #00f 50%); }
+#d2 { left: 131px; top: 5px; background-image: radial-gradient(#f00, 20%, #00f); }
+#d3 { left: 5px; top: 63px; background-image: radial-gradient(closest-side, #f00 90%, #00f); }
+#d4 { left: 68px; top: 63px; background-image: radial-gradient(circle closest-side, #f00 -50%, #00f 100%); }
+#d5 { left: 131px; top: 63px; background-image: radial-gradient(circle closest-side, #fff 0 5px, #000 5px 10px, #fff 10px 15px, #0a0 15px); }
+#d6 { left: 5px; top: 121px; background-image: radial-gradient(20px 10px, #f00 5px, #00f 10px); }
+#d7 { left: 68px; top: 121px; background-image: radial-gradient(circle closest-side, #f00, #ff0 150%); }
+#d8 { left: 131px; top: 121px; background-image: radial-gradient(#f00 200%, #00f 300%); }
+</style>
+</head><body>
+<div id="d0"></div>
+<div id="d1"></div>
+<div id="d2"></div>
+<div id="d3"></div>
+<div id="d4"></div>
+<div id="d5"></div>
+<div id="d6"></div>
+<div id="d7"></div>
+<div id="d8"></div>
+</body></html>

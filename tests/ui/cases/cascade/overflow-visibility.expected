@@ -1,0 +1,68 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | overflow-x: visible
+  | overflow-y: visible
+  | visibility: visible
+  head
+    | overflow-x: visible
+    | overflow-y: visible
+    | visibility: visible
+    "\n"
+    style
+      | overflow-x: visible
+      | overflow-y: visible
+      | visibility: visible
+      "\n.a { overflow: hidden; }\n.b { overflow: clip; }\n.c { overflow: clip hidden; }\n.d { overflow-x: clip; }\n.e { visibility: hidden; }\n.f { visibility: collapse; }\n.g { overflow: hidden hidden; visibility: visible; }\n"
+    "\n"
+  body
+    | overflow-x: visible
+    | overflow-y: visible
+    | visibility: visible
+    "\n"
+    div.a
+      | overflow-x: hidden
+      | overflow-y: hidden
+      | visibility: visible
+      "a"
+    "\n"
+    div.b
+      | overflow-x: clip
+      | overflow-y: clip
+      | visibility: visible
+      "b"
+    "\n"
+    div.c
+      | overflow-x: clip
+      | overflow-y: hidden
+      | visibility: visible
+      "c"
+    "\n"
+    div.d
+      | overflow-x: clip
+      | overflow-y: visible
+      | visibility: visible
+      "d"
+    "\n"
+    div.e
+      | overflow-x: visible
+      | overflow-y: visible
+      | visibility: hidden
+      "e "
+      span
+        | overflow-x: visible
+        | overflow-y: visible
+        | visibility: hidden
+        "inherits"
+      " "
+      span.g
+        | overflow-x: hidden
+        | overflow-y: hidden
+        | visibility: visible
+        "visible again"
+    "\n"
+    div.f
+      | overflow-x: visible
+      | overflow-y: visible
+      | visibility: collapse
+      "f"
+    "\n\n"

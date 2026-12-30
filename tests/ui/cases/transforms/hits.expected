@@ -1,0 +1,60 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n#a { left: 100px; top: 100px; width: 100px; height: 60px; background: red; transform: rotate(45deg); }\n#b { left: 10px; top: 10px; width: 40px; height: 40px; background: lime; transform: scale(0.5) rotate(45deg); }\n#c { left: 300px; top: 100px; width: 50px; height: 50px; overflow: hidden; background: gray; transform: scale(2); transform-origin: left top; }\n#d { left: 30px; top: 30px; width: 50px; height: 50px; background: blue; border-radius: 20px; }\n#e { left: 500px; top: 100px; width: 60px; height: 60px; background: teal; transform: skewX(30deg); }\n#f { left: 500px; top: 300px; width: 60px; height: 60px; background: navy; transform: scale(0, 1); }\n#g { left: 10px; top: 300px; width: 60px; height: 60px; overflow: hidden; transform: translate(50px, 20px); background: olive; }\n#h { left: 10px; top: 10px; width: 100px; height: 100px; background: aqua; transform: rotate(10deg); }\n#i { left: 200px; top: 300px; width: 80px; height: 30px; background: red; transform: matrix(0, 1, -1, 0, 0, 0); }\n#j { position: fixed; left: 5px; top: 5px; width: 10px; height: 10px; background: blue; }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+      div#b
+    "\n"
+    div#c
+      div#d
+    "\n"
+    div#e
+    "\n"
+    div#f
+    "\n"
+    div#g
+      div#h
+    "\n"
+    div#i
+      div#j
+    "\n\n"
+at 101 101: 0
+at 110 105: 0/1/1 0
+at 150 130: 0/1/1 0
+at 150 80: 0
+at 150 74: 0
+at 175 160: 0/1/1 0
+at 118 120: 0/1/1 0
+at 105 120: 0/1/1 0
+at 125 120: 0/1/1/0 0/1/1 0
+at 130 100: 0/1/1 0
+at 310 110: 0/1/3 0
+at 365 165: 0/1/3 0
+at 361 161: 0/1/3 0
+at 385 185: 0/1/3/0 0/1/3 0
+at 399 199: 0/1/3/0 0/1/3 0
+at 401 150: 0
+at 390 199: 0/1/3/0 0/1/3 0
+at 500 100: 0/1/5 0
+at 515 100: 0/1/5 0
+at 540 130: 0/1/5 0
+at 560 155: 0/1/5 0
+at 545 159: 0/1/5 0
+at 530 330: 0
+at 529 330: 0
+at 61 321: 0/1/9 0
+at 75 335: 0/1/9 0
+at 70 360: 0/1/9 0
+at 119 379: 0/1/9/0 0/1/9 0
+at 121 379: 0
+at 62 375: 0/1/9 0
+at 240 280: 0/1/11/0 0/1/11 0
+at 225 300: 0/1/11 0
+at 256 340: 0
+at 250 284: 0/1/11 0
+at 245 281: 0/1/11/0 0/1/11 0

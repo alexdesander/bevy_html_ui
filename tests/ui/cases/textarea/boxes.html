@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font-family: Ahem; }
+textarea { font: 20px Ahem; display: block; }
+.pad { padding: 5px 9px; }
+.small { font-size: 13.333333px; }
+.spaced { font: 16px/24px Ahem; letter-spacing: 2px; }
+div textarea { display: inline-block; }
+.bar::-webkit-scrollbar { width: 8px; height: 20px; }
+</style>
+</head><body>
+<textarea></textarea>
+<textarea cols="4" rows="3" class="pad">a
+b</textarea>
+<textarea cols="7" rows="1" class="small"></textarea>
+<textarea cols="0" rows="0" class="small"></textarea>
+<div>a<textarea cols="3" rows="2"></textarea>b</div>
+<textarea cols="3" rows="4" class="spaced"></textarea>
+<textarea cols="4" rows="1" style="overflow: hidden"></textarea>
+<textarea cols="4" rows="1" style="overflow: visible"></textarea>
+<textarea cols="4" rows="1" style="overflow-x: scroll"></textarea>
+<textarea cols="4" rows="1" style="scrollbar-width: thin"></textarea>
+<textarea cols="4" rows="1" class="bar"></textarea>
+</body></html>

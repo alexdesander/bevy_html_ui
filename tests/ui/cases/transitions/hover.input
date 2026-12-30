@@ -1,0 +1,5 @@
+move 10 10
+wait 200
+move 300 300
+wait 100
+wait 500

@@ -1,0 +1,37 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 190px; height: 10px; }\n#d0 { left: 5px; top: 5px; background-image: linear-gradient(90deg, #f00 20%, #0f0 60%, #00f 80%); }\n#d1 { left: 5px; top: 19px; background-image: linear-gradient(90deg, #f00 10px, #0f0 30px, #00f); }\n#d2 { left: 5px; top: 33px; background-image: linear-gradient(90deg, #f00 25%, #00f 25% 75%, #ff0 75%); }\n#d3 { left: 5px; top: 47px; background-image: linear-gradient(90deg, #000, #f80 10px 20px, #08f 50px 60px, #fff); }\n#d4 { left: 5px; top: 61px; background-image: linear-gradient(90deg, #f00 -50%, #00f 150%); }\n#d5 { left: 5px; top: 75px; background-image: linear-gradient(90deg, #f00 50%, #0f0 20%, #00f 70%); }\n#d6 { left: 5px; top: 89px; background-image: linear-gradient(90deg, #f00 80%, #0f0 20%, #00f 40%); }\n#d7 { left: 5px; top: 103px; background-image: linear-gradient(90deg, #f00, #ff0, #0f0, #0ff, #00f); }\n#d8 { left: 5px; top: 117px; background-image: linear-gradient(90deg, #f00, #ff0 70%, #0f0, #0ff, #00f); }\n#d9 { left: 5px; top: 131px; background-image: linear-gradient(90deg, #f00 calc(50% - 20px), #00f calc(50% + 2em)); }\n#d10 { left: 5px; top: 145px; background-image: linear-gradient(90deg, #f00 120%, #00f 130%); }\n#d11 { left: 5px; top: 159px; background-image: linear-gradient(90deg, #f00 -30%, #00f -20%); }\n#d12 { left: 5px; top: 173px; background-image: linear-gradient(90deg, #000 0, #fff 0); }\n#d13 { left: 5px; top: 187px; background-image: linear-gradient(90deg, #f00 10%, #0f0, #00f 5%, #fff); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 190 10
+    "\n"
+    div#d1 @ 5 19 190 10
+    "\n"
+    div#d2 @ 5 33 190 10
+    "\n"
+    div#d3 @ 5 47 190 10
+    "\n"
+    div#d4 @ 5 61 190 10
+    "\n"
+    div#d5 @ 5 75 190 10
+    "\n"
+    div#d6 @ 5 89 190 10
+    "\n"
+    div#d7 @ 5 103 190 10
+    "\n"
+    div#d8 @ 5 117 190 10
+    "\n"
+    div#d9 @ 5 131 190 10
+    "\n"
+    div#d10 @ 5 145 190 10
+    "\n"
+    div#d11 @ 5 159 190 10
+    "\n"
+    div#d12 @ 5 173 190 10
+    "\n"
+    div#d13 @ 5 187 190 10
+    "\n\n"

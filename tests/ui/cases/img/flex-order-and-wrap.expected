@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 468.828125
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; flex-wrap: wrap; width: 100px; gap: 5px; margin-bottom: 5px; position: relative; }\n"
+    "\n"
+  body @ 0 0 400 463.828125
+    "\n"
+    div.f @ 0 0 100 90.5
+      img [src="picture.png"] @ 0 42.5 64 48
+      img [src="picture.png" style="order: -1; width: 50px"] @ 0 0 50 37.5
+      img [src="wide.png"] @ 69 42.5 24 48
+    "\n"
+    div.f @ 0 95.5 100 113.328125
+      img [src="picture.png" style="max-width: 100%; flex: 1 1 60px"] @ 0 95.5 100 75
+      img [src="wide.png" style="flex: 1 1 60px"] @ 0 175.5 100 33.328125
+    "\n"
+    div.f [style="height: 120px"] @ 0 213.828125 100 120
+      img [src="picture.png"] @ 0 213.828125 64 57.5
+      img [src="picture.png" style="align-self: flex-start"] @ 0 276.328125 64 48
+      img [src="wide.png"] @ 69 276.328125 24 57.5
+    "\n"
+    div.f @ 0 338.828125 100 20
+      "a" @ 0 338.828125 20 20
+      img [src="wide.png"] @ 25 338.828125 24 20
+      "b" @ 54 338.828125 20 20
+      img [src="leaf.png" style="position: absolute"] @ 0 338.828125 16 16
+      "c" @ 79 338.828125 20 20
+    "\n"
+    div.f [style="flex-direction: column; height: 100px; width: 200px"] @ 0 363.828125 200 100
+      img [src="picture.png"] @ 0 363.828125 97.5 48
+      img [src="picture.png"] @ 102.5 363.828125 97.5 48
+      img [src="wide.png"] @ 102.5 416.828125 97.5 8
+    "\n\n"

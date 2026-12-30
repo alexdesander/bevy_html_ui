@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 360
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px Ahem; }\n#base { width: 400px; height: 300px; background: silver; }\n#rel { position: relative; top: -280px; left: 20px; width: 100px; height: 60px; pointer-events: none; background: red; }\n#rel > div { width: 40px; height: 20px; pointer-events: auto; background: blue; }\n#abs { position: absolute; left: 150px; top: 20px; width: 100px; height: 100px; z-index: 2; pointer-events: none; background: green; }\n#abs > div { position: absolute; left: 50px; top: 50px; width: 30px; height: 30px; pointer-events: auto; background: navy; }\n#low { position: absolute; left: 150px; top: 20px; width: 60px; height: 60px; z-index: 1; background: orange; }\n#t { position: absolute; left: 50px; top: 150px; width: 100px; height: 100px; transform: rotate(45deg); pointer-events: none; background: purple; }\n#t > div { width: 30px; height: 30px; pointer-events: auto; background: teal; }\n#t2 { position: absolute; left: 250px; top: 150px; width: 80px; height: 80px; transform: scale(1.5); background: maroon; }\n#t2 > div { width: 40px; height: 40px; pointer-events: none; background: lime; }\n"
+    "\n"
+  body @ 0 0 800 360
+    "\n"
+    div#base @ 0 0 400 300
+    "\n"
+    div#rel @ 20 20 100 60
+      div @ 20 20 40 20
+    "\n"
+    div#low @ 150 20 60 60
+    "\n"
+    div#abs @ 150 20 100 100
+      div @ 200 70 30 30
+    "\n"
+    div#t @ 29.289321899414063 129.28932189941406 141.42135620117188 141.42137145996094
+      div @ 78.78679656982422 129.28932189941406 42.42640686035156 42.42640686035156
+    "\n"
+    div#t2 @ 230 130 120 120
+      div @ 230 130 60 60
+    "\n\n"
+at 25 25: 0/1/3/0 0/1/1 0/1 0
+at 80 50: 0/1/1 0/1 0
+at 160 30: 0/1/5 0/1/1 0/1 0
+at 205 85: 0/1/7/0 0/1/1 0/1 0
+at 230 30: 0/1/1 0/1 0
+at 100 200: 0/1/1 0/1 0
+at 100 160: 0/1/9/0 0/1/1 0/1 0
+at 60 160: 0/1/1 0/1 0
+at 250 140: 0/1/11 0/1/1 0/1 0
+at 300 190: 0/1/11 0/1/1 0/1 0

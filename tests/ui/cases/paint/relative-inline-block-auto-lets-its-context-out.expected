@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 12
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px Ahem; }\n#ib { display: inline-block; position: relative; width: 30px; height: 10px; background: yellow; } #k { position: absolute; z-index: 1; left: 0; top: 0; width: 60px; height: 5px; background: red; } #w { position: absolute; z-index: 0; left: 20px; top: 0; width: 20px; height: 10px; background: blue; } #x { position: relative; left: -15px; background: green; }\n"
+    "\n"
+  body @ 0 0 800 12
+    "\n"
+    div#d @ 0 0 800 12
+      "aa" @ 0 2 20 10
+      span#ib @ 20 0 30 10
+        span#k @ 20 0 60 5
+      span#x @ 35 2 20 10
+        "bb" @ 35 2 20 10
+    div#w @ 20 0 20 10
+    "\n\n"
+at 5 5: 0/1/1 0/1 0
+at 22 2: 0/1/1/1/0 0/1/2 0/1/1/1 0/1/1 0/1 0
+at 22 7: 0/1/2 0/1/1/1 0/1/1 0/1 0
+at 37 2: 0/1/1/1/0 0/1/2 0/1/1/2 0/1/1/1 0/1/1 0/1 0
+at 37 7: 0/1/2 0/1/1/2 0/1/1/1 0/1/1 0/1 0
+at 45 2: 0/1/1/1/0 0/1/1/2 0/1/1/1 0/1/1 0/1 0
+at 45 7: 0/1/1/2 0/1/1/1 0/1/1 0/1 0
+at 70 2: 0/1/1/1/0 0/1/1 0/1 0
+at 70 7: 0/1/1 0/1 0

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { position: relative; width: 100px; height: 30px; margin: 5px } .a::before { content: ""; position: absolute; left: 0; top: 0; width: 60px; height: 60px; z-index: 1 } .b::after { content: ""; position: absolute; left: 20px; top: -20px; width: 60px; height: 60px } .c { z-index: 1 } i { position: absolute; left: 10px; top: 0; width: 50px; height: 20px }
+</style>
+</head>
+<body>
+<div class="a"><i></i></div>
+<div class="b"><i></i>t</div>
+<div class="c"><i></i>t</div>
+<div class="b"><i></i></div>
+</body>
+</html>

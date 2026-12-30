@@ -1,0 +1,20 @@
+type x
+key ArrowRight
+key Shift+ArrowRight
+key Shift+ArrowRight
+key Tab
+key Shift+Tab
+key Shift+Tab
+key ArrowRight
+key ArrowLeft
+key ArrowLeft
+key Tab
+type y
+select #s 2 2
+key Tab
+key Tab
+type z
+focus #i
+focus #t
+click 60 185
+key ArrowRight

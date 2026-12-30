@@ -1,0 +1,49 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 30.4px; height: 35.3px; }\n.p { padding: 1.4px 1.3px 0.7px 2.6px; width: 26.5px; height: 33.2px; }\n#d0 { left: 2.3px; top: 2.6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d1 { left: 41.6px; top: 2.6px; color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d2 { left: 81.4px; top: 2.6px; color: transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d3 { left: 120.7px; top: 2.6px; border-color: #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d4 { left: 160.3px; top: 2.6px; border: 0 solid rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d5 { left: 2.3px; top: 51.3px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d6 { left: 41.6px; top: 51.3px; color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d7 { left: 81.4px; top: 51.3px; color: transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d8 { left: 120.7px; top: 51.3px; border-color: #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d9 { left: 160.3px; top: 51.3px; border: 0 solid rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d10 { left: 2.3px; top: 100.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round content-box border-box }\n#d11 { left: 41.6px; top: 100.7px; color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round content-box border-box }\n#d12 { left: 81.4px; top: 100.7px; color: transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round content-box border-box }\n#d13 { left: 120.7px; top: 100.7px; border-color: #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round content-box border-box }\n#d14 { left: 160.3px; top: 100.7px; border: 0 solid rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round content-box border-box }\n#d15 { left: 2.3px; top: 149px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 2.3px 1.4px / 8px 7px repeat padding-box border-box }\n#d16 { left: 41.6px; top: 149px; color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 2.3px 1.4px / 8px 7px repeat padding-box border-box }\n#d17 { left: 81.4px; top: 149px; color: transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 2.3px 1.4px / 8px 7px repeat padding-box border-box }\n#d18 { left: 120.7px; top: 149px; border-color: #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 2.3px 1.4px / 8px 7px repeat padding-box border-box }\n#d19 { left: 160.3px; top: 149px; border: 0 solid rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 2.3px 1.4px / 8px 7px repeat padding-box border-box }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 2.296875 2.59375 30.390625 35.296875
+    "\n"
+    div#d1 @ 41.59375 2.59375 30.390625 35.296875
+    "\n"
+    div#d2 @ 81.390625 2.59375 30.390625 35.296875
+    "\n"
+    div#d3 @ 120.6875 2.59375 30.390625 35.296875
+    "\n"
+    div#d4 @ 160.296875 2.59375 30.390625 35.296875
+    "\n"
+    div#d5 @ 2.296875 51.296875 30.390625 35.296875
+    "\n"
+    div#d6 @ 41.59375 51.296875 30.390625 35.296875
+    "\n"
+    div#d7 @ 81.390625 51.296875 30.390625 35.296875
+    "\n"
+    div#d8 @ 120.6875 51.296875 30.390625 35.296875
+    "\n"
+    div#d9 @ 160.296875 51.296875 30.390625 35.296875
+    "\n"
+    div#d10.p @ 2.296875 100.6875 30.390625 35.265625
+    "\n"
+    div#d11.p @ 41.59375 100.6875 30.390625 35.265625
+    "\n"
+    div#d12.p @ 81.390625 100.6875 30.390625 35.265625
+    "\n"
+    div#d13.p @ 120.6875 100.6875 30.390625 35.265625
+    "\n"
+    div#d14.p @ 160.296875 100.6875 30.390625 35.265625
+    "\n"
+    div#d15 @ 2.296875 149 30.390625 35.296875
+    "\n"
+    div#d16 @ 41.59375 149 30.390625 35.296875
+    "\n"
+    div#d17 @ 81.390625 149 30.390625 35.296875
+    "\n"
+    div#d18 @ 120.6875 149 30.390625 35.296875
+    "\n"
+    div#d19 @ 160.296875 149 30.390625 35.296875
+    "\n\n\n"

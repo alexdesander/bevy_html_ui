@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#cb { position: relative; width: 200px; height: 100px; padding: 10px; border: 5px solid; }
+#cb > div { position: absolute; left: 10px; right: 30px; top: 20px; bottom: 40px; }
+#a { width: 50px; height: 20px; margin: auto; }
+#b { width: 50px; height: 20px; margin-left: auto; margin-top: auto; }
+#c { width: 50px; height: 20px; margin-right: auto; margin-bottom: auto; margin-left: 7px; margin-top: 3px; }
+#d { margin: auto; }
+</style>
+</head><body>
+<div id="cb">
+  <div id="a"></div>
+  <div id="b"></div>
+  <div id="c"></div>
+  <div id="d"></div>
+</div>
+</body></html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Lists longer and shorter than the images: each value is given once per image. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { background-image: linear-gradient(red), linear-gradient(lime), linear-gradient(blue); background-size: 1px, 2px; background-position: 1px 2px; background-repeat: no-repeat, repeat-x, round, space; background-origin: border-box, content-box; background-clip: content-box; }
+#p1 { background: linear-gradient(red), linear-gradient(blue) 5px; background-size: 7px, 8px, 9px; }
+#p2 { background-size: 7px, 8px, 9px; background-repeat: space, round; background-position: 1px, 2px; background-clip: padding-box, border-box; }
+#p3 { background-image: none, none, linear-gradient(red); background-position-x: 1px, 2px; background-position-y: 3px, 4px, 5px, 6px; }
+#p4 { background-image: none, none; background-size: cover, contain, auto; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+</body></html>

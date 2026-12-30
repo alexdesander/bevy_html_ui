@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Many rounded boxes: a radius per corner with a width per side, radii reduced under a border, a translucent border over its background, thin borders. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; box-sizing: border-box; border-style: solid; }
+#a { left: 5px; top: 5px; width: 90px; height: 80px; border-width: 2px 14px 10px 4px; border-radius: 6px 20px 30px 14px / 12px 10px 24px 40px; border-color: #369; }
+#b { left: 105px; top: 5px; width: 90px; height: 80px; border-width: 10px 3px 6px 16px; border-radius: 60px 30px 70px 50px; border-color: #666 #777 #888 #777; }
+#c { left: 5px; top: 95px; width: 60px; height: 100px; border-width: 8px; border-radius: 50%; border-color: #c60; }
+#d { left: 75px; top: 95px; width: 70px; height: 60px; border-width: 12px 2px; border-radius: 200px 20px; border-color: rgb(0 0 255 / 50%); background: rgb(255 0 0 / 50%); }
+#e { left: 75px; top: 165px; width: 120px; height: 30px; border-width: 0; border-radius: 15px / 10px; background: #080; }
+#f { left: 155px; top: 95px; width: 40px; height: 60px; border-width: 1px; border-radius: 8px; border-color: #000; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+</body></html>

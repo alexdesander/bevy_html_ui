@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Group pictures-scrollbars: scrollbars styled with ::-webkit-scrollbar, in pictures. The thumb's length follows the visible fraction and its place the scroll offset, at the start, between and at the end of the range. -->
+<html><head>
+<style>
+body { margin: 0; background: #fff; }
+div.s { position: absolute; top: 10px; width: 40px; height: 170px; overflow-y: scroll; overflow-x: hidden; }
+.s div { height: 500px; }
+.s::-webkit-scrollbar { width: 14px; }
+.s::-webkit-scrollbar-track { background: #ddd; }
+.s::-webkit-scrollbar-thumb { background: #258; }
+#a { left: 10px; } #b { left: 60px; } #c { left: 110px; } #d { left: 160px; }
+#d div { height: 171px; }
+</style>
+</head><body>
+<div class="s" id="a"><div></div></div>
+<div class="s" id="b"><div></div></div>
+<div class="s" id="c"><div></div></div>
+<div class="s" id="d"><div></div></div>
+</body></html>

@@ -1,0 +1,80 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 950
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\np { margin: 0 0 10px; width: 100px; }\n"
+    "\n"
+  body @ 0 0 400 940
+    "\n"
+    p @ 0 0 100 92
+      "aaa" @ 0 0 60 20
+      img [src="picture.png"] @ 0 20 64 48
+      "bb" @ 0 72 40 20
+    "\n"
+    p @ 0 102 100 60
+      "aa" @ 0 102 40 20
+      img [src="wide.png"] @ 40 110 24 8
+      "aa" @ 0 122 40 20
+      img [src="wide.png"] @ 40 130 24 8
+      "aa" @ 0 142 40 20
+    "\n"
+    p @ 0 172 100 104
+      img [src="picture.png"] @ 0 172 64 48
+      img [src="picture.png"] @ 0 224 64 48
+      img [src="wide.png"] @ 64 264 24 8
+    "\n"
+    p @ 0 286 100 124
+      img [src="picture.png"] @ 0 286 64 48
+      " "
+      img [src="picture.png"] @ 0 338 64 48
+      " "
+      img [src="wide.png"] @ 0 398 24 8
+    "\n"
+    p [style="white-space: nowrap"] @ 0 420 100 52
+      "aaa" @ 0 452 60 20
+      img [src="picture.png"] @ 60 420 64 48
+      "bb " @ 124 452 60 20
+      img [src="picture.png"] @ 184 420 64 48
+    "\n"
+    p @ 0 482 100 92
+      "a" @ 0 482 20 20
+      span @ 0 482 64 72
+        "b" @ 20 482 20 20
+        img [src="picture.png"] @ 0 502 64 48
+      "c" @ 0 554 20 20
+      b @ 20 554 64 20
+        "d" @ 20 554 20 20
+        img [src="wide.png"] @ 40 562 24 8
+        "e" @ 64 554 20 20
+    "\n"
+    p [style="text-align: center"] @ 0 584 100 92
+      img [src="wide.png"] @ 28 592 24 8
+      "a" @ 52 584 20 20
+      img [src="picture.png"] @ 18 604 64 48
+      br @ 82 636 0 20
+      img [src="wide.png"] @ 38 664 24 8
+    "\n"
+    p [style="text-align: right"] @ 0 686 100 92
+      "a " @ 36 686 40 20
+      img [src="wide.png"] @ 76 694 24 8
+      " "
+      img [src="picture.png"] @ 36 706 64 48
+      " b" @ 80 758 20 20
+    "\n"
+    p [style="width: 10px"] @ 0 788 10 72
+      img [src="picture.png"] @ 0 788 64 48
+      "a" @ 0 840 20 20
+    "\n"
+    p [style="white-space: pre"] @ 0 870 100 40
+      img [src="wide.png"] @ 0 878 24 8
+      "\n" @ 24 870 0 20
+      img [src="wide.png"] @ 0 898 24 8
+    "\n"
+    p @ 0 920 100 20
+      "a " @ 0 920 40 20
+      img [src="wide.png" style="display: none"]
+      " b" @ 40 920 20 20
+      img [hidden="" src="wide.png"]
+      "c" @ 60 920 20 20
+    "\n\n"

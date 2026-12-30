@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- A ::selection rule that sets only background-color keeps the selected text in the field's own color. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+input { font: 10px Ahem; display: block; margin: 6px; color: rgb(0, 0, 160); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 0); padding: 3px; outline: none; }
+#a::selection { background-color: rgb(250, 200, 0); }
+</style>
+</head><body>
+<input id="a" value="xxx xx xxxx" size="12">
+</body></html>

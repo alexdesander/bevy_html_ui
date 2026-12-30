@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- The order of functions, and origins in keywords, percentages and lengths. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.b { width: 30px; height: 20px; background: #369; }
+#a { left: 10px; top: 20px; transform: translate(20px) rotate(45deg); }
+#b { left: 80px; top: 10px; transform: rotate(45deg) translate(20px); }
+#c { left: 140px; top: 20px; transform: scale(2, 1) translate(5px, 5px); transform-origin: left top; }
+#d { left: 20px; top: 80px; transform: rotate(20deg); transform-origin: right bottom; }
+#e { left: 80px; top: 80px; transform: rotate(20deg); transform-origin: 0 100%; }
+#f { left: 140px; top: 80px; transform: rotate(-20deg); transform-origin: -10px 30px; }
+#g { left: 20px; top: 140px; transform: scale(1.5); transform-origin: 25% 10px; }
+#h { left: 80px; top: 140px; transform: skewX(30deg); transform-origin: top; }
+#i { left: 140px; top: 140px; transform: translate(10px, 10px) scale(0.5) rotate(0.25turn); transform-origin: calc(50% + 4px) 0; }
+</style>
+</head><body>
+<div class="b" id="a"></div>
+<div class="b" id="b"></div>
+<div class="b" id="c"></div>
+<div class="b" id="d"></div>
+<div class="b" id="e"></div>
+<div class="b" id="f"></div>
+<div class="b" id="g"></div>
+<div class="b" id="h"></div>
+<div class="b" id="i"></div>
+</body></html>

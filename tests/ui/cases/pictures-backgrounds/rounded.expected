@@ -1,0 +1,21 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 80px; height: 40px; box-sizing: border-box; border-radius: 12px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(90deg, #f00, #00f); }\n#d1 { left: 100px; top: 5px; background: radial-gradient(#ff0, #080); }\n#d2 { left: 5px; top: 60px; background: linear-gradient(#000, #0cf) padding-box; border: 6px solid transparent; }\n#d3 { left: 100px; top: 60px; background: linear-gradient(#000, #0cf) content-box content-box; padding: 8px; }\n#d4 { left: 5px; top: 115px; background: linear-gradient(90deg, #f80 50%, #08f 50%) 0 0 / 10px 10px; }\n#d5 { left: 100px; top: 115px; background: linear-gradient(#a0a, #a0a) 10px 10px / 30px 20px no-repeat #ddd; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 80 40
+    "\n"
+    div#d1 @ 100 5 80 40
+    "\n"
+    div#d2 @ 5 60 80 40
+    "\n"
+    div#d3 @ 100 60 80 40
+    "\n"
+    div#d4 @ 5 115 80 40
+    "\n"
+    div#d5 @ 100 115 80 40
+    "\n\n"

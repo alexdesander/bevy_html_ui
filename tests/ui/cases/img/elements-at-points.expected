@@ -1,0 +1,60 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 326
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.b { display: block; }\n.over { margin-top: -20px; width: 60px; height: 30px; background-color: lime; }\n.r { border-radius: 24px; }\n.p { position: absolute; left: 200px; top: 0; }\n.q { position: absolute; left: 220px; top: 20px; width: 50px; height: 50px; }\n"
+    "\n"
+  body @ 0 0 400 326
+    "\n"
+    img#a.b [src="picture.png"] @ 0 0 64 48
+    div#b.over @ 0 28 60 30
+    "\n"
+    p#c @ 0 78 400 62
+      "a" @ 0 120 20 20
+      img#d [src="picture.png" style="padding: 5px"] @ 20 78 74 58
+      "b" @ 94 120 20 20
+    "\n"
+    div#e.over @ 0 140 60 30
+    "\n"
+    div#f [style="display: flex"] @ 0 170 400 48
+      img#g [src="picture.png"] @ 0 170 64 48
+      img#h [src="wide.png" style="margin-left: -20px"] @ 44 170 24 48
+    "\n"
+    img#i.b.r [src="picture.png"] @ 0 218 64 48
+    "\n"
+    div#j @ 0 266 400 60
+      img#k [src="picture.png" style="visibility: hidden"] @ 0 266 64 48
+      img#l [height="20" width="20"] @ 64 294 20 20
+      img#m.b [src="wide.png" style="position: relative; z-index: -1; top: -20px"] @ 0 298 24 8
+    "\n"
+    img#n.p [src="picture.png"] @ 200 0 64 48
+    div#o.q @ 220 20 50 50
+    "\n"
+    img#s [src="picture.png" style="overflow: visible; object-fit: none; width: 10px; height: 10px; position: absolute; left: 300px; top: 100px"] @ 300 100 10 10
+    "\n\n"
+at 10 10: 0/1/1 0/1 0
+at 10 35: 0/1/1 0/1/2 0/1 0
+at 10 55: 0/1/2 0/1 0
+at 30 90: 0/1/4/1 0/1/4 0/1 0
+at 30 120: 0/1/4/1 0/1/4 0/1 0
+at 30 135: 0/1/4/1 0/1/4 0/1 0
+at 60 135: 0/1/4/1 0/1/4 0/1 0
+at 90 100: 0/1/4/1 0/1/4 0/1 0
+at 10 150: 0/1/6 0/1 0
+at 50 160: 0/1/6 0/1 0
+at 70 155: 0/1 0
+at 2 205: 0/1/8/0 0/1/8 0/1 0
+at 30 220: 0/1/10 0/1 0
+at 62 250: 0/1/10 0/1 0
+at 10 270: 0/1/12 0/1 0
+at 40 290: 0/1/12 0/1 0
+at 70 300: 0/1/12/1 0/1/12 0/1 0
+at 75 305: 0/1/12/1 0/1/12 0/1 0
+at 10 310: 0/1/12 0/1 0
+at 205 5: 0/1/14 0/1 0
+at 230 30: 0/1/15 0/1/14 0/1 0
+at 265 65: 0/1/15 0/1 0
+at 305 105: 0/1/17 0/1/4 0/1 0
+at 320 105: 0/1/4 0/1 0
+at 295 120: 0/1/4 0/1 0

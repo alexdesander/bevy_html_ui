@@ -1,0 +1,7 @@
+focus #a
+type x xx
+focus #b
+key End
+key Backspace
+key Backspace
+focus #end

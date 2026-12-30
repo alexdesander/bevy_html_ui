@@ -1,0 +1,147 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  | opacity: 1
+  | display: block
+  head
+    | opacity: 1
+    | display: none
+    "\n"
+    style
+      | opacity: 1
+      | display: none
+      "\nbody { margin: 0; }\n#a { width: 10px; height: 10px; opacity: 1; transition: opacity 400ms linear, display 400ms allow-discrete; }\n@starting-style { #a { opacity: 0; } }\n"
+    "\n"
+  body @ 0 0 800 0
+    | opacity: 1
+    | display: block
+    "\n"
+    div#a [style="display: none"]
+      | opacity: 1
+      | display: none
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 1
+  | 0/1/1 display: none
+- show #a
+  event transitionrun 0/1/1 opacity 0
+  event transitionstart 0/1/1 opacity 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 0
+  | 0/1/1 display: block
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 0.25
+  | 0/1/1 display: block
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 0.5
+  | 0/1/1 display: block
+- hide #a
+  event transitionrun 0/1/1 display 0
+  event transitionstart 0/1/1 display 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 0.5
+  | 0/1/1 display: block
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 0.75
+  | 0/1/1 display: block
+- wait 400
+  event transitionend 0/1/1 opacity 0.4
+  event transitionend 0/1/1 display 0.4
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0 display: block
+  | 0/0 opacity: 1
+  | 0/0 display: none
+  | 0/0/1 opacity: 1
+  | 0/0/1 display: none
+  | 0/1 opacity: 1
+  | 0/1 display: block
+  | 0/1/1 opacity: 1
+  | 0/1/1 display: none

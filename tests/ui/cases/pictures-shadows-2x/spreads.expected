@@ -1,0 +1,28 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 36px; height: 36px; background: #fc8 }\n#b0 { left: 14px; top: 14px; box-shadow: 0 0 0 10px #08f;  }\n#b1 { left: 80px; top: 14px; box-shadow: 12px 12px 0 -6px #08f;  }\n#b2 { left: 146px; top: 14px; box-shadow: 8px 8px 6px -4px #000;  }\n#b3 { left: 14px; top: 80px; box-shadow: 0 0 0 -20px #000;  }\n#b4 { left: 80px; top: 80px; box-shadow: 10px 10px 4px -20px #000;  }\n#b5 { left: 146px; top: 80px; box-shadow: 0 0 0 6px #f80; border-radius: 3px }\n#b6 { left: 14px; top: 146px; box-shadow: 0 0 0 10px #f80; border-radius: 8px }\n#b7 { left: 80px; top: 146px; box-shadow: 0 0 0 6px #f80; border-radius: 50% }\n#b8 { left: 146px; top: 146px; box-shadow: 14px 14px 0 -8px #f80; border-radius: 12px }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 14 14 36 36
+    "\n"
+    div#b1 @ 80 14 36 36
+    "\n"
+    div#b2 @ 146 14 36 36
+    "\n"
+    div#b3 @ 14 80 36 36
+    "\n"
+    div#b4 @ 80 80 36 36
+    "\n"
+    div#b5 @ 146 80 36 36
+    "\n"
+    div#b6 @ 14 146 36 36
+    "\n"
+    div#b7 @ 80 146 36 36
+    "\n"
+    div#b8 @ 146 146 36 36
+    "\n\n\n"

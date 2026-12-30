@@ -1,0 +1,10 @@
+key Tab
+type x
+key Tab
+key ArrowRight
+type x
+key Enter
+key Backspace
+key Shift+Tab
+type y
+key Tab

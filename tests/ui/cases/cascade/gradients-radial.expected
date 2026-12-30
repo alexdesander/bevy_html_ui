@@ -1,0 +1,124 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-image: none
+  head
+    | background-image: none
+    "\n"
+    style
+      | background-image: none
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { background-image: radial-gradient(red, blue); }\n#p1 { background-image: radial-gradient(circle, red); }\n#p2 { background-image: radial-gradient(ellipse, red); }\n#p3 { background-image: radial-gradient(closest-side, red); }\n#p4 { background-image: radial-gradient(farthest-corner, red); }\n#p5 { background-image: radial-gradient(circle closest-side, red); }\n#p6 { background-image: radial-gradient(closest-corner circle, red); }\n#p7 { background-image: radial-gradient(ellipse farthest-side, red); }\n#p8 { background-image: radial-gradient(circle farthest-corner, red); }\n#p9 { background-image: radial-gradient(10px, red); }\n#p10 { background-image: radial-gradient(circle 1em, red); }\n#p11 { background-image: radial-gradient(10px circle, red); }\n#p12 { background-image: radial-gradient(10px 2em, red); }\n#p13 { background-image: radial-gradient(10% 20px, red); }\n#p14 { background-image: radial-gradient(ellipse 10px 20%, red); }\n#p15 { background-image: radial-gradient(0, red); }\n#p16 { background-image: radial-gradient(0 0, red); }\n#p17 { background-image: radial-gradient(at center, red); }\n#p18 { background-image: radial-gradient(at left, red); }\n#p19 { background-image: radial-gradient(at top, red); }\n#p20 { background-image: radial-gradient(at 10px 2em, red); }\n#p21 { background-image: radial-gradient(at right 10px bottom 20px, red); }\n#p22 { background-image: radial-gradient(at right 10% top 20px, red); }\n#p23 { background-image: radial-gradient(at top right, red); }\n#p24 { background-image: radial-gradient(at 10px, red); }\n#p25 { background-image: radial-gradient(at 50% 50%, red); }\n#p26 { background-image: radial-gradient(circle at 50% 50%, red); }\n#p27 { background-image: radial-gradient(circle 2em at 1em 2em, red); }\n#p28 { background-image: radial-gradient(at bottom 1em right 5px, red); }\n#p29 { background-image: radial-gradient(at calc(50% - 1em) 10%, red); }\n#p30 { background-image: radial-gradient(calc(10px + 1em) at 0 0, red); }\n#p31 { background-image: radial-gradient(calc(0px - 5px), red); }\n#p32 { background-image: radial-gradient(red 10px, 20px, blue 50%); }\n#p33 { background-image: radial-gradient(red 50% 60%, currentcolor); }\n#p34 { background-image: radial-gradient(CIRCLE AT LEFT, RED); }\n#p35 { background-image: radial-gradient(at center left, red); }\n#p36 { background-image: radial-gradient(closest-corner at bottom, red); }\n"
+    "\n"
+  body
+    | background-image: none
+    "\n"
+    p#p0
+      | background-image: radial-gradient(rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p1
+      | background-image: radial-gradient(circle, rgb(255, 0, 0))
+    "\n"
+    p#p2
+      | background-image: radial-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p3
+      | background-image: radial-gradient(closest-side, rgb(255, 0, 0))
+    "\n"
+    p#p4
+      | background-image: radial-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p5
+      | background-image: radial-gradient(circle closest-side, rgb(255, 0, 0))
+    "\n"
+    p#p6
+      | background-image: radial-gradient(circle closest-corner, rgb(255, 0, 0))
+    "\n"
+    p#p7
+      | background-image: radial-gradient(farthest-side, rgb(255, 0, 0))
+    "\n"
+    p#p8
+      | background-image: radial-gradient(circle, rgb(255, 0, 0))
+    "\n"
+    p#p9
+      | background-image: radial-gradient(10px, rgb(255, 0, 0))
+    "\n"
+    p#p10
+      | background-image: radial-gradient(10px, rgb(255, 0, 0))
+    "\n"
+    p#p11
+      | background-image: radial-gradient(10px, rgb(255, 0, 0))
+    "\n"
+    p#p12
+      | background-image: radial-gradient(10px 20px, rgb(255, 0, 0))
+    "\n"
+    p#p13
+      | background-image: radial-gradient(10% 20px, rgb(255, 0, 0))
+    "\n"
+    p#p14
+      | background-image: radial-gradient(10px 20%, rgb(255, 0, 0))
+    "\n"
+    p#p15
+      | background-image: radial-gradient(0px, rgb(255, 0, 0))
+    "\n"
+    p#p16
+      | background-image: radial-gradient(0px 0px, rgb(255, 0, 0))
+    "\n"
+    p#p17
+      | background-image: radial-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p18
+      | background-image: radial-gradient(at 0% 50%, rgb(255, 0, 0))
+    "\n"
+    p#p19
+      | background-image: radial-gradient(at 50% 0%, rgb(255, 0, 0))
+    "\n"
+    p#p20
+      | background-image: radial-gradient(at 10px 20px, rgb(255, 0, 0))
+    "\n"
+    p#p21
+      | background-image: radial-gradient(at calc(100% - 10px) calc(100% - 20px), rgb(255, 0, 0))
+    "\n"
+    p#p22
+      | background-image: radial-gradient(at 90% 20px, rgb(255, 0, 0))
+    "\n"
+    p#p23
+      | background-image: radial-gradient(at 100% 0%, rgb(255, 0, 0))
+    "\n"
+    p#p24
+      | background-image: radial-gradient(at 10px 50%, rgb(255, 0, 0))
+    "\n"
+    p#p25
+      | background-image: radial-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p26
+      | background-image: radial-gradient(circle, rgb(255, 0, 0))
+    "\n"
+    p#p27
+      | background-image: radial-gradient(20px at 10px 20px, rgb(255, 0, 0))
+    "\n"
+    p#p28
+      | background-image: radial-gradient(at calc(100% - 5px) calc(100% - 10px), rgb(255, 0, 0))
+    "\n"
+    p#p29
+      | background-image: radial-gradient(at calc(50% - 10px) 10%, rgb(255, 0, 0))
+    "\n"
+    p#p30
+      | background-image: radial-gradient(20px at 0px 0px, rgb(255, 0, 0))
+    "\n"
+    p#p31
+      | background-image: radial-gradient(0px, rgb(255, 0, 0))
+    "\n"
+    p#p32
+      | background-image: radial-gradient(rgb(255, 0, 0) 10px, 20px, rgb(0, 0, 255) 50%)
+    "\n"
+    p#p33
+      | background-image: radial-gradient(rgb(255, 0, 0) 50%, rgb(255, 0, 0) 60%, rgb(1, 2, 3))
+    "\n"
+    p#p34
+      | background-image: radial-gradient(circle at 0% 50%, rgb(255, 0, 0))
+    "\n"
+    p#p35
+      | background-image: radial-gradient(at 0% 50%, rgb(255, 0, 0))
+    "\n"
+    p#p36
+      | background-image: radial-gradient(closest-corner at 50% 100%, rgb(255, 0, 0))
+    "\n\n"

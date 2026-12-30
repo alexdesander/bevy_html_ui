@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- A line taller than its field's content box: from the font, from line-height, in a border box, without padding, and of a placeholder and a password. É fills the ascent of its line, p the descent. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+input { font: 20px Ahem; display: block; margin: 5px; width: 100px; height: 10px; color: rgb(0, 0, 0); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 160); padding: 3px; }
+input::placeholder { color: rgb(200, 0, 0); }
+.line { font-size: 10px; line-height: 30px; }
+.border-box { box-sizing: border-box; height: 24px; }
+.bare { padding: 0; }
+</style>
+</head><body>
+<input value="Ép"><input class="line" value="Ép"><input class="border-box" value="Ép"><input class="bare" value="Ép"><input placeholder="Ép"><input type="password" value="xx">
+</body></html>

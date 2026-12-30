@@ -1,0 +1,64 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transform-origin: 400px 340px
+  head
+    | transform-origin: 50% 50%
+    "\n"
+    style
+      | transform-origin: 50% 50%
+      "\nbody { margin: 0; }\ndiv { box-sizing: border-box; width: 200.5px; height: 40px; border: 3px solid; padding: 5px; transform: scale(1); }\n"
+    "\n"
+  body
+    | transform-origin: 400px 340px
+    "\n"
+    div [style="transform-origin: left"]
+      | transform-origin: 0px 20px
+    "\n"
+    div [style="transform-origin: top"]
+      | transform-origin: 100.25px 0px
+    "\n"
+    div [style="transform-origin: 10px"]
+      | transform-origin: 10px 20px
+    "\n"
+    div [style="transform-origin: 10px 20px"]
+      | transform-origin: 10px 20px
+    "\n"
+    div [style="transform-origin: 25% 10px"]
+      | transform-origin: 50.125px 10px
+    "\n"
+    div [style="transform-origin: right bottom"]
+      | transform-origin: 200.5px 40px
+    "\n"
+    div [style="transform-origin: bottom right"]
+      | transform-origin: 200.5px 40px
+    "\n"
+    div [style="transform-origin: center"]
+      | transform-origin: 100.25px 20px
+    "\n"
+    div [style="transform-origin: top center"]
+      | transform-origin: 100.25px 0px
+    "\n"
+    div [style="transform-origin: calc(10% + 3px) 2em"]
+      | transform-origin: 23.05px 32px
+    "\n"
+    div [style="transform-origin: 50% 50%"]
+      | transform-origin: 100.25px 20px
+    "\n"
+    div [style="transform-origin: 5px left"]
+      | transform-origin: 100.25px 20px
+    "\n"
+    div [style="transform-origin: left 5px"]
+      | transform-origin: 0px 5px
+    "\n"
+    div [style="transform-origin: -10px 110%"]
+      | transform-origin: -10px 44px
+    "\n"
+    div [style="transform-origin: right 5px"]
+      | transform-origin: 200.5px 5px
+    "\n"
+    div [style="transform: none; transform-origin: 10% 20%"]
+      | transform-origin: 20.05px 8px
+    "\n"
+    div [style="transform: none"]
+      | transform-origin: 100.25px 20px
+    "\n\n"

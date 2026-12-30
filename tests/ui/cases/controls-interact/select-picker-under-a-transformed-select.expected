@@ -1,0 +1,127 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px/1 Ahem; }\nbody { margin: 0; }\nselect, ::picker(select) { appearance: base-select; }\nselect { position: absolute; left: 100px; top: 100px; margin: 0; width: 60px; height: 24px; font: inherit; transform: scale(2); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    select#t @ 70 88 120 48
+      option
+        "aa"
+      option
+        "bb"
+      option
+        "cc"
+    "\n\n"
+at 100 120: 0/1/1 0
+at 72 137.5: 0
+at 72 150: 0
+at 72 170: 0
+at 188 150: 0
+at 188 185: 0
+at 72 215: 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 100 120: 0/1/1 0
+  point 72 137.5: 0
+  point 72 150: 0
+  point 72 170: 0
+  point 188 150: 0
+  point 188 185: 0
+  point 72 215: 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 100 120: 0/1/1 0
+  point 72 137.5: 0
+  point 72 150: 0
+  point 72 170: 0
+  point 188 150: 0
+  point 188 185: 0
+  point 72 215: 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- key Enter
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/1/0
+  event focusin 0/1/1/0
+  event keyup 0/1/1/0
+  :hover
+  :active
+  :focus 0/1/1/0
+  :focus-visible 0/1/1/0
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  point 100 120: 0/1/1 0
+  point 72 137.5: 0/1/1/0 0/1/1 0
+  point 72 150: 0/1/1/0 0/1/1 0
+  point 72 170: 0/1/1/1 0/1/1 0
+  point 188 150: 0/1/1/0 0/1/1 0
+  point 188 185: 0/1/1/2 0/1/1 0
+  point 72 215: 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- key Escape
+  event keydown 0/1/1/0
+  event blur 0/1/1/0
+  event focusout 0/1/1/0
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 100 120: 0/1/1 0
+  point 72 137.5: 0
+  point 72 150: 0
+  point 72 170: 0
+  point 188 150: 0
+  point 188 185: 0
+  point 72 215: 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"

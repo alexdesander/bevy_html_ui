@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.f { display: flex; flex-direction: column; width: 100px; margin-bottom: 5px; }
+</style>
+</head><body>
+<div class="f"><img src="picture.png"><img src="wide.png"></div>
+<div class="f" style="align-items: flex-start"><img src="picture.png"><img src="wide.png"></div>
+<div class="f" style="align-items: center"><img src="picture.png" style="width: 50%"><img src="wide.png" style="height: 20px"></div>
+<div class="f" style="height: 60px"><img src="picture.png"><img src="wide.png"></div>
+<div class="f" style="height: 60px"><img src="picture.png" style="min-height: 0"><img src="wide.png" style="flex-shrink: 0"></div>
+<div class="f" style="height: 60px; align-items: flex-start"><img src="picture.png"><img src="picture.png" style="min-height: 0"></div>
+<div class="f" style="height: 200px; align-items: flex-start"><img src="picture.png" style="flex: 1"><img src="wide.png" style="flex-grow: 1"></div>
+<div class="f" style="height: 200px"><img src="picture.png" style="flex: 1"><img src="wide.png" style="flex: 1; min-height: 0"></div>
+<div class="f"><img src="picture.png" style="padding: 5px 3px; border: 1px solid"><img src="picture.png" style="margin: 0 10px"></div>
+<div class="f"><img src="picture.png" style="max-width: 50px"><img src="picture.png" style="max-height: 20px"><img src="wide.png" style="min-height: 60px"></div>
+<div class="f"><img src="picture.png" style="height: 50%"><img src="picture.png" style="margin: 0 auto"></div>
+<div style="display: inline-flex; flex-direction: column"><img src="picture.png"><img src="wide.png"></div>
+</body></html>

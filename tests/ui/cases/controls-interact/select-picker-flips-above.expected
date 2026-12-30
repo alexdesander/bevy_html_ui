@@ -1,0 +1,163 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px/1 Ahem; }\nbody { margin: 0; }\nselect, ::picker(select) { appearance: base-select; }\nselect { position: absolute; left: 200px; top: 540px; margin: 0; width: 60px; height: 24px; font: inherit; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    select#t @ 200 540 60 24
+      option
+        "aa"
+      option
+        "bb"
+      option
+        "cc"
+      option
+        "dd"
+    "\n\n"
+at 205 441: 0
+at 205 442.5: 0
+at 205 450: 0
+at 205 470: 0
+at 205 500: 0
+at 205 530: 0
+at 205 539.5: 0/1/1 0
+at 205 545: 0/1/1 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 205 441: 0
+  point 205 442.5: 0
+  point 205 450: 0
+  point 205 470: 0
+  point 205 500: 0
+  point 205 530: 0
+  point 205 539.5: 0/1/1 0
+  point 205 545: 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 205 441: 0
+  point 205 442.5: 0
+  point 205 450: 0
+  point 205 470: 0
+  point 205 500: 0
+  point 205 530: 0
+  point 205 539.5: 0/1/1 0
+  point 205 545: 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- key Enter
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/1/0
+  event focusin 0/1/1/0
+  event keyup 0/1/1/0
+  :hover
+  :active
+  :focus 0/1/1/0
+  :focus-visible 0/1/1/0
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  point 205 441: 0
+  point 205 442.5: 0/1/1/0 0/1/1 0
+  point 205 450: 0/1/1/0 0/1/1 0
+  point 205 470: 0/1/1/1 0/1/1 0
+  point 205 500: 0/1/1/2 0/1/1 0
+  point 205 530: 0/1/1/3 0/1/1 0
+  point 205 539.5: 0/1/1 0
+  point 205 545: 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- key ArrowDown
+  event keydown 0/1/1/0
+  event blur 0/1/1/0
+  event focusout 0/1/1/0
+  event focus 0/1/1/1
+  event focusin 0/1/1/1
+  event keyup 0/1/1/1
+  :hover
+  :active
+  :focus 0/1/1/1
+  :focus-visible 0/1/1/1
+  :focus-within 0/1/1/1
+  activeElement 0/1/1/1
+  point 205 441: 0
+  point 205 442.5: 0/1/1/0 0/1/1 0
+  point 205 450: 0/1/1/0 0/1/1 0
+  point 205 470: 0/1/1/1 0/1/1 0
+  point 205 500: 0/1/1/2 0/1/1 0
+  point 205 530: 0/1/1/3 0/1/1 0
+  point 205 539.5: 0/1/1 0
+  point 205 545: 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aa"
+- key Escape
+  event keydown 0/1/1/1
+  event blur 0/1/1/1
+  event focusout 0/1/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 205 441: 0
+  point 205 442.5: 0
+  point 205 450: 0
+  point 205 470: 0
+  point 205 500: 0
+  point 205 530: 0
+  point 205 539.5: 0/1/1 0
+  point 205 545: 0/1/1 0
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"

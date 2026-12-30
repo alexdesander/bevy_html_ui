@@ -1,0 +1,114 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | padding-left: 0px
+  | margin-top: 0px
+  | margin-left: 0px
+  | margin-bottom: 0px
+  | --main: rgb(1, 2, 3)
+  | --empty: 
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    | margin-top: 0px
+    | margin-left: 0px
+    | margin-bottom: 0px
+    | --main: rgb(1, 2, 3)
+    | --empty: 
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 0px
+      | margin-left: 0px
+      | margin-bottom: 0px
+      | --main: rgb(1, 2, 3)
+      | --empty: 
+      "\n:root { --main: rgb(1, 2, 3); --pad: 4px; --empty:; }\n.override { --main: rgb(5, 6, 7); }\n.use { color: var(--main); padding-left: var(--pad); background-color: var(--main); }\n.initial { --main: initial; color: var(--main, rgb(8, 9, 10)); }\n.inherit { --pad: inherit; padding-left: calc(var(--pad) * 2); }\n.margin { margin: var(--pad) var(--pad) 0; }\n"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    | margin-top: 8px
+    | margin-left: 8px
+    | margin-bottom: 8px
+    | --main: rgb(1, 2, 3)
+    | --empty: 
+    "\n"
+    div.use
+      | color: rgb(1, 2, 3)
+      | background-color: rgb(1, 2, 3)
+      | padding-left: 4px
+      | margin-top: 0px
+      | margin-left: 0px
+      | margin-bottom: 0px
+      | --main: rgb(1, 2, 3)
+      | --empty: 
+      "use"
+    "\n"
+    div.override
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 0px
+      | margin-left: 0px
+      | margin-bottom: 0px
+      | --main: rgb(5, 6, 7)
+      | --empty: 
+      div.use
+        | color: rgb(5, 6, 7)
+        | background-color: rgb(5, 6, 7)
+        | padding-left: 4px
+        | margin-top: 0px
+        | margin-left: 0px
+        | margin-bottom: 0px
+        | --main: rgb(5, 6, 7)
+        | --empty: 
+        "override"
+    "\n"
+    div.initial
+      | color: rgb(8, 9, 10)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 0px
+      | margin-left: 0px
+      | margin-bottom: 0px
+      | --main: 
+      | --empty: 
+      span.use
+        | color: rgb(8, 9, 10)
+        | background-color: rgba(0, 0, 0, 0)
+        | padding-left: 4px
+        | margin-top: 0px
+        | margin-left: 0px
+        | margin-bottom: 0px
+        | --main: 
+        | --empty: 
+        "initial"
+    "\n"
+    div.inherit
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 8px
+      | margin-top: 0px
+      | margin-left: 0px
+      | margin-bottom: 0px
+      | --main: rgb(1, 2, 3)
+      | --empty: 
+      "inherit"
+    "\n"
+    div.margin
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 4px
+      | margin-left: 4px
+      | margin-bottom: 0px
+      | --main: rgb(1, 2, 3)
+      | --empty: 
+      "margin"
+    "\n\n"

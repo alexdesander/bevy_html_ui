@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Numbers (opacity, flex-grow, font-weight, line-height numbers, font-size), integers rounded (z-index from negative to positive, order), letter-spacing from normal, and a line-height number against a length (discrete), over a 1s linear animation with fill forwards. -->
+<html><head>
+<style>
+@keyframes numbers { from { opacity: 0.2; flex-grow: 0; font-weight: 100; line-height: 1; font-size: 10px; letter-spacing: normal; } to { opacity: 1; flex-grow: 3; font-weight: 900; line-height: 2.5; font-size: 20px; letter-spacing: 4px; } }
+@keyframes integers { from { z-index: -3; order: 0; line-height: 2; } to { z-index: 4; order: 5; line-height: 30px; } }
+body { margin: 0; }
+div { position: relative; width: 100px; height: 10px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }
+#a { animation-name: numbers; }
+#b { animation-name: integers; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+</body></html>

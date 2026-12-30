@@ -1,0 +1,283 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px/1 Ahem; }\nbody { margin: 0; }\nselect, ::picker(select) { appearance: base-select; }\nselect { position: absolute; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }\n#a { left: 20px; }\n#b { left: 300px; }\noption::checkmark { content: \"x\"; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    select#a @ 20 20 60 24
+      option
+        "aaaaaaaaaa"
+      option
+        "aaaaaaaaaa"
+      option
+        "aaaaaaaaaa"
+    select#b @ 300 20 60 24
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+      option
+        "bbbbbbbbbb"
+    "\n\n"
+at 145 50: 0
+at 146 50: 0
+at 160 50: 0
+at 161 50: 0
+at 161.5 50: 0
+at 162 50: 0
+at 424 50: 0
+at 425 50: 0
+at 426 50: 0
+at 440 50: 0
+at 441 50: 0
+at 442 50: 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 145 50: 0
+  point 146 50: 0
+  point 160 50: 0
+  point 161 50: 0
+  point 161.5 50: 0
+  point 162 50: 0
+  point 424 50: 0
+  point 425 50: 0
+  point 426 50: 0
+  point 440 50: 0
+  point 441 50: 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"
+- focus #a
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 145 50: 0
+  point 146 50: 0
+  point 160 50: 0
+  point 161 50: 0
+  point 161.5 50: 0
+  point 162 50: 0
+  point 424 50: 0
+  point 425 50: 0
+  point 426 50: 0
+  point 440 50: 0
+  point 441 50: 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"
+- key Enter
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/1/0
+  event focusin 0/1/1/0
+  event keyup 0/1/1/0
+  :hover
+  :active
+  :focus 0/1/1/0
+  :focus-visible 0/1/1/0
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  point 145 50: 0/1/1/0 0/1/1 0
+  point 146 50: 0/1/1/0 0/1/1 0
+  point 160 50: 0/1/1/0 0/1/1 0
+  point 161 50: 0/1/1 0
+  point 161.5 50: 0/1/1 0
+  point 162 50: 0
+  point 424 50: 0
+  point 425 50: 0
+  point 426 50: 0
+  point 440 50: 0
+  point 441 50: 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"
+- key Escape
+  event keydown 0/1/1/0
+  event blur 0/1/1/0
+  event focusout 0/1/1/0
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 145 50: 0
+  point 146 50: 0
+  point 160 50: 0
+  point 161 50: 0
+  point 161.5 50: 0
+  point 162 50: 0
+  point 424 50: 0
+  point 425 50: 0
+  point 426 50: 0
+  point 440 50: 0
+  point 441 50: 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"
+- focus #b
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  point 145 50: 0
+  point 146 50: 0
+  point 160 50: 0
+  point 161 50: 0
+  point 161.5 50: 0
+  point 162 50: 0
+  point 424 50: 0
+  point 425 50: 0
+  point 426 50: 0
+  point 440 50: 0
+  point 441 50: 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"
+- key Enter
+  event keydown 0/1/2
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/2/0
+  event focusin 0/1/2/0
+  event keyup 0/1/2/0
+  :hover
+  :active
+  :focus 0/1/2/0
+  :focus-visible 0/1/2/0
+  :focus-within 0/1/2/0
+  activeElement 0/1/2/0
+  point 145 50: 0
+  point 146 50: 0
+  point 160 50: 0
+  point 161 50: 0
+  point 161.5 50: 0
+  point 162 50: 0
+  point 424 50: 0/1/2/0 0/1/2 0
+  point 425 50: 0/1/2/0 0/1/2 0
+  point 426 50: 0/1/2 0
+  point 440 50: 0/1/2 0
+  point 441 50: 0/1/2 0
+  point 442 50: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0 0/1/2/1 0/1/2/2 0/1/2/3 0/1/2/4 0/1/2/5 0/1/2/6 0/1/2/7 0/1/2/8 0/1/2/9 0/1/2/10 0/1/2/11 0/1/2/12 0/1/2/13 0/1/2/14 0/1/2/15 0/1/2/16 0/1/2/17 0/1/2/18 0/1/2/19 0/1/2/20 0/1/2/21 0/1/2/22 0/1/2/23 0/1/2/24 0/1/2/25 0/1/2/26 0/1/2/27 0/1/2/28 0/1/2/29
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/2
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "bbbbbbbbbb"

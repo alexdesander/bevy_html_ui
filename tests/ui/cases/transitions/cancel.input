@@ -1,0 +1,14 @@
+class #b +on
+class #c +on
+class #d +on
+class #e +on
+class #r +on
+wait 500
+style #b transition-property width
+hide #p
+style #d transition-property width
+style #e transition-property none
+remove #r
+wait 100
+show #p
+wait 100

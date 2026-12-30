@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- Longhand lists of unequal lengths, inheritance and `var()`. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+body { transition: color 2s; animation: body 3s; }
+#p0 { transition-property: opacity, color, width; transition-duration: 1s, 2s; }
+#p1 { transition-property: opacity; transition-duration: 1s, 2s, 3s; transition-delay: 1s, 2s; }
+#p2 { transition-property: none; transition-duration: 1s, 2s; }
+#p3 { transition-property: all, opacity; transition-timing-function: linear; }
+#p4 { animation-name: a, b, c; animation-duration: 1s, 2s; }
+#p5 { animation-name: a; animation-duration: 1s, 2s; animation-fill-mode: both, none, forwards; }
+#p6 { animation-name: none; animation-duration: 1s, 2s; }
+#p7 { --d: 3s; --e: ease-in; transition: opacity var(--d) var(--e); }
+#p8 { --n: spin; animation-name: var(--n), fade; }
+#p9 { --bad: 3px; transition-duration: var(--bad); }
+#p10 { --t: opacity 1s, color 2s; transition: var(--t); }
+#p11 { transition-duration: inherit; }
+#p12 { animation-name: inherit; }
+#p13 { transition: opacity 5s; transition-duration: initial; }
+#p14 { animation: a 5s; animation-duration: unset; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+</body></html>

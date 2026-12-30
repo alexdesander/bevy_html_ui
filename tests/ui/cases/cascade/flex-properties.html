@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+.a { display: flex; flex-flow: column wrap; justify-content: space-between; align-items: center; align-content: stretch; gap: 10px 5%; }
+.b { flex: 1; order: -2; align-self: flex-end; }
+.c { flex: 2 3 10px; }
+.d { flex: none; }
+.e { flex: auto; order: 3; }
+.f { flex: 0 0 25%; align-self: baseline; }
+.g { display: flex; flex-direction: row-reverse; flex-wrap: wrap-reverse; justify-content: center; align-items: flex-start; align-content: space-around; row-gap: 1em; font-size: 10px; }
+</style>
+</head><body>
+<div class="a"><div class="b">b</div><div class="c">c</div><div class="d">d</div><div class="e">e</div><div class="f">f</div></div>
+<div class="g">g</div>
+</body></html>

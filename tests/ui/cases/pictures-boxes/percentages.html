@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Boxes of percentage sizes whose edges fall between pixels, tiling a row and a column without gaps. -->
+<html><head>
+<style>
+body { margin: 0; }
+#r { display: flex; width: 100%; height: 100px; }
+#r div { flex: 1; }
+.x { background: #c63; } .y { background: #36c; } .z { background: #6c3; }
+#s { width: 33.3%; height: 14.7px; } #t { width: 66.6%; height: 14.7px; } #u { width: 99.9%; height: 14.7px; } #v { width: 7.3%; height: 14.7px; }
+</style>
+</head><body>
+<div id="r"><div class="x"></div><div class="y"></div><div class="z"></div><div class="x"></div><div class="y"></div><div class="z"></div><div class="x"></div></div>
+<div id="s" class="x"></div>
+<div id="t" class="y"></div>
+<div id="u" class="z"></div>
+<div id="v" class="x"></div>
+</body></html>

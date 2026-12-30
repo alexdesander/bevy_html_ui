@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ndiv { position: absolute; }\n#a { left: 20px; top: 20px; width: 60px; height: 60px; background: #ccc; transform: rotate(20deg); opacity: 0.5; }\n#a1 { left: 20px; top: 20px; width: 60px; height: 20px; background: #c33; }\n#b { left: 120px; top: 20px; width: 40px; height: 40px; background: #cdc; transform: scale(1.5); }\n#b1 { left: 10px; top: 10px; width: 24px; height: 24px; background: #282; opacity: 0.6; }\n#b2 { left: 10px; top: 10px; width: 20px; height: 6px; background: #f0f; }\n#c { left: 20px; top: 120px; width: 60px; height: 50px; background: #eed; opacity: 0.6; }\n#c1 { left: 20px; top: 10px; width: 50px; height: 30px; background: #36c; transform: rotate(-30deg) scale(0.9); }\n#d { left: 110px; top: 110px; width: 70px; height: 70px; overflow: hidden; background: #dee; transform: rotate(10deg); }\n#d1 { left: 30px; top: 30px; width: 60px; height: 60px; background: #850; opacity: 0.5; }\n#d2 { left: 10px; top: -10px; width: 20px; height: 50px; background: #05a; }\n#e { left: 90px; top: 90px; width: 20px; height: 20px; background: #000; opacity: 0.5; transform: scale(0); }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+      div#a1
+    "\n"
+    div#b
+      div#b1
+        div#b2
+    "\n"
+    div#c
+      div#c1
+    "\n"
+    div#d
+      div#d1
+        div#d2
+    "\n"
+    div#e
+      div#b2
+    "\n\n"

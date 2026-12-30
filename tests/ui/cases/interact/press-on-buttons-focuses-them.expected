@@ -1,0 +1,74 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\nbutton { position: absolute; width: 100px; height: 40px; border: 0; padding: 0; }\n#a { left: 10px; top: 10px; } #b { left: 150px; top: 10px; }\np { position: absolute; left: 10px; top: 100px; width: 100px; height: 20px; margin: 0; background: #ccc; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    button#a @ 10 10 100 40
+    button#b @ 150 10 100 40
+    p @ 10 100 100 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- click 50 30 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+- click 200 30 1
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1/2
+  event pointerenter 0/1/2
+  event pointerdown 0/1/2
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  event pointerup 0/1/2
+  event click 0/1/2
+  :hover 0 0/1 0/1/2
+  :active
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0/1/2 0
+- click 50 110 1
+  event pointerout 0/1/2
+  event pointerleave 0/1/2
+  event pointerover 0/1/3
+  event pointerenter 0/1/3
+  event pointerdown 0/1/3
+  event blur 0/1/2
+  event focusout 0/1/2
+  event pointerup 0/1/3
+  event click 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/3 0

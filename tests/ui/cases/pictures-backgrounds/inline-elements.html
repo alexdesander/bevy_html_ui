@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Images of inline elements that go on from line to line, with borders, paddings, positions and tiles. -->
+<html><head>
+<style>
+body { margin: 0; }
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { font: 10px/20px Ahem; color: transparent; }
+div { position: absolute; left: 10px; width: 120px; }
+#a { top: 5px; }
+#a span { background: linear-gradient(90deg, #f00, #00f); }
+#b { top: 55px; }
+#b span { background: linear-gradient(90deg, #f80, #0f0 50%, #08f); border: 2px solid #000; padding: 0 10px; }
+#c { top: 105px; }
+#c span { background: linear-gradient(125deg, #a00 45%, #0aa 45%) 3px 0 / 14px 100% content-box; border-left: 4px solid #000; padding: 2px 5px; }
+#d { top: 155px; }
+#d span { background: linear-gradient(90deg, #000, #f00) no-repeat 100% 0 / 70% 5px, #ffc; border-radius: 6px; }
+</style>
+</head><body>
+<div id="a">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+<div id="b">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+<div id="c">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+<div id="d">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+</body></html>

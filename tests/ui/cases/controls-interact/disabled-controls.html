@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- A disabled checkbox, radio or button does not toggle and fires no `click`, `input` or `change`, and takes no focus (a press on it clears focus), but still gets hover and pointer events; a label of a disabled control forwards nothing. -->
+<html><head>
+<style>
+body { margin: 0; }
+input, button { position: absolute; margin: 0; width: 20px; height: 20px; padding: 0; }
+label { position: absolute; display: block; width: 100px; height: 30px; background: #ccc; }
+#a { left: 10px; top: 10px; } #b { left: 50px; top: 10px; } #c { left: 300px; top: 60px; }
+#l1 { left: 10px; top: 55px; } #l2 { left: 10px; top: 100px; } #d { left: 70px; top: 5px; }
+#f { left: 90px; top: 10px; } #g { left: 130px; top: 10px; }
+</style>
+</head><body>
+<input type="checkbox" id="a" disabled><input type="radio" name="g" id="b" disabled><input type="radio" name="g" id="f" checked><button id="g" disabled></button>
+<label id="l1" for="c">C</label><input type="checkbox" id="c" disabled>
+<label id="l2">D<input type="checkbox" id="d" disabled checked></label>
+</body></html>

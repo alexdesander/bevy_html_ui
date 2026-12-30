@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Group pictures-scrollbars: scrollbars styled with ::-webkit-scrollbar, in pictures. A styled scrollbar after the wheel scrolled its box, with the thumb hovered. -->
+<html><head>
+<style>
+body { margin: 0; }
+div.s { position: absolute; left: 10px; top: 10px; width: 150px; height: 150px; overflow-y: scroll; overflow-x: hidden; background: #fff; }
+.s div { height: 450px; background: linear-gradient(#fff, #888); }
+.s::-webkit-scrollbar { width: 20px; }
+.s::-webkit-scrollbar-track { background: #eee; }
+.s::-webkit-scrollbar-thumb { background: #666; border-radius: 10px; }
+.s::-webkit-scrollbar-thumb:hover { background: #c33; }
+</style>
+</head><body>
+<div class="s"><div></div></div>
+</body></html>

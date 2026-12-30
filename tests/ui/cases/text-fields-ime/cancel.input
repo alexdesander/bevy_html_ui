@@ -1,0 +1,9 @@
+focus #t
+select #t 1 3
+compose xy
+compose-cancel
+key Ctrl+z
+key Ctrl+y
+compose z
+compose-cancel
+key Ctrl+z

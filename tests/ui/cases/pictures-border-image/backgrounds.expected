@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 36px; height: 24px; border: 6px solid #c99a48; border-image: url(leaf.png) 6 repeat; }\n#b0 { left: 5px; top: 4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) }\n#b1 { left: 71.4px; top: 4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px, #fd0 }\n#b2 { left: 138.6px; top: 4px; background: linear-gradient(90deg, #f00, #00f) border-box no-repeat, #0c0 }\n#b3 { left: 5px; top: 50.3px; border-color: #c99a48 transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }\n#b4 { left: 71.4px; top: 50.3px; border-image: linear-gradient(rgb(0 0 0 / 40%), transparent) 6; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }\n#b5 { left: 138.6px; top: 50.3px; border-image: url(missing.png) 6; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }\n#b6 { left: 5px; top: 97px; border-image-width: 3px; background: linear-gradient(#f00, #00f), #fd0; box-shadow: 4px 3px 0 #088 }\n#b7 { left: 71.4px; top: 97px; border-style: none; border-image-width: 6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box }\n#b8 { left: 138.6px; top: 97px; border-image: linear-gradient(transparent, transparent) 6; background: linear-gradient(#f00, #00f) }\n#b9 { left: 5px; top: 143.7px; border-radius: 9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }\n#b10 { left: 71.4px; top: 143.7px; background: url(tile.png) -3px 2px; image-rendering: pixelated }\n#b11 { left: 138.6px; top: 143.7px; border-width: 0 6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px space border-box }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 5 4 48 36
+    "\n"
+    div#b1 @ 71.390625 4 48 36
+    "\n"
+    div#b2 @ 138.59375 4 48 36
+    "\n"
+    div#b3 @ 5 50.296875 48 36
+    "\n"
+    div#b4 @ 71.390625 50.296875 48 36
+    "\n"
+    div#b5 @ 138.59375 50.296875 48 36
+    "\n"
+    div#b6 @ 5 97 48 36
+    "\n"
+    div#b7 @ 71.390625 97 36 24
+    "\n"
+    div#b8 @ 138.59375 97 48 36
+    "\n"
+    div#b9 @ 5 143.6875 48 36
+    "\n"
+    div#b10 @ 71.390625 143.6875 48 36
+    "\n"
+    div#b11 @ 138.59375 143.6875 48 24
+    "\n\n"

@@ -1,0 +1,97 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-property: all
+  head
+    | transition-property: all
+    "\n"
+    style
+      | transition-property: all
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition-property: left; transition-property: all; }\n#p1 { transition-property: left; transition-property: none; }\n#p2 { transition-property: left; transition-property: opacity; }\n#p3 { transition-property: left; transition-property: OPACITY; }\n#p4 { transition-property: left; transition-property: Color, opacity; }\n#p5 { transition-property: left; transition-property: opacity, all; }\n#p6 { transition-property: left; transition-property: all, all; }\n#p7 { transition-property: left; transition-property: bogus; }\n#p8 { transition-property: left; transition-property: opacity, bogus, -x-y; }\n#p9 { transition-property: left; transition-property: width, none; }\n#p10 { transition-property: left; transition-property: none, width; }\n#p11 { transition-property: left; transition-property: initial; }\n#p12 { transition-property: left; transition-property: inherit; }\n#p13 { transition-property: left; transition-property: opacity, initial; }\n#p14 { transition-property: left; transition-property: default; }\n#p15 { transition-property: left; transition-property: opacity,; }\n#p16 { transition-property: left; transition-property: , opacity; }\n#p17 { transition-property: left; transition-property: 1px; }\n#p18 { transition-property: left; transition-property: \"opacity\"; }\n#p19 { transition-property: left; transition-property: opacity color; }\n#p20 { transition-property: left; transition-property: --custom; }\n#p21 { transition-property: left; transition-property: margin; }\n#p22 { transition-property: left; transition-property: background; }\n#p23 { transition-property: left; transition-property: transition; }\n#p24 { transition-property: left; transition-property: unset, opacity; }\n#p25 { transition-property: left; transition-property: inherit, opacity; }\n#p26 { transition-property: left; transition-property: revert; }\n#p27 { transition-property: left; transition-property: opacity, revert; }\n"
+    "\n"
+  body
+    | transition-property: all
+    "\n"
+    p#p0
+      | transition-property: all
+    "\n"
+    p#p1
+      | transition-property: none
+    "\n"
+    p#p2
+      | transition-property: opacity
+    "\n"
+    p#p3
+      | transition-property: opacity
+    "\n"
+    p#p4
+      | transition-property: color, opacity
+    "\n"
+    p#p5
+      | transition-property: opacity, all
+    "\n"
+    p#p6
+      | transition-property: all, all
+    "\n"
+    p#p7
+      | transition-property: bogus
+    "\n"
+    p#p8
+      | transition-property: opacity, bogus, -x-y
+    "\n"
+    p#p9
+      | transition-property: left
+    "\n"
+    p#p10
+      | transition-property: left
+    "\n"
+    p#p11
+      | transition-property: all
+    "\n"
+    p#p12
+      | transition-property: all
+    "\n"
+    p#p13
+      | transition-property: left
+    "\n"
+    p#p14
+      | transition-property: left
+    "\n"
+    p#p15
+      | transition-property: left
+    "\n"
+    p#p16
+      | transition-property: left
+    "\n"
+    p#p17
+      | transition-property: left
+    "\n"
+    p#p18
+      | transition-property: left
+    "\n"
+    p#p19
+      | transition-property: left
+    "\n"
+    p#p20
+      | transition-property: --custom
+    "\n"
+    p#p21
+      | transition-property: margin
+    "\n"
+    p#p22
+      | transition-property: background
+    "\n"
+    p#p23
+      | transition-property: transition
+    "\n"
+    p#p24
+      | transition-property: left
+    "\n"
+    p#p25
+      | transition-property: left
+    "\n"
+    p#p26
+      | transition-property: all
+    "\n"
+    p#p27
+      | transition-property: left
+    "\n\n"

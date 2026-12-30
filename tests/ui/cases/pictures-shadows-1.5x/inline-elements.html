@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/30px Ahem; color: transparent }
+div { position: absolute; left: 10px; width: 120px }
+span { background: #ffc }
+#a { top: 5px } #a span { box-shadow: 4px 4px 3px #000 }
+#b { top: 70px } #b span { box-shadow: inset 3px 3px 4px #a00, 0 0 0 3px #08f; padding: 0 5px }
+#c { top: 135px } #c span { box-shadow: 0 0 6px 2px #0a0, inset 0 0 5px #00f; border-radius: 6px; border: 2px solid #444 }
+</style>
+</head>
+<body>
+<div id="a">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+<div id="b">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+<div id="c">xx <span>xxxxxx xxxxxxxx xxx</span></div>
+</body>
+</html>

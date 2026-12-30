@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Group scroll: scroll containers laid out with classic scrollbars. The viewport scrolled from script (overflow: auto on html): fixed boxes stay where they are, an absolutely positioned box against the initial containing block and one in a relative box scroll with the document, and an offset past the range is clamped to it. -->
+<html><head>
+<style>
+html { overflow: auto; }
+body { margin: 0; }
+.tall { height: 2000px; width: 1200px; background: #888; }
+.fix { position: fixed; left: 10px; top: 10px; width: 50px; height: 50px; background: #c00; }
+.fixb { position: fixed; right: 0; bottom: 0; width: 40px; height: 40px; background: #00c; }
+.abs { position: absolute; left: 100px; top: 150px; width: 50px; height: 50px; background: #0c0; }
+.rel { position: relative; top: 300px; left: 200px; width: 100px; height: 100px; background: #444; }
+.rel > div { position: absolute; left: 10px; top: 60px; width: 30px; height: 30px; background: #ccc; }
+</style>
+</head><body>
+<div class="rel"><div></div></div><div class="tall"></div><div class="fix"></div><div class="fixb"></div><div class="abs"></div>
+</body></html>

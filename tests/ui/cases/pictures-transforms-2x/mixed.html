@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Moves in CSS px, snapping, origins and matrices at scale 2. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.s { width: 40px; height: 40px; background: #bbb; }
+#a { left: 5.3px; top: 5.3px; transform: translate(2.25px, 3px); }
+#b { left: 55.5px; top: 7.5px; width: 30px; height: 30px; transform: rotate(20deg); border: 1.5px solid #363; }
+#c { left: 10.25px; top: 55.25px; width: 20px; height: 15px; transform: scale(1.5); transform-origin: 0 0; border-radius: 5px; border: 1px solid #000; }
+#d { left: 60px; top: 60px; width: 30px; height: 25px; transform: matrix(1, 0.2, -0.3, 1, 4, 2); background: linear-gradient(#f80, #08f); }
+#e { left: 3.5px; top: 4.5px; width: 10.5px; height: 9.5px; background: #636; }
+</style>
+</head><body>
+<div class="s" id="a"><div id="e"></div></div>
+<div class="s" id="b"></div>
+<div class="s" id="c"></div>
+<div class="s" id="d"></div>
+</body></html>

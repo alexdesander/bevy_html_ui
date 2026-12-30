@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/1 Ahem; }
+i { display: inline-block; width: 20px; height: 33.3px; }
+.t { vertical-align: top; } .b { vertical-align: bottom; }
+</style>
+</head><body>
+<p>a<i></i>b</p>
+<p>a<i class="t"></i>b</p>
+<p>a<i class="b"></i>b</p>
+<p>a<i class="t"></i>b<i class="b" style="height: 20.7px"></i>c</p>
+<p>a<i class="t" style="height: 10.4px"></i>b<i class="b" style="height: 9.6px"></i>c</p>
+<p>a<i class="b"></i>b<i class="b" style="height: 20.7px"></i>c</p>
+<p style="width: 60px">aa<i class="t"></i>bb<i class="t" style="height: 12.25px"></i>c</p>
+</body></html>

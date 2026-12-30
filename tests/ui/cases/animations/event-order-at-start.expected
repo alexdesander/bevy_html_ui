@@ -1,0 +1,208 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 40
+  | opacity: 1
+  head
+    | opacity: 1
+    "\n"
+    style
+      | opacity: 1
+      "\n@keyframes fade { from { opacity: 0; } to { opacity: 1; } }\nbody { margin: 0; }\ndiv { width: 10px; height: 5px; }\n#a { animation: fade 1s linear; }\n#b { animation: fade 1s linear paused; }\n#c { animation: fade 1s linear -300ms; }\n#d { animation: fade 0s linear; }\n#e { animation: fade 1s linear -300ms paused; }\n#f { animation: fade 1s linear, fade 2s linear paused; }\n#g::before { content: \"\"; display: block; animation: fade 1s linear paused; }\n.go > .k1 { animation: fade 1s linear; }\n.go > .k2 { animation: fade 1s linear paused; }\n.go > .k3 { animation: fade 0s linear; }\n.go > .k4 { animation: fade 1s linear -2s; }\n"
+    "\n"
+  body @ 0 0 800 40
+    | opacity: 1
+    "\n"
+    div#a @ 0 0 10 5
+      | opacity: 0
+    "\n"
+    div#b @ 0 5 10 5
+      | opacity: 0
+    "\n"
+    div#c @ 0 10 10 5
+      | opacity: 0.3
+    "\n"
+    div#d @ 0 15 10 5
+      | opacity: 1
+    "\n"
+    div#e @ 0 20 10 5
+      | opacity: 0.3
+    "\n"
+    div#f @ 0 25 10 5
+      | opacity: 0
+    "\n"
+    div#g @ 0 30 10 5
+      | opacity: 1
+    "\n"
+    div#r @ 0 35 10 5
+      | opacity: 1
+      div.k1 @ 0 35 10 5
+        | opacity: 1
+      div.k2 @ 0 40 10 5
+        | opacity: 1
+      div.k3 @ 0 45 10 5
+        | opacity: 1
+      div.k4 @ 0 50 10 5
+        | opacity: 1
+      div.k1 @ 0 55 10 5
+        | opacity: 1
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/3 fade 0
+  event animationstart 0/1/7 fade 0
+  event animationend 0/1/7 fade 0
+  event animationstart 0/1/9 fade 0.3
+  event animationstart 0/1/11 fade 0
+  event animationstart 0/1/13 fade 0 ::before
+  event animationstart 0/1/1 fade 0
+  event animationstart 0/1/5 fade 0.3
+  event animationstart 0/1/11 fade 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 0.3
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 1
+  | 0/1/15/1 opacity: 1
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 1
+- class #r +go
+  event animationstart 0/1/15/0 fade 0
+  event animationstart 0/1/15/1 fade 0
+  event animationstart 0/1/15/2 fade 0
+  event animationend 0/1/15/2 fade 0
+  event animationstart 0/1/15/3 fade 1
+  event animationend 0/1/15/3 fade 1
+  event animationstart 0/1/15/4 fade 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 0.3
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 0
+  | 0/1/15/1 opacity: 0
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 0
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.1
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 0.4
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 0.1
+  | 0/1/15/1 opacity: 0
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 0.1
+- style #b animation-play-state running
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.1
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 0.4
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 0.1
+  | 0/1/15/1 opacity: 0
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 0.1
+- style #a animation-play-state paused
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.1
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 0.4
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 0.1
+  | 0/1/15/1 opacity: 0
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 0.1
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.1
+  | 0/1/3 opacity: 0.1
+  | 0/1/5 opacity: 0.5
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 0.3
+  | 0/1/11 opacity: 0
+  | 0/1/13 opacity: 1
+  | 0/1/15 opacity: 1
+  | 0/1/15/0 opacity: 0.2
+  | 0/1/15/1 opacity: 0
+  | 0/1/15/2 opacity: 1
+  | 0/1/15/3 opacity: 1
+  | 0/1/15/4 opacity: 0.2

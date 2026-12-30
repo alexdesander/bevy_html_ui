@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Images in backgrounds and in `img`, enlarged, reduced and turned. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+img { position: absolute; }
+#a { left: 20px; top: 20px; width: 64px; height: 48px; background: url(picture.png) 0 0 / 100% 100%; transform: rotate(20deg); }
+#b { left: 115px; top: 20px; width: 60px; height: 50px; transform: rotate(-15deg); border: 2px solid #000; }
+#c { left: 20px; top: 110px; width: 60px; height: 60px; background: url(tile.png); transform: rotate(30deg); }
+#d { left: 110px; top: 110px; width: 160px; height: 120px; transform: scale(0.4); transform-origin: 0 0; }
+#e { left: 115px; top: 165px; width: 60px; height: 25px; background: url(picture.png) 5px 5px / 30px 15px no-repeat #ddd; transform: rotate(5deg); }
+</style>
+</head><body>
+<div id="a"></div>
+<img id="b" src="picture.png" alt="">
+<div id="c"></div>
+<img id="d" src="picture.png" alt="">
+<div id="e"></div>
+</body></html>

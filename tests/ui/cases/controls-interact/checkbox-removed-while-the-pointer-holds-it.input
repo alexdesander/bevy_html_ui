@@ -1,0 +1,9 @@
+down 20 20
+remove #a
+up 20 20
+down 70 20
+remove #p
+up 70 20
+down 120 20
+remove #c
+up 120 20

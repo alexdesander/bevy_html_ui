@@ -1,0 +1,44 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { width: 40px; height: 40px; }\n#a { transform: translate(0); background: red; z-index: 5; }\n#b { margin-top: -20px; background: lime; }\n#c { margin-top: -20px; position: relative; background: blue; }\n#d { transform: translate(0); background: gray; margin-top: -20px; }\n#e { position: absolute; z-index: -1; left: 10px; top: -10px; width: 60px; height: 20px; background: aqua; }\n#f { display: flex; width: 100px; margin-top: 20px; }\n#f > div { flex: none; }\n#g { transform: translate(5px, 0); z-index: 1; background: red; }\n#h { transform: translate(-15px, 0); background: green; }\n#i { position: relative; z-index: 0; margin-left: -20px; background: blue; }\n#j { display: inline-block; transform: translate(10px, 5px); background: teal; }\n#k { display: inline-block; background: navy; margin-left: -20px; }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+    "\n"
+    div#b
+    "\n"
+    div#c
+    "\n"
+    div#d
+      div#e
+    "\n"
+    div#f
+      div#g
+      div#h
+      div#i
+    "\n"
+    p
+      i#j
+        "x"
+      i#k
+        "y"
+    "\n\n"
+at 5 30: 0/1/1 0/1/3 0/1 0
+at 5 50: 0/1/5 0/1/3 0/1 0
+at 5 70: 0/1/7 0/1/5 0/1 0
+at 15 70: 0/1/7 0/1/5 0/1 0
+at 50 85: 0/1 0
+at 15 85: 0/1/7 0/1 0
+at 15 55: 0/1/7/0 0/1/5 0/1/3 0/1 0
+at 5 125: 0/1/9/0 0/1/9 0/1 0
+at 20 125: 0/1/9/0 0/1/9 0/1 0
+at 32 125: 0/1/9/0 0/1/9/1 0/1/9 0/1 0
+at 42 125: 0/1/9/0 0/1/9/1 0/1/9 0/1 0
+at 55 125: 0/1/9/1 0/1/9 0/1 0
+at 62 125: 0/1/9/2 0/1/9/1 0/1/9 0/1 0
+at 15 180: 0/1/11 0/1 0
+at 30 180: 0/1/11 0/1 0

@@ -1,0 +1,16 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { font: 10px/20px Ahem; color: transparent; }\n#a { position: absolute; left: 10px; top: 10px; width: 150px; }\nspan { background: linear-gradient(90deg, #f00, #00f); }\np { margin: 0; height: 10px; width: 40px; background: #0a0; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 150 50
+      "xx" @ 10 15 20 10
+      span @ 10 15 150 40
+        "xxxxxxx" @ 30 15 70 10
+        p @ 10 30 40 10
+        "xxxxxxxxxx" @ 10 45 100 10
+    "\n\n"

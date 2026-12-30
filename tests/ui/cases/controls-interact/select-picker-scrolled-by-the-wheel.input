@@ -1,0 +1,4 @@
+focus #s
+key Enter
+move 30 400
+wheel 30 400 0 25

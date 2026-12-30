@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Customizable selects whose options are wider than they are: a picker is as wide as its options and a scrollbar, also where it does not scroll, its options then filling it; the points hit the options, the scrollbar and the border at the picker's right edge. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }
+#a { left: 20px; }
+#b { left: 300px; }
+option::checkmark { content: "x"; }
+</style>
+</head><body>
+<select id="a"><option>aaaaaaaaaa</option><option>aaaaaaaaaa</option><option>aaaaaaaaaa</option></select><select id="b"><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option><option>bbbbbbbbbb</option></select>
+</body></html>

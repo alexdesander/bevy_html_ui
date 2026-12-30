@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Round clips at two pixels per CSS px, turned and around something turned. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.c { overflow: hidden; }
+#a { left: 10px; top: 10px; width: 35px; height: 25px; border: 2px solid #333; border-radius: 10px; transform: rotate(20deg); }
+#a1 { left: -50px; top: -50px; width: 200px; height: 200px; background: #06c; }
+#b { left: 55px; top: 55px; width: 40px; height: 35px; border-radius: 12px; background: #ddd; }
+#b1 { left: 15px; top: 0; width: 40px; height: 40px; background: #a30; transform: rotate(30deg); }
+</style>
+</head><body>
+<div id="a" class="c"><div id="a1"></div></div>
+<div id="b" class="c"><div id="b1"></div></div>
+</body></html>

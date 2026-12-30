@@ -1,0 +1,198 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/20px Ahem; }\nsection { position: absolute; left: 50px; top: 50px; width: 100px; height: 100px; background: #cde; overflow: hidden; border-radius: 40px; opacity: 0.6; transform: rotate(30deg); }\nsection::before { content: \"\"; position: absolute; left: 10px; top: 10px; width: 40px; height: 30px; background: red; opacity: 0; }\nsection::after { content: \"xx\"; position: absolute; right: -5px; bottom: 6px; transform: scale(1.5, 2); }\nimg { position: absolute; left: 60px; top: 60px; width: 64px; height: 48px; border-radius: 20px; opacity: 0.8; transform: skewX(20deg); }\n#p { position: absolute; left: 20px; top: 45px; width: 40px; height: 20px; border: 5px solid; border-image: linear-gradient(red, blue) 5 / 1 / 10px; box-shadow: 0 0 20px 20px; }\nmain { position: absolute; left: 250px; top: 50px; width: 200px; height: 80px; display: flex; overflow: clip; border-radius: 30px 0; background: #eee; opacity: 0.9; }\nmain > div { width: 80px; height: 60px; margin-right: -20px; background: gray; }\nmain > .z { z-index: 1; opacity: 0.5; }\nmain > .t { transform: translateY(20px) scale(1.2); }\nmain::before { content: \"b\"; z-index: 2; width: 30px; opacity: 0.5; }\n#n { position: absolute; left: 250px; top: 200px; width: 100px; transform: scale(2, 1.5); transform-origin: 0 0; }\nspan { opacity: 0.5; background: lime; }\nspan::after { content: \"xx\"; opacity: 0.5; position: relative; left: 10px; top: 5px; }\nb { display: inline-block; width: 30px; height: 30px; overflow: hidden; border-radius: 15px; transform: rotate(45deg); background: blue; }\nb i { display: block; width: 60px; height: 60px; margin: -10px; background: aqua; opacity: 0.1; }\n"
+    "\n"
+  body
+    "\n"
+    section
+      img [src="picture.png"]
+      div#p
+    "\n"
+    main
+      div
+      div.z
+      div.t
+    "\n"
+    div#n
+      "a"
+      span
+        "bc"
+      " "
+      b
+        i
+      "d"
+      span
+        "e f"
+    "\n\n"
+at 35 148: 0
+at 39 52: 0
+at 40 49: 0
+at 41 172: 0
+at 42 86: 0
+at 45 85: 0
+at 45 177: 0
+at 46 45: 0
+at 47 53: 0
+at 47 91: 0/1/1 0
+at 48 167: 0
+at 53 171: 0
+at 54 123: 0/1/1 0
+at 56 178: 0
+at 59 156: 0
+at 60 161: 0
+at 64 104: 0/1/1/1 0/1/1 0
+at 82 157: 0
+at 87 179: 0
+at 92 50: 0/1/1 0
+at 93 76: 0/1/1 0
+at 93 131: 0/1/1 0/1/1/0 0/1/1 0
+at 99 151: 0/1/1 0/1/1/0 0/1/1 0
+at 103 48: 0/1/1 0
+at 103 63: 0/1/1 0
+at 109 177: 0
+at 110 117: 0/1/1/1 0/1/1/0 0/1/1 0
+at 110 149: 0/1/1 0/1/1/0 0/1/1 0
+at 112 68: 0/1/1 0
+at 117 68: 0/1/1 0
+at 117 144: 0/1/1 0/1/1/0 0/1/1 0
+at 119 157: 0
+at 120 73: 0/1/1 0
+at 122 106: 0/1/1 0
+at 125 54: 0
+at 128 118: 0/1/1 0
+at 130 157: 0
+at 131 42: 0
+at 137 66: 0/1/1 0
+at 137 72: 0/1/1 0
+at 138 45: 0
+at 141 137: 0
+at 144 102: 0/1/1 0
+at 155 137: 0
+at 159 84: 0
+at 164 156: 0
+at 166 139: 0
+at 168 60: 0
+at 170 46: 0
+at 172 176: 0
+at 173 76: 0
+at 174 45: 0
+at 174 61: 0
+at 176 78: 0
+at 176 108: 0
+at 177 106: 0
+at 178 146: 0
+at 179 44: 0
+at 179 131: 0
+at 179 146: 0
+at 240 112: 0
+at 241 58: 0
+at 245 221: 0
+at 247 198: 0
+at 253 53: 0
+at 253 98: 0/1/3 0
+at 258 151: 0
+at 260 61: 0/1/3 0
+at 261 213: 0/1/5 0
+at 262 297: 0/1/5/5 0/1/5 0
+at 265 86: 0/1/3 0
+at 266 290: 0/1/5/5 0/1/5 0
+at 270 244: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 271 54: 0/1/3 0
+at 272 128: 0/1/3 0
+at 275 144: 0
+at 277 283: 0/1/5/5 0/1/5 0
+at 278 50: 0/1/3 0/1/3/0 0/1/3 0
+at 278 108: 0/1/3 0/1/3/0 0/1/3 0
+at 281 54: 0/1/3/0 0/1/3 0
+at 281 261: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 282 240: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 283 211: 0/1/5 0
+at 285 59: 0/1/3/0 0/1/3 0
+at 288 48: 0
+at 289 283: 0/1/5/5 0/1/5 0
+at 290 238: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 292 256: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 293 96: 0/1/3/0 0/1/3 0
+at 293 118: 0/1/3 0
+at 296 208: 0/1/5/1 0/1/5 0
+at 297 273: 0/1/5 0
+at 298 220: 0/1/5/1 0/1/5 0
+at 298 255: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 299 41: 0
+at 299 124: 0/1/3 0
+at 307 76: 0/1/3/0 0/1/3 0
+at 307 256: 0/1/5/3/0 0/1/5/3 0/1/5 0
+at 316 277: 0/1/5 0
+at 324 276: 0/1/5 0
+at 327 116: 0/1/3 0
+at 327 289: 0/1/5/5 0/1/5 0
+at 328 117: 0/1/3 0
+at 328 297: 0/1/5/5 0/1/5 0
+at 331 127: 0/1/3 0
+at 331 288: 0/1/5/5 0/1/5 0
+at 333 100: 0/1/3/0 0/1/3 0
+at 333 205: 0/1/5/1 0/1/5 0
+at 334 118: 0/1/3 0
+at 336 59: 0/1/3/1 0/1/3/0 0/1/3 0
+at 337 69: 0/1/3/1 0/1/3/0 0/1/3 0
+at 340 53: 0/1/3/1 0/1/3/0 0/1/3 0
+at 341 91: 0/1/3/1 0/1/3/0 0/1/3 0
+at 342 47: 0
+at 347 108: 0/1/3/1 0/1/3/0 0/1/3 0
+at 350 150: 0
+at 351 296: 0/1/5/5 0/1/5 0
+at 354 91: 0/1/3/1 0/1/3/0 0/1/3 0
+at 354 298: 0/1/5/5 0/1/5 0
+at 358 246: 0/1/5 0
+at 359 101: 0/1/3/1 0/1/3 0
+at 360 228: 0/1/5/1 0/1/5 0
+at 362 217: 0/1/5/1 0/1/5 0
+at 362 278: 0/1/5/5 0/1/5 0
+at 363 121: 0/1/3 0
+at 363 234: 0/1/5 0
+at 364 146: 0
+at 372 241: 0/1/5 0
+at 372 258: 0/1/5/5 0/1/5 0
+at 375 241: 0/1/5 0
+at 376 264: 0/1/5/5 0/1/5 0
+at 379 198: 0
+at 380 75: 0/1/3/1 0/1/3 0
+at 383 90: 0/1/3/1 0/1/3 0
+at 384 80: 0/1/3/1 0/1/3 0
+at 390 63: 0/1/3/1 0/1/3 0
+at 394 239: 0/1/5 0
+at 397 43: 0
+at 398 123: 0/1/3/2 0/1/3 0
+at 399 273: 0/1/5 0
+at 402 72: 0/1/3/1 0/1/3/2 0/1/3 0
+at 402 237: 0/1/5/1 0/1/5 0
+at 404 205: 0/1/5/1 0/1/5 0
+at 413 134: 0
+at 414 142: 0
+at 418 228: 0/1/5/1 0/1/5 0
+at 420 93: 0/1/3/2 0/1/3 0
+at 424 245: 0/1/5 0
+at 425 215: 0/1/5/1 0/1/5 0
+at 425 239: 0/1/5 0
+at 429 297: 0/1/5 0
+at 430 205: 0/1/5/1 0/1/5 0
+at 432 220: 0/1/5/1 0/1/5 0
+at 434 219: 0/1/5/1 0/1/5 0
+at 434 262: 0/1/5 0
+at 437 223: 0/1/5/1 0/1/5 0
+at 439 151: 0
+at 439 259: 0/1/5 0
+at 440 286: 0/1/5 0
+at 442 230: 0/1/5/1 0/1/5 0
+at 446 225: 0/1/5/1 0/1/5 0
+at 447 295: 0/1/5 0
+at 449 246: 0/1/5 0
+at 452 283: 0
+at 453 279: 0
+at 455 195: 0
+at 457 102: 0
+at 459 105: 0
+at 461 206: 0

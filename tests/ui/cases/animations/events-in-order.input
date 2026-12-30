@@ -1,0 +1,6 @@
+wait 50
+wait 450
+class #w +off
+wait 1000
+class #v +hidden
+wait 10

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Inline elements between the pixels, over several lines, within each other, positioned and split. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/20px Ahem; color: transparent }
+div { position: absolute; left: 5.3px; width: 87.5px; }
+span { background: linear-gradient(90deg, #f00, #00f), #0a0; padding: 2px 3.25px; border-right: 2.5px solid rgb(0 0 0 / 20%) }
+.b { background: linear-gradient(45deg, #f00, #00f) 3px 1px / 13px 7px space content-box, #0a0 }
+.c { background: linear-gradient(45deg, #f00, #00f) content-box, linear-gradient(#0a0, #0af); letter-spacing: 0.25px }
+.r { position: relative; top: 2px }
+</style>
+</head><body>
+<div style="top: 5px"><span>aaa bbbb cc ddddd e</span></div>
+<div style="top: 75.4px"><span class="b">aaa bbbb cc ddddd e</span></div>
+<div style="top: 140px"><span class="c">aaa bbbb <i>cc</i> ddd</span></div>
+<div style="top: 5px; left: 105.5px"><span class="c r">aaa bbbb cc ddddd e</span></div>
+<div style="top: 75px; left: 105px"><span>aaa<p style="margin: 0">x</p>bbb <b style="position: absolute"><u>zz</u></b> cc</span></div>
+<div style="top: 150px; left: 105px"><span class="b"><span class="c">aaa</span><span>b</span></span></div>
+</body></html>

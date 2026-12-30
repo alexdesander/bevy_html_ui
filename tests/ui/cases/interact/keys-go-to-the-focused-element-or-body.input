@@ -1,0 +1,8 @@
+key a
+key Shift+B
+key Escape
+key Tab
+key Enter
+key Space
+keydown ArrowDown
+keyup ArrowDown

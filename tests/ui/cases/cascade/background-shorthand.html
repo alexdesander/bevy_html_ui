@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- What the shorthand sets and resets; invalid values are dropped whole. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { background: none; }
+#p1 { background: red; }
+#p2 { background: red none; }
+#p3 { background: linear-gradient(red); }
+#p4 { background: linear-gradient(red) red; }
+#p5 { background: red linear-gradient(red); }
+#p6 { background: linear-gradient(red), red; }
+#p7 { background: linear-gradient(red), linear-gradient(red) blue; }
+#p8 { background: left; }
+#p9 { background: 10px 20px; }
+#p10 { background: left / 10px; }
+#p11 { background: left/cover; }
+#p12 { background: 10px 20px / 30px 2em no-repeat; }
+#p13 { background: repeat-x; }
+#p14 { background: no-repeat repeat; }
+#p15 { background: padding-box; }
+#p16 { background: padding-box content-box; }
+#p17 { background: content-box border-box; }
+#p18 { background: border-box border-box; }
+#p19 { background: center / contain no-repeat linear-gradient(red) padding-box red; }
+#p20 { background: padding-box linear-gradient(red) no-repeat center / 10px 20px; }
+#p21 { background: left 10px top; }
+#p22 { background: left 10px center; }
+#p23 { background: right 10px bottom 20px / auto 5px; }
+#p24 { background: none, none; }
+#p25 { background: none, red; }
+#p26 { background: 0 0; }
+#p27 { background: space round; }
+#p28 { background: round space linear-gradient(red), none 5px; }
+#p29 { background: currentcolor; }
+#p30 { background: top left / 10px, right 5px top / cover no-repeat red; }
+#p31 { background: left/10px padding-box red; }
+#p32 { background: red left 5px; }
+#p33 { background: inherit; }
+#p34 { background: initial; }
+#p35 { background: padding-box, content-box border-box, red; }
+#p36 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: / 10px; }
+#p37 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: red, linear-gradient(red); }
+#p38 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: red blue; }
+#p39 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: none none; }
+#p40 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: left left; }
+#p41 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: no-repeat no-repeat no-repeat; }
+#p42 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: padding-box content-box border-box; }
+#p43 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: auto; }
+#p44 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: cover; }
+#p45 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: 10px no-repeat 20px; }
+#p46 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: no-repeat left red repeat; }
+#p47 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: linear-gradient(red) inherit; }
+#p48 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: red,; }
+#p49 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: 10px 20px linear-gradient(red) / 30px; }
+#p50 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: left / cover / cover; }
+#p51 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: red / cover; }
+#p52 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: left padding-box / cover; }
+#p53 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: center 10px left; }
+#p54 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: 1px 2px 3px; }
+#p55 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: left 1px 2px; }
+#p56 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: red; }
+#p57 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: none; }
+#p58 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background: initial; }
+#p59 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background-color: red; }
+#p60 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background-image: none; }
+#p61 { background: rgb(0, 0, 9) linear-gradient(blue) 5px 6px / 7px 8px no-repeat content-box; background-position: unset; }
+#p62 { background-size: 3px; background: red; }
+#p63 { background: red !important; background: linear-gradient(red); }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+<p id="p45"></p>
+<p id="p46"></p>
+<p id="p47"></p>
+<p id="p48"></p>
+<p id="p49"></p>
+<p id="p50"></p>
+<p id="p51"></p>
+<p id="p52"></p>
+<p id="p53"></p>
+<p id="p54"></p>
+<p id="p55"></p>
+<p id="p56"></p>
+<p id="p57"></p>
+<p id="p58"></p>
+<p id="p59"></p>
+<p id="p60"></p>
+<p id="p61"></p>
+<p id="p62"></p>
+<p id="p63"></p>
+</body></html>

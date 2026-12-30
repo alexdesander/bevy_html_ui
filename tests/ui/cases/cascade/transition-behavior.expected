@@ -1,0 +1,40 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-behavior: normal
+  head
+    | transition-behavior: normal
+    "\n"
+    style
+      | transition-behavior: normal
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal; }\n#p1 { transition-behavior: allow-discrete, normal, normal; transition-behavior: allow-discrete; }\n#p2 { transition-behavior: allow-discrete, normal, normal; transition-behavior: ALLOW-DISCRETE; }\n#p3 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal, allow-discrete; }\n#p4 { transition-behavior: allow-discrete, normal, normal; transition-behavior: allow-discrete, allow-discrete, normal; }\n#p5 { transition-behavior: allow-discrete, normal, normal; transition-behavior: discrete; }\n#p6 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal allow-discrete; }\n#p7 { transition-behavior: allow-discrete, normal, normal; transition-behavior: none; }\n#p8 { transition-behavior: allow-discrete, normal, normal; transition-behavior: normal,; }\n"
+    "\n"
+  body
+    | transition-behavior: normal
+    "\n"
+    p#p0
+      | transition-behavior: normal
+    "\n"
+    p#p1
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p2
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p3
+      | transition-behavior: normal, allow-discrete
+    "\n"
+    p#p4
+      | transition-behavior: allow-discrete, allow-discrete, normal
+    "\n"
+    p#p5
+      | transition-behavior: allow-discrete, normal, normal
+    "\n"
+    p#p6
+      | transition-behavior: allow-discrete, normal, normal
+    "\n"
+    p#p7
+      | transition-behavior: allow-discrete, normal, normal
+    "\n"
+    p#p8
+      | transition-behavior: allow-discrete, normal, normal
+    "\n\n"

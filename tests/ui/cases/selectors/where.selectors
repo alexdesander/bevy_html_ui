@@ -1,0 +1,6 @@
+:where(nav, aside) a
+:where(nav) > *
+a:where(:unknown, aside a)
+:where()
+span:where(nav > *)
+:where(nav a, aside a):not(nav *)

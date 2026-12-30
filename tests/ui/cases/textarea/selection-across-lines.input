@@ -1,0 +1,16 @@
+down 23 13
+move 43 33
+move 8 53
+move 27 73
+up 27 73
+key ArrowLeft
+key Shift+ArrowRight
+type X
+down 43 73
+move 23 13
+up 23 13
+key Backspace
+key Shift+ArrowRight
+key ArrowRight
+click 5 200
+click 130 5

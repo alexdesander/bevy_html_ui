@@ -1,0 +1,78 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 340
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n.outer { position: relative; margin: 20px; width: 400px; height: 300px; }\n.s { overflow: auto; width: 150px; height: 120px; border: 3px solid #000; }\n#a { position: relative; }\n#b { position: absolute; left: 200px; top: 0; }\n.tall { height: 500px; background: #888; }\n.in { position: absolute; left: 10px; top: 80px; width: 30px; height: 30px; background: #c00; }\n.out { position: absolute; left: 60px; top: 40px; width: 30px; height: 30px; background: #00c; }\n.r { position: relative; margin-top: 50px; height: 40px; background: #444; }\n.r > div { position: absolute; left: 100px; top: 10px; width: 20px; height: 20px; background: #0c0; }\n"
+    "\n"
+  body @ 0 20 800 300
+    "\n"
+    div.outer @ 20 20 400 300
+      div#a.s @ 20 20 156 126
+        div.tall @ 23 23 135 500
+        div.in @ 33 103 30 30
+      div#b.s @ 220 20 156 126
+        div.r @ 223 73 135 40
+          div @ 323 83 20 20
+        div.tall @ 223 113 135 500
+        div.out @ 283 63 30 30
+    "\n\n"
+at 40 50: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 40 110: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 40 130: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 95 75: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 130 30: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 240 40: 0/1/1/1 0/1/1 0/1 0
+at 290 40: 0/1/1/1 0/1/1 0/1 0
+at 290 70: 0/1/1/1/2 0/1/1/1 0/1/1 0/1 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 40 50: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 110: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 130: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 95 75: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 130 30: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 240 40: 0/1/1/1 0/1/1 0/1 0
+  point 290 40: 0/1/1/1 0/1/1 0/1 0
+  point 290 70: 0/1/1/1/2 0/1/1/1 0/1/1 0/1 0
+- scroll #a 0 60
+  event scroll 0/1/1/0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1/0 0 60
+  point 40 50: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 110: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 130: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 95 75: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 130 30: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 240 40: 0/1/1/1 0/1/1 0/1 0
+  point 290 40: 0/1/1/1 0/1/1 0/1 0
+  point 290 70: 0/1/1/1/2 0/1/1/1 0/1/1 0/1 0
+- scroll #b 0 45
+  event scroll 0/1/1/1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1/0 0 60
+  offset 0/1/1/1 0 45
+  point 40 50: 0/1/1/0/1 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 110: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 40 130: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 95 75: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 130 30: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 240 40: 0/1/1/1/0 0/1/1/1 0/1/1 0/1 0
+  point 290 40: 0/1/1/1/2 0/1/1/1/0 0/1/1/1 0/1/1 0/1 0
+  point 290 70: 0/1/1/1/1 0/1/1/1 0/1/1 0/1 0

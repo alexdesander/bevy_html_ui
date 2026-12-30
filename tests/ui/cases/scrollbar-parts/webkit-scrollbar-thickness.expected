@@ -1,0 +1,36 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv.s { position: absolute; width: 100px; height: 100px; overflow: scroll; font-size: 10px; }\n.fill { height: 50px; background: #888; }\n#a { left: 10px; top: 10px; } #a::-webkit-scrollbar { background: #c00; }\n#b { left: 130px; top: 10px; } #b::-webkit-scrollbar { width: 8.75px; }\n#c { left: 250px; top: 10px; } #c::-webkit-scrollbar { width: 20%; }\n#d { left: 370px; top: 10px; } #d::-webkit-scrollbar { width: 1.5em; }\n#e { left: 490px; top: 10px; scrollbar-width: thin; } #e::-webkit-scrollbar { width: 30px; }\n#f { left: 610px; top: 10px; overflow: auto; } #f::-webkit-scrollbar { width: 25px; }\n#g { left: 10px; top: 130px; overflow: auto; } #g::-webkit-scrollbar { width: 25px; } #g .fill { height: 300px; }\n#h { left: 130px; top: 130px; } #h::-webkit-scrollbar-thumb { background: #00c; }\n#i { left: 250px; top: 130px; } #i::-webkit-scrollbar { width: 12px; display: block; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a.s @ 10 10 100 100
+      div.fill @ 10 10 85 50
+    "\n"
+    div#b.s @ 130 10 100 100
+      div.fill @ 130 10 92 50
+    "\n"
+    div#c.s @ 250 10 100 100
+      div.fill @ 250 10 100 50
+    "\n"
+    div#d.s @ 370 10 100 100
+      div.fill @ 370 10 85 50
+    "\n"
+    div#e.s @ 490 10 100 100
+      div.fill @ 490 10 90 50
+    "\n"
+    div#f.s @ 610 10 100 100
+      div.fill @ 610 10 100 50
+    "\n"
+    div#g.s @ 10 130 100 100
+      div.fill @ 10 130 75 300
+    "\n"
+    div#h.s @ 130 130 100 100
+      div.fill @ 130 130 85 50
+    "\n"
+    div#i.s @ 250 130 100 100
+      div.fill @ 250 130 88 50
+    "\n\n"

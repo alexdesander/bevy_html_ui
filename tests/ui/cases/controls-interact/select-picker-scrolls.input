@@ -1,0 +1,19 @@
+focus #s
+key Enter
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+key ArrowDown
+move 30 150
+wheel 30 150 0 100
+wheel 30 150 0 -30

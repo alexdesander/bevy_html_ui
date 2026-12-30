@@ -1,0 +1,4 @@
+focus #t
+key End
+compose defg
+focus #b

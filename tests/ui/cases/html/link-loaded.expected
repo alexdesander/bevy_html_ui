@@ -1,0 +1,16 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    "\n"
+    link [href="link-loaded.css" rel="stylesheet"]
+      | color: rgb(0, 0, 0)
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    "\n"
+    p
+      | color: rgb(1, 2, 3)
+      "styled by the linked sheet"
+    "\n\n"

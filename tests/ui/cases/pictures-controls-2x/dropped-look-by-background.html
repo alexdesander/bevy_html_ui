@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Each author background property drops the default look of a button, text field and select, as recorded from Chromium; a box-shadow drops it only for fields and selects. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+div { height: 22px; }
+input, button, select { font: 10px Ahem; margin: 2px 4px; vertical-align: top; color: rgb(0, 0, 0); }
+.r0 * { background-image: linear-gradient(rgb(255, 200, 0), rgb(0, 120, 255)) }
+.r1 * { background-position-x: 0% }
+.r2 * { background-position-y: 0% }
+.r3 * { background-size: auto }
+.r4 * { background-origin: padding-box }
+.r5 * { background-clip: border-box }
+.r6 * { box-shadow: 0 0 0 2px rgb(255, 0, 0) }
+</style>
+</head><body>
+<div class="r0"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r1"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r2"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r3"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r4"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r5"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r6"><input size="3" value="x"><select><option>xx</option></select></div>
+</body></html>

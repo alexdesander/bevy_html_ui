@@ -1,0 +1,10 @@
+wait 200
+style #a animation-play-state running
+wait 300
+style #a animation-play-state paused
+wait 300
+class #b +stopped
+wait 100
+class #b -stopped
+wait 250
+wait 1000

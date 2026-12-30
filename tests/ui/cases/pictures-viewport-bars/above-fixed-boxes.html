@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group pictures-viewport-bars: the viewport's scrollbars styled with ::-webkit-scrollbar, in pictures, fixed to the viewport above all content, their thumbs at several offsets. The bars paint above a fixed box with a z-index and a positioned box in a stacking context that reach under them. -->
+<html><head>
+<style>
+html { overflow: scroll; }
+body { margin: 0; background: #fff; }
+html::-webkit-scrollbar { width: 14px; height: 14px; }
+html::-webkit-scrollbar-track { background: #ddd; }
+html::-webkit-scrollbar-thumb { background: #258; }
+html::-webkit-scrollbar-corner { background: #a33; }
+.fill div { height: 40px; background: #fdd; }
+.fill div:nth-child(even) { background: #ddf; }
+.fix { position: fixed; right: -20px; top: 30px; width: 80px; height: 40px; background: #c33; z-index: 5; }
+.ctx { position: absolute; left: 20px; top: 150px; width: 400px; height: 30px; background: #393; opacity: 0.9; z-index: 3; }
+</style>
+</head><body>
+<div class="fill"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+<div class="fix"></div>
+<div class="ctx"></div>
+</body></html>

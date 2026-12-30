@@ -1,0 +1,12 @@
+focus #a
+key Ctrl+A
+key Shift+ArrowLeft
+key Ctrl+Shift+ArrowLeft
+key Ctrl+Z
+key Alt+x
+key Ctrl+Alt+Shift+Home
+key Backspace
+key Delete
+key Insert
+keydown Ctrl+End
+keyup Ctrl+End

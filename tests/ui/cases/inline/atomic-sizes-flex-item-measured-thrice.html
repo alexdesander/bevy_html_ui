@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { font: 20px Ahem; }
+i { display: inline-block; background: gray; } .f { display: flex; width: 150px; } .f > p { margin: 0; flex: 1 1 auto; min-width: 0; }
+</style>
+</head><body>
+<div class="f"><p>x <i>aa bb cc dd</i> y</p><p>zz zz</p></div>
+<div class="f"><p style="flex: 0 1 auto">x <i>aaa bbb</i></p><p style="flex: 0 0 60px">z</p></div>
+<div class="f" style="width: 400px"><p style="flex: 0 0 auto">x <i>aa bb</i></p><p style="flex: 1 0 0">x <i>aa bb cc</i></p></div>
+</body></html>

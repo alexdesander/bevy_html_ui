@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Group block: block layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#g { height: 200px; }
+#p { min-height: 100px; }
+#a { height: 50%; min-height: 25%; padding-top: 3px; }
+#b { height: 40px; max-height: 10%; }
+#q { height: 50%; }
+#r { height: 50%; }
+#c { height: 50%; }
+</style>
+</head><body>
+<div id="g">
+  <div id="p">
+    <div id="a"></div>
+    <div id="b"></div>
+  </div>
+  <div id="q"><div id="r"><div id="c"></div></div></div>
+</div>
+</body></html>

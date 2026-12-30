@@ -1,0 +1,31 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    title
+      "t"
+    style
+      "p { color: red }"
+    link [href="none.css" rel="stylesheet"]
+  body
+    "\n"
+    p
+      "x"
+    "\n\n"
+? head *
+0/0/0
+0/0/1
+0/0/2
+? title
+0/0/0
+? :root > head + body
+0/1
+? head > :last-child
+0/0/2
+? style + link
+0/0/2
+? head ~ *
+0/1
+? title:first-child
+0/0/0
+? link[rel]
+0/0/2

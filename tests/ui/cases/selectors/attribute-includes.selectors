@@ -1,0 +1,7 @@
+[data-t~=a]
+[data-t~=b]
+[data-t~=ab]
+[data-t~=""]
+[data-t~="a b"]
+[data-t~=B]
+[data-t~=b i]

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Group hit: hit testing with pointer-events, recorded as the elements at points (.points). Text uses Ahem. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/20px Ahem; }
+p { margin: 0 0 10px; width: 300px; }
+.none { pointer-events: none; }
+.auto { pointer-events: auto; }
+b { background: yellow; }
+#q::before { content: "xx"; pointer-events: none; }
+#r::after { content: "yy"; pointer-events: auto; }
+</style>
+</head><body>
+<p class="none">aaaa <span class="auto">bbbb</span> cccc <b>dddd</b></p>
+<p><span class="none">eeee <i>ffff</i></span> gggg <b class="none">hhhh</b></p>
+<p class="none"><span id="q">jj</span> <span id="r" class="none">kk</span></p>
+</body></html>

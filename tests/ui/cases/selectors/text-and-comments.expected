@@ -1,0 +1,31 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    div
+      "\n  text before\n  "
+      span
+        "1"
+      "\n  "
+      "\n  middle\n  "
+      span
+        "2"
+      "\n  text after\n"
+    "\n"
+    p
+      "only text"
+    "\n\n"
+? span:first-child
+0/1/1/1
+? span:last-child
+0/1/1/4
+? span + span
+0/1/1/4
+? span:first-child + span
+0/1/1/4
+? div > :nth-child(2)
+0/1/1/4
+? span:nth-last-child(1)
+0/1/1/4
+? p:empty

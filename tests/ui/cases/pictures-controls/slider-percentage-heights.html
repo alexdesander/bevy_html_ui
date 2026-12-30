@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- Ranges with appearance: none whose track and thumb have percentage heights, in sliders with and without a height of their own. -->
+<html><head>
+<style>
+body { margin: 0; background: white; }
+input { appearance: none; display: block; margin: 8px 10px; width: 160px; background: rgb(230, 230, 255); }
+input::-webkit-slider-runnable-track { height: 6px; background: rgb(120, 120, 120); }
+input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; background: rgb(0, 120, 0); }
+.h { height: 30px; }
+.t::-webkit-slider-runnable-track { height: 50%; }
+.u::-webkit-slider-thumb { height: 50%; }
+</style>
+</head><body><input type="range" class="t" value="50"><input type="range" class="t h" value="50"><input type="range" class="u" value="50"><input type="range" class="u h" value="50"><input type="range" class="t u h" value="50"></body></html>

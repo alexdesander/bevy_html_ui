@@ -1,0 +1,17 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n  "
+    title
+      "Title"
+    "\n\t"
+    meta [charset="utf-8"]
+    "\n    \n  "
+    style
+      "p { margin: 0 }"
+    "\n"
+  body
+    "\n"
+    p
+      "text"
+    "\n\n\n"

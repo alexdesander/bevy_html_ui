@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+#a { content: "x" } #a::before { content: inherit } #b { content: none } #b::before { content: normal } #c::before { content: "a" "b\"\\\a q" } #d:before { content: "" } #e { content: "a" "b" } #e::after { content: none } #f::before { content: unset } #g::before { content: "a" } #g::before { content: bogus } #h { --s: "v" "w" } #h::before { content: var(--s) } #h::after { content: var(--none) } #i::after { content: initial } #j::before { content: 1px } #j::after { content: "a" none } #k::before { content: 'q' }
+</style>
+</head>
+<body>
+<p id="a"></p>
+<p id="b"></p>
+<p id="c"></p>
+<p id="d"></p>
+<p id="e"></p>
+<p id="f"></p>
+<p id="g"></p>
+<p id="h"></p>
+<p id="i"></p>
+<p id="j"></p>
+<p id="k"></p>
+</body>
+</html>

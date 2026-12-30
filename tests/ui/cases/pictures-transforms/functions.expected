@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n.b { width: 40px; height: 30px; background: linear-gradient(90deg, #d22, #22d); }\n#a { left: 10px; top: 10px; transform: translate(7px, -3px); }\n#b { left: 75px; top: 10px; transform: scale(1.5, 0.5); }\n#c { left: 140px; top: 10px; transform: rotate(30deg); }\n#d { left: 10px; top: 60px; transform: skew(20deg, 10deg); }\n#e { left: 80px; top: 60px; transform: matrix(0.8, 0.3, -0.4, 1.1, 5, -2); }\n#f { left: 145px; top: 60px; transform: rotate(90deg); }\n#g { left: 15px; top: 110px; transform: translate(50%, 25%); }\n#h { left: 85px; top: 110px; transform: scale(-1, 1.2); }\n#i { left: 150px; top: 115px; transform: rotate(-0.1turn) scaleX(0.8); }\n#j { left: 10px; top: 160px; transform: translate(0.5px, 0.25px); }\n#k { left: 75px; top: 160px; transform: scale(0); }\n#l { left: 140px; top: 160px; transform: skewY(15deg) translateX(-3px); }\n"
+    "\n"
+  body
+    "\n"
+    div#a.b
+    "\n"
+    div#b.b
+    "\n"
+    div#c.b
+    "\n"
+    div#d.b
+    "\n"
+    div#e.b
+    "\n"
+    div#f.b
+    "\n"
+    div#g.b
+    "\n"
+    div#h.b
+    "\n"
+    div#i.b
+    "\n"
+    div#j.b
+    "\n"
+    div#k.b
+    "\n"
+    div#l.b
+    "\n\n"

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Radial gradients without a radius, and images of no size. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 55px; height: 35px; }
+#d0 { left: 5px; top: 5px; background-image: radial-gradient(circle 0, #f00, #00f); }
+#d1 { left: 68px; top: 5px; background-image: radial-gradient(0 0, #f00, #00f); }
+#d2 { left: 131px; top: 5px; background-image: radial-gradient(20px 0, #f00, #00f); }
+#d3 { left: 5px; top: 48px; background-image: radial-gradient(0 20px, #f00, #0a0); }
+#d4 { left: 68px; top: 48px; background-image: radial-gradient(closest-side at left, #f00, #08c); }
+#d5 { left: 131px; top: 48px; background-image: radial-gradient(circle 0, #f00 10px, #00f 20px); }
+#d6 { left: 5px; top: 91px; background-image: radial-gradient(closest-corner at 0 0, #f00, #ff0); }
+#d7 { left: 68px; top: 91px; background: linear-gradient(#f00, #00f) 0 0 / 0 10px; }
+#d8 { left: 131px; top: 91px; background: linear-gradient(#f00, #00f) 0 0 / 0 0 repeat-x #eee; }
+#d9 { left: 5px; top: 134px; background: linear-gradient(#f00, #00f) 0 0 / 10px 0 #ddd; }
+#d10 { left: 68px; top: 134px; background: linear-gradient(#f00, #00f) no-repeat 0 0 / 10px 0 #dda; }
+</style>
+</head><body>
+<div id="d0"></div>
+<div id="d1"></div>
+<div id="d2"></div>
+<div id="d3"></div>
+<div id="d4"></div>
+<div id="d5"></div>
+<div id="d6"></div>
+<div id="d7"></div>
+<div id="d8"></div>
+<div id="d9"></div>
+<div id="d10"></div>
+</body></html>

@@ -1,0 +1,63 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 44
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px Ahem; }\nbody { margin: 0; background: white; color: rgb(0, 0, 0); }\nselect { appearance: base-select; margin: 10px; }\nselect::picker-icon { color: transparent; background-color: rgb(0, 0, 0); transition: background-color 400ms linear; }\nselect.on::picker-icon { background-color: rgb(200, 0, 200); }\n"
+    "\n"
+  body @ 0 0 800 44
+    "\n"
+    select#s @ 10 10 43.59375 24
+      option
+        "aa"
+      option
+        "bbbb"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- class #s +on
+  event transitionrun 0/1/1 background-color 0 ::picker-icon
+  event transitionstart 0/1/1 background-color 0 ::picker-icon
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"
+- wait 200
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aa"

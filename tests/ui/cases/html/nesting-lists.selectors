@@ -1,0 +1,6 @@
+li
+ul > li:first-child
+ol li
+li:unknown-pseudo
+li:last-child
+body > :last-child

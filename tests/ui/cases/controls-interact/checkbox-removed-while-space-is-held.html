@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- A checkbox removed while Space holds it: it loses :active and focus, and the release goes to the body with no click; a second checkbox then toggles as usual. -->
+<html><head>
+<style>
+body { margin: 0; }
+input { position: absolute; margin: 0; width: 20px; height: 20px; }
+#a { left: 10px; top: 10px; } #b { left: 50px; top: 10px; }
+</style>
+</head><body>
+<div><input type="checkbox" id="a"></div><input type="checkbox" id="b"><span id="s"></span>
+</body></html>

@@ -1,0 +1,22 @@
+scroll #t 0 100
+click 5 34
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+scroll #p 0 100
+click 20 80
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft
+key ArrowLeft

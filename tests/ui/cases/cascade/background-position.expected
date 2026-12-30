@@ -1,0 +1,281 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-position-x: 0%
+  | background-position-y: 0%
+  head
+    | background-position-x: 0%
+    | background-position-y: 0%
+    "\n"
+    style
+      | background-position-x: 0%
+      | background-position-y: 0%
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { background-position: 0 0; }\n#p1 { background-position: left; }\n#p2 { background-position: right; }\n#p3 { background-position: top; }\n#p4 { background-position: bottom; }\n#p5 { background-position: center; }\n#p6 { background-position: left top; }\n#p7 { background-position: top left; }\n#p8 { background-position: 10px; }\n#p9 { background-position: 10px 2em; }\n#p10 { background-position: 10% bottom; }\n#p11 { background-position: right 10px bottom 20%; }\n#p12 { background-position: right 10px top; }\n#p13 { background-position: left 10px bottom; }\n#p14 { background-position: right 1em center; }\n#p15 { background-position: center right 10px; }\n#p16 { background-position: bottom 5px left; }\n#p17 { background-position: left 10px; }\n#p18 { background-position: 10px top; }\n#p19 { background-position: top left 5px; }\n#p20 { background-position: center 10px; }\n#p21 { background-position: center left 10px; }\n#p22 { background-position: calc(50% - 10px) 1em; }\n#p23 { background-position: calc(10px); }\n#p24 { background-position: right calc(10px + 5%) top 0; }\n#p25 { background-position: right -10px bottom -5%; }\n#p26 { background-position: right 100% top 100%; }\n#p27 { background-position: right calc(10% + 10px) bottom calc(5px - 10%); }\n#p28 { background-position: top 5px left 10px; }\n#p29 { background-position: 1e30px 1e39px; }\n#p30 { background-position: right 0 bottom 0%; }\n#p31 { background-position: 10vw 10vh; }\n#p32 { background-position: 1px 2px; background-position: top 10px; }\n#p33 { background-position: 1px 2px; background-position: 10px left; }\n#p34 { background-position: 1px 2px; background-position: 1px 2px 3px; }\n#p35 { background-position: 1px 2px; background-position: left left; }\n#p36 { background-position: 1px 2px; background-position: left 10px 5px; }\n#p37 { background-position: 1px 2px; background-position: 5px left 10px; }\n#p38 { background-position: 1px 2px; background-position: left 10px right 5px; }\n#p39 { background-position: 1px 2px; background-position: center 10px left; }\n#p40 { background-position: 1px 2px; background-position: 1; }\n#p41 { background-position: 1px 2px; background-position: 10px auto; }\n#p42 { background-position: 1px 2px; background-position: center center center; }\n#p43 { background-position-x: left; }\n#p44 { background-position-x: right; }\n#p45 { background-position-x: center; }\n#p46 { background-position-x: right 10px; }\n#p47 { background-position-x: left 10px; }\n#p48 { background-position-x: right 10%; }\n#p49 { background-position-x: right calc(1px + 10%); }\n#p50 { background-position-x: 1em; }\n#p51 { background-position-y: top; }\n#p52 { background-position-y: bottom; }\n#p53 { background-position-y: center; }\n#p54 { background-position-y: bottom 1em; }\n#p55 { background-position-y: top -5%; }\n#p56 { background-position-y: calc(1px + 10%); }\n#p57 { background-position-x: 3px; background-position-x: top; }\n#p58 { background-position-x: 3px; background-position-x: 10% 20%; }\n#p59 { background-position-x: 3px; background-position-x: center 10px; }\n#p60 { background-position-y: 3px; background-position-y: left; }\n#p61 { background-position-y: 3px; background-position-y: 10px top; }\n#p62 { background-position: 1px 2px; background-position-x: 5px; }\n#p63 { background-position-y: 5px; background-position: left; }\n#p64 { background-position: inherit; }\n#p65 { background-position: 1px; background-position: unset; }\n"
+    "\n"
+  body
+    | background-position-x: 0%
+    | background-position-y: 0%
+    "\n"
+    p#p0
+      | background-position-x: 0px
+      | background-position-y: 0px
+    "\n"
+    p#p1
+      | background-position-x: 0%
+      | background-position-y: 50%
+    "\n"
+    p#p2
+      | background-position-x: 100%
+      | background-position-y: 50%
+    "\n"
+    p#p3
+      | background-position-x: 50%
+      | background-position-y: 0%
+    "\n"
+    p#p4
+      | background-position-x: 50%
+      | background-position-y: 100%
+    "\n"
+    p#p5
+      | background-position-x: 50%
+      | background-position-y: 50%
+    "\n"
+    p#p6
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n"
+    p#p7
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n"
+    p#p8
+      | background-position-x: 10px
+      | background-position-y: 50%
+    "\n"
+    p#p9
+      | background-position-x: 10px
+      | background-position-y: 20px
+    "\n"
+    p#p10
+      | background-position-x: 10%
+      | background-position-y: 100%
+    "\n"
+    p#p11
+      | background-position-x: calc(100% - 10px)
+      | background-position-y: 80%
+    "\n"
+    p#p12
+      | background-position-x: calc(100% - 10px)
+      | background-position-y: 0%
+    "\n"
+    p#p13
+      | background-position-x: 10px
+      | background-position-y: 100%
+    "\n"
+    p#p14
+      | background-position-x: calc(100% - 10px)
+      | background-position-y: 50%
+    "\n"
+    p#p15
+      | background-position-x: calc(100% - 10px)
+      | background-position-y: 50%
+    "\n"
+    p#p16
+      | background-position-x: 0%
+      | background-position-y: calc(100% - 5px)
+    "\n"
+    p#p17
+      | background-position-x: 0%
+      | background-position-y: 10px
+    "\n"
+    p#p18
+      | background-position-x: 10px
+      | background-position-y: 0%
+    "\n"
+    p#p19
+      | background-position-x: 5px
+      | background-position-y: 0%
+    "\n"
+    p#p20
+      | background-position-x: 50%
+      | background-position-y: 10px
+    "\n"
+    p#p21
+      | background-position-x: 10px
+      | background-position-y: 50%
+    "\n"
+    p#p22
+      | background-position-x: calc(50% - 10px)
+      | background-position-y: 10px
+    "\n"
+    p#p23
+      | background-position-x: 10px
+      | background-position-y: 50%
+    "\n"
+    p#p24
+      | background-position-x: calc(95% - 10px)
+      | background-position-y: 0px
+    "\n"
+    p#p25
+      | background-position-x: calc(100% + 10px)
+      | background-position-y: 105%
+    "\n"
+    p#p26
+      | background-position-x: 0%
+      | background-position-y: 100%
+    "\n"
+    p#p27
+      | background-position-x: calc(90% - 10px)
+      | background-position-y: calc(110% - 5px)
+    "\n"
+    p#p28
+      | background-position-x: 10px
+      | background-position-y: 5px
+    "\n"
+    p#p29
+      | background-position-x: 3.35544e+07px
+      | background-position-y: 3.35544e+07px
+    "\n"
+    p#p30
+      | background-position-x: 100%
+      | background-position-y: 100%
+    "\n"
+    p#p31
+      | background-position-x: 80px
+      | background-position-y: 60px
+    "\n"
+    p#p32
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p33
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p34
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p35
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p36
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p37
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p38
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p39
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p40
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p41
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p42
+      | background-position-x: 1px
+      | background-position-y: 2px
+    "\n"
+    p#p43
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n"
+    p#p44
+      | background-position-x: 100%
+      | background-position-y: 0%
+    "\n"
+    p#p45
+      | background-position-x: 50%
+      | background-position-y: 0%
+    "\n"
+    p#p46
+      | background-position-x: calc(100% - 10px)
+      | background-position-y: 0%
+    "\n"
+    p#p47
+      | background-position-x: 10px
+      | background-position-y: 0%
+    "\n"
+    p#p48
+      | background-position-x: 90%
+      | background-position-y: 0%
+    "\n"
+    p#p49
+      | background-position-x: calc(90% - 1px)
+      | background-position-y: 0%
+    "\n"
+    p#p50
+      | background-position-x: 10px
+      | background-position-y: 0%
+    "\n"
+    p#p51
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n"
+    p#p52
+      | background-position-x: 0%
+      | background-position-y: 100%
+    "\n"
+    p#p53
+      | background-position-x: 0%
+      | background-position-y: 50%
+    "\n"
+    p#p54
+      | background-position-x: 0%
+      | background-position-y: calc(100% - 10px)
+    "\n"
+    p#p55
+      | background-position-x: 0%
+      | background-position-y: -5%
+    "\n"
+    p#p56
+      | background-position-x: 0%
+      | background-position-y: calc(10% + 1px)
+    "\n"
+    p#p57
+      | background-position-x: 3px
+      | background-position-y: 0%
+    "\n"
+    p#p58
+      | background-position-x: 3px
+      | background-position-y: 0%
+    "\n"
+    p#p59
+      | background-position-x: 3px
+      | background-position-y: 0%
+    "\n"
+    p#p60
+      | background-position-x: 0%
+      | background-position-y: 3px
+    "\n"
+    p#p61
+      | background-position-x: 0%
+      | background-position-y: 3px
+    "\n"
+    p#p62
+      | background-position-x: 5px
+      | background-position-y: 2px
+    "\n"
+    p#p63
+      | background-position-x: 0%
+      | background-position-y: 50%
+    "\n"
+    p#p64
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n"
+    p#p65
+      | background-position-x: 0%
+      | background-position-y: 0%
+    "\n\n"

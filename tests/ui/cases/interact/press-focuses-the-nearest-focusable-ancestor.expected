@@ -1,0 +1,81 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv, a { position: absolute; display: block; }\n#f { left: 10px; top: 10px; width: 200px; height: 200px; background: #ddd; }\n#inner { left: 50px; top: 50px; width: 100px; height: 100px; background: #888; }\n#link { left: 250px; top: 10px; width: 100px; height: 50px; background: #00c; }\n#link span { display: block; width: 50px; height: 20px; background: #fff; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#f [tabindex="-1"] @ 10 10 200 200
+      div#inner @ 60 60 100 100
+        span @ 60 60 8 17
+          "x" @ 60 60 8 17
+    a#link [href="#x"] @ 250 10 100 50
+      span @ 250 10 50 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- click 100 100 1
+  event pointerover 0/1/1/0
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerenter 0/1/1/0
+  event pointerdown 0/1/1/0
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1/0
+  event click 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1/0 0/1/1 0
+- click 260 15 1
+  event pointerout 0/1/1/0
+  event pointerleave 0/1/1/0
+  event pointerleave 0/1/1
+  event pointerover 0/1/2/0
+  event pointerenter 0/1/2
+  event pointerenter 0/1/2/0
+  event pointerdown 0/1/2/0
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  event pointerup 0/1/2/0
+  event click 0/1/2/0
+  :hover 0 0/1 0/1/2 0/1/2/0
+  :active
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0/1/2/0 0/1/2 0
+- click 500 500 1
+  event pointerout 0/1/2/0
+  event pointerleave 0/1/2/0
+  event pointerleave 0/1/2
+  event pointerleave 0/1
+  event pointerover 0
+  event pointerdown 0
+  event blur 0/1/2
+  event focusout 0/1/2
+  event pointerup 0
+  event click 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0

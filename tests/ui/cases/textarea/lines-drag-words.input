@@ -1,0 +1,23 @@
+down 28 53 left 2
+move 48 93
+move 8 13
+move 48 53
+up 48 53
+key Shift+ArrowDown
+click 128 73
+down 28 53
+move 28 13
+move 128 73
+move 8 93
+up 8 93
+key Shift+ArrowUp
+key Shift+Home
+click 128 13
+key Shift+ArrowDown
+click 128 73
+click 128 13
+key ArrowDown
+key ArrowUp
+click 36 53
+click 36 53 2
+click 48 53 2

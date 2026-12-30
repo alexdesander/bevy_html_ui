@@ -1,0 +1,11 @@
+class #e +off
+class #f +off
+class #g +off
+class #h +off
+class #i +on
+class #j +off
+class #k +off
+wait 100
+wait 150
+wait 100
+wait 100

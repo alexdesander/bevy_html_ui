@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select whose picker of 24 options has room for less below and above it: it takes the larger room and scrolls inside, with a scrollbar; ArrowDown moves the highlighted option into view, the wheel scrolls the picker. The points hit the options as they scroll. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 20px; top: 300px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="s"><option>a0</option><option>a1</option><option>a2</option><option>a3</option><option>a4</option><option>a5</option><option>a6</option><option>a7</option><option>a8</option><option>a9</option><option>b0</option><option>b1</option><option>b2</option><option>b3</option><option>b4</option><option>b5</option><option>b6</option><option>b7</option><option>b8</option><option>b9</option><option>c0</option><option>c1</option><option>c2</option><option>c3</option></select>
+</body></html>

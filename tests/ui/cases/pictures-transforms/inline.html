@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Inline elements are not transformed, inline blocks and flex items are. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+p { margin: 0; position: absolute; left: 10px; top: 20px; width: 180px; font: 20px Ahem; color: transparent; }
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+span { background: #c66; transform: rotate(45deg); }
+i { display: inline-block; width: 30px; height: 20px; background: #66c; transform: rotate(45deg); }
+#f { display: flex; left: 10px; top: 120px; width: 160px; height: 40px; background: #eee; }
+#f > b { width: 30px; background: #6a6; transform: skewX(20deg); margin: 5px; }
+</style>
+</head><body>
+<p>a <span>bcd</span> <i></i> e</p>
+<div id="f"><b></b><b></b></div>
+</body></html>

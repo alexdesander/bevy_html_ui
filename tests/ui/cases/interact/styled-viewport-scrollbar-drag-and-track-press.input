@@ -1,0 +1,9 @@
+move 792 30
+down 792 30
+move 792 90
+move 400 50
+move 792 595
+up 792 595
+move 792 100
+click 792 25
+click 792 590

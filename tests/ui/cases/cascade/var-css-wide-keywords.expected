@@ -1,0 +1,60 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | padding-left: 0px
+  | --a: 
+  | --b: 
+  | --c: 
+  | --d: 
+  head
+    | color: rgb(0, 0, 0)
+    | padding-left: 0px
+    | --a: 
+    | --b: 
+    | --c: 
+    | --d: 
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | padding-left: 0px
+      | --a: 
+      | --b: 
+      | --c: 
+      | --d: 
+      "\nbody { color: rgb(1, 1, 1); padding-left: 2px; --a: 3px; --b: 4px; --c: 5px; }\n.a { padding-left: var(--missing, inherit); color: var(--missing, initial); }\n.b { --a: var(--missing, initial); --b: var(--missing, inherit); --c: var(--missing, unset); padding-left: var(--a, 6px); }\n.c { --d: var(--missing, inherit); padding-left: var(--d, 7px); }\n"
+    "\n"
+  body
+    | color: rgb(1, 1, 1)
+    | padding-left: 2px
+    | --a: 3px
+    | --b: 4px
+    | --c: 5px
+    | --d: 
+    "\n"
+    p.a
+      | color: rgb(0, 0, 0)
+      | padding-left: 2px
+      | --a: 3px
+      | --b: 4px
+      | --c: 5px
+      | --d: 
+      "a"
+    "\n"
+    p.b
+      | color: rgb(1, 1, 1)
+      | padding-left: 6px
+      | --a: 
+      | --b: 4px
+      | --c: 5px
+      | --d: 
+      "b"
+    "\n"
+    p.c
+      | color: rgb(1, 1, 1)
+      | padding-left: 7px
+      | --a: 3px
+      | --b: 4px
+      | --c: 5px
+      | --d: 
+      "c"
+    "\n\n"

@@ -1,0 +1,73 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 1030
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\ndiv { width: 100px; margin-bottom: 5px; }\n.h { height: 60px; }\n.p { padding: 5px 0; }\n"
+    "\n"
+  body @ 0 0 400 1025
+    "\n"
+    div.h @ 0 0 100 60
+      img [src="picture.png" style="height: 50%"] @ 0 0 40 30
+      "a" @ 40 14 20 20
+    "\n"
+    div.h @ 0 65 100 60
+      img [src="picture.png" style="max-height: 50%"] @ 0 65 40 30
+      "a" @ 40 79 20 20
+    "\n"
+    div.h @ 0 130 100 60
+      img [src="picture.png" style="min-height: 100%"] @ 0 130 80 60
+      "a" @ 80 174 20 20
+    "\n"
+    div.h.p @ 0 195 100 70
+      img [src="picture.png" style="height: 100%"] @ 0 200 80 60
+    "\n"
+    div.h.p [style="box-sizing: border-box"] @ 0 270 100 60
+      img [src="picture.png" style="height: 100%"] @ 0 275 66.65625 50
+    "\n"
+    div.h @ 0 335 100 60
+      div [style="height: 50%"] @ 0 335 100 30
+        img [src="picture.png" style="height: 50%"] @ 0 336 20 15
+    "\n"
+    div.h @ 0 400 100 60
+      div @ 0 400 100 52
+        img [src="picture.png" style="height: 50%"] @ 0 400 64 48
+    "\n"
+    div.h @ 0 465 100 60
+      span @ 0 479 40 20
+        img [src="picture.png" style="height: 50%"] @ 0 465 40 30
+    "\n"
+    div [style="min-height: 60px"] @ 0 530 100 60
+      img [src="picture.png" style="height: 50%"] @ 0 530 64 48
+    "\n"
+    div [style="height: 60px; max-height: 40px"] @ 0 595 100 40
+      img [src="picture.png" style="height: 50%"] @ 0 595 26.65625 20
+    "\n"
+    div.h @ 0 640 100 60
+      "a" @ 0 640 20 20
+      img [src="picture.png" style="height: 50%; display: block"] @ 0 660 40 30
+      "a" @ 0 690 20 20
+    "\n"
+    div.h @ 0 705 100 60
+      "a" @ 0 719 20 20
+      img [src="picture.png" style="height: 50%"] @ 20 705 40 30
+      "a" @ 60 719 20 20
+      div @ 0 739 100 20
+        "b" @ 0 739 20 20
+    "\n"
+    div.h [style="display: flex"] @ 0 770 100 60
+      span @ 0 770 40 60
+        img [src="picture.png" style="height: 50%"] @ 0 770 40 30
+    "\n"
+    div.h [style="display: flex; flex-direction: column"] @ 0 835 100 60
+      span [style="flex: 1"] @ 0 835 100 60
+        img [src="picture.png" style="height: 50%"] @ 0 835 40 30
+    "\n"
+    div.h @ 0 900 100 60
+      span [style="display: inline-block; height: 50%; width: 20px"] @ 0 900 20 30
+        img [src="picture.png" style="height: 50%"] @ 0 901 20 15
+    "\n"
+    div.h @ 0 965 100 60
+      img [src="picture.png" style="height: calc(50% - 5px)"] @ 0 965 33.328125 25
+      "a" @ 33.328125 974 20 20
+    "\n\n"

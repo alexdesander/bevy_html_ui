@@ -1,0 +1,62 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-size: 16px
+  head
+    | font-size: 16px
+    "\n"
+    style
+      | font-size: 16px
+      "\n.xxs { font-size: xx-small; } .xs { font-size: x-small; } .s { font-size: small; }\n.m { font-size: medium; } .l { font-size: large; } .xl { font-size: x-large; }\n.xxl { font-size: xx-large; } .xxxl { font-size: xxx-large; }\n.larger { font-size: larger; } .smaller { font-size: smaller; } .px { font-size: 15px; }\n"
+    "\n"
+  body
+    | font-size: 16px
+    "\n"
+    div.xxs
+      | font-size: 9px
+      "a"
+    div.xs
+      | font-size: 10px
+      "b"
+    div.s
+      | font-size: 13px
+      "c"
+    div.m
+      | font-size: 16px
+      "d"
+    "\n"
+    div.l
+      | font-size: 18px
+      "e"
+    div.xl
+      | font-size: 24px
+      "f"
+    div.xxl
+      | font-size: 32px
+      "g"
+    div.xxxl
+      | font-size: 48px
+      "h"
+    "\n"
+    div.larger
+      | font-size: 19.2px
+      "i "
+      span.larger
+        | font-size: 23.04px
+        "j"
+    "\n"
+    div.smaller
+      | font-size: 13.3333px
+      "k "
+      span.smaller
+        | font-size: 11.1111px
+        "l"
+    "\n"
+    div.px
+      | font-size: 15px
+      span.larger
+        | font-size: 18px
+        "m"
+      span.smaller
+        | font-size: 12.5px
+        "n"
+    "\n\n"

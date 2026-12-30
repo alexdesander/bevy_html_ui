@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+:root { --main: rgb(1, 2, 3); --pad: 4px; --empty:; }
+.override { --main: rgb(5, 6, 7); }
+.use { color: var(--main); padding-left: var(--pad); background-color: var(--main); }
+.initial { --main: initial; color: var(--main, rgb(8, 9, 10)); }
+.inherit { --pad: inherit; padding-left: calc(var(--pad) * 2); }
+.margin { margin: var(--pad) var(--pad) 0; }
+</style>
+</head><body>
+<div class="use">use</div>
+<div class="override"><div class="use">override</div></div>
+<div class="initial"><span class="use">initial</span></div>
+<div class="inherit">inherit</div>
+<div class="margin">margin</div>
+</body></html>

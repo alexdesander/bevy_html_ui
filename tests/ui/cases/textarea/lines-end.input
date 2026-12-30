@@ -1,0 +1,17 @@
+focus #t
+key Ctrl+End
+click 20 33 3
+click 20 33
+click 20 33 2
+select #t 8 8
+type x
+type y
+scroll #t 0 0
+type z
+key Ctrl+z
+key Ctrl+z
+select #t 2 2
+key ArrowDown
+key ArrowDown
+key End
+key ArrowUp

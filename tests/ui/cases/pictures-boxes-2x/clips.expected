@@ -1,0 +1,22 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n#a, #b, #c, #d { overflow: hidden; }\n#a { left: 10px; top: 10px; width: 60px; height: 60px; background: #ddd; }\n#a1 { left: 30px; top: 30px; width: 100px; height: 100px; background: #06c; }\n#b { left: 110px; top: 10px; width: 60px; height: 60px; border: 8px solid #333; }\n#b1 { left: -20px; top: 20px; width: 50px; height: 100px; background: #c60; border-radius: 25px; }\n#c { left: 10px; top: 110px; width: 80px; height: 80px; background: #eee; }\n#c1 { left: 20px; top: 20px; width: 80px; height: 40px; overflow: hidden; }\n#c2 { left: -10px; top: 10px; width: 200px; height: 200px; background: rgb(200 0 100 / 60%); border: 10px solid #084; }\n#d { left: 110.3px; top: 110.6px; width: 60.5px; height: 60.5px; }\n#d1 { left: -10px; top: -10px; width: 200px; height: 200px; background: #70a; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 60 60
+      div#a1 @ 40 40 100 100
+    "\n"
+    div#b @ 110 10 76 76
+      div#b1 @ 98 38 50 100
+    "\n"
+    div#c @ 10 110 80 80
+      div#c1 @ 30 130 80 40
+        div#c2 @ 20 140 220 220
+    "\n"
+    div#d @ 110.296875 110.59375 60.5 60.5
+      div#d1 @ 100.296875 100.59375 200 200
+    "\n\n"

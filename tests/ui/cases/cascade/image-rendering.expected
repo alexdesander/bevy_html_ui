@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | image-rendering: auto
+  head
+    | image-rendering: auto
+    "\n"
+    style
+      | image-rendering: auto
+      "\n#auto { image-rendering: auto }\n#pixelated { image-rendering: pixelated }\n#crisp { image-rendering: crisp-edges }\n#upper { image-rendering: PIXELATED }\n#invalid { image-rendering: pixelated; image-rendering: pixel }\n#two { image-rendering: pixelated; image-rendering: auto pixelated }\n#smooth { image-rendering: pixelated; image-rendering: smooth }\n#initial { image-rendering: initial }\n#unset { image-rendering: unset }\n#inherit { image-rendering: inherit }\n#variable { --r: crisp-edges; image-rendering: var(--r) }\n#bad-variable { --r: 1px; image-rendering: var(--r) }\n"
+    "\n"
+  "\n"
+  body
+    | image-rendering: auto
+    "\n"
+    p#auto
+      | image-rendering: auto
+    p#crisp
+      | image-rendering: crisp-edges
+    p#upper
+      | image-rendering: pixelated
+    p#invalid
+      | image-rendering: pixelated
+    p#two
+      | image-rendering: pixelated
+    p#smooth
+      | image-rendering: pixelated
+    "\n"
+    div#pixelated
+      | image-rendering: pixelated
+      p
+        | image-rendering: pixelated
+      p#initial
+        | image-rendering: auto
+      p#unset
+        | image-rendering: pixelated
+      p#inherit
+        | image-rendering: pixelated
+      p#variable
+        | image-rendering: crisp-edges
+      p#bad-variable
+        | image-rendering: pixelated
+    "\n\n\n"

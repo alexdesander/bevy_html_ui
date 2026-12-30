@@ -1,0 +1,48 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 20
+  | opacity: 1
+  | ::before opacity: 1
+  head
+    | opacity: 1
+    | ::before opacity: 1
+    "\n"
+    style
+      | opacity: 1
+      | ::before opacity: 1
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px Ahem; }\n#a { opacity: 0.3; } #b { opacity: 50%; } #c { opacity: 2; } #d { opacity: -1; } #e { opacity: inherit; }\n#f { opacity: 0.12345; } #g { --o: 25%; opacity: var(--o); } #h { opacity: 33%; } #i::before { content: \"x\"; opacity: 0.4; }\n"
+    "\n"
+  body @ 0 10 800 10
+    | opacity: 1
+    | ::before opacity: 1
+    "\n"
+    div#a @ 0 10 800 0
+      | opacity: 0.3
+      | ::before opacity: 1
+      p#p @ 0 10 800 0
+        | opacity: 1
+        | ::before opacity: 1
+      p#e @ 0 10 800 0
+        | opacity: 0.3
+        | ::before opacity: 1
+    div#b @ 0 10 800 0
+      | opacity: 0.5
+      | ::before opacity: 1
+    div#c @ 0 10 800 0
+      | opacity: 1
+      | ::before opacity: 1
+    div#d @ 0 10 800 0
+      | opacity: 0
+      | ::before opacity: 1
+    div#f @ 0 10 800 0
+      | opacity: 0.12345
+      | ::before opacity: 1
+    div#g @ 0 10 800 0
+      | opacity: 0.25
+      | ::before opacity: 1
+    div#h @ 0 10 800 0
+      | opacity: 0.33
+      | ::before opacity: 1
+    div#i @ 0 10 800 10
+      | opacity: 1
+      | ::before opacity: 0.4
+    "\n\n"

@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 50px; height: 31px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 80px 60px; }\n#d1 { left: 63px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 80px 10px space; }\n#d2 { left: 121px; top: 5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 80px 10px round; }\n#d3 { left: 5px; top: 44px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 50px 40px space; }\n#d4 { left: 63px; top: 44px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 25% 50%; }\n#d5 { left: 121px; top: 44px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 50% auto; }\n#d6 { left: 5px; top: 83px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / auto 50%; }\n#d7 { left: 63px; top: 83px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / cover; }\n#d8 { left: 121px; top: 83px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / contain; }\n#d9 { left: 5px; top: 122px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 30px auto no-repeat; }\n#d10 { left: 63px; top: 122px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / auto 10px repeat-x; }\n#d11 { left: 121px; top: 122px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / auto; }\n#d12 { left: 5px; top: 161px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 20px auto round; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 50 31
+    "\n"
+    div#d1 @ 63 5 50 31
+    "\n"
+    div#d2 @ 121 5 50 31
+    "\n"
+    div#d3 @ 5 44 50 31
+    "\n"
+    div#d4 @ 63 44 50 31
+    "\n"
+    div#d5 @ 121 44 50 31
+    "\n"
+    div#d6 @ 5 83 50 31
+    "\n"
+    div#d7 @ 63 83 50 31
+    "\n"
+    div#d8 @ 121 83 50 31
+    "\n"
+    div#d9 @ 5 122 50 31
+    "\n"
+    div#d10 @ 63 122 50 31
+    "\n"
+    div#d11 @ 121 122 50 31
+    "\n"
+    div#d12 @ 5 161 50 31
+    "\n\n"

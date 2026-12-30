@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Images, a border image, shadows, gradients, pseudo-elements and text inside round clips inside transformed, fading groups. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/10px Ahem; color: #063; background: linear-gradient(#eef, #fed); }
+section { position: absolute; width: 80px; height: 80px; background: #cde; overflow: hidden; border-radius: 16px; opacity: 0.6; }
+section::before { content: ""; position: absolute; left: 4px; top: 4px; width: 30px; height: 20px; background: linear-gradient(90deg, #f00, #00f); opacity: 0.5; }
+section::after { content: "xx"; position: absolute; right: 2px; bottom: 6px; color: #a00; transform: scale(1.5, 2); }
+#a { left: 10px; top: 10px; }
+#b { left: 110px; top: 10px; transform: translate(4px, 6px); }
+#c { left: 10px; top: 110px; transform: rotate(90deg); }
+#d { left: 120px; top: 120px; width: 40px; height: 40px; transform: scale(1.5); transform-origin: 0 0; }
+img { position: absolute; left: 40px; top: 20px; width: 64px; height: 48px; opacity: 0.8; }
+p { position: absolute; left: 10px; top: 34px; margin: 0; width: 40px; height: 24px; border: 8px solid #333; border-image: url(frame.png) 8 fill; }
+div { position: absolute; left: 12px; top: 60px; width: 30px; height: 30px; background: #fc0; box-shadow: 4px 4px 0 #000, inset 2px 2px 0 #c0c; }
+</style>
+</head><body>
+<section id="a"><img src="picture.png"><p></p><div></div></section>
+<section id="b"><img src="picture.png"><p></p><div></div></section>
+<section id="c"><img src="picture.png"><p></p><div></div></section>
+<section id="d"><p></p><div></div></section>
+</body></html>

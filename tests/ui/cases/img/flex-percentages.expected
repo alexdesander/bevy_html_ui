@@ -1,0 +1,51 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 709.5
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; width: 300px; margin-bottom: 5px; }\n"
+    "\n"
+  body @ 0 0 400 704.5
+    "\n"
+    div.f [style="width: 50px; align-items: flex-start"] @ 0 0 50 37.5
+      img [src="picture.png" style="max-width: 100%"] @ 0 0 50 37.5
+    "\n"
+    div.f [style="width: 50px"] @ 0 42.5 50 37.5
+      img [src="picture.png" style="max-width: 100%"] @ 0 42.5 50 37.5
+    "\n"
+    div.f [style="width: 100px; align-items: flex-start"] @ 0 85 100 37.5
+      img [src="picture.png" style="width: 50%"] @ 0 85 50 37.5
+      img [src="picture.png" style="width: 50%"] @ 50 85 50 37.5
+    "\n"
+    div.f [style="width: 100px; align-items: flex-start"] @ 0 127.5 100 48
+      img [src="picture.png" style="width: 100%"] @ 0 127.5 64 48
+      img [src="picture.png" style="width: 100%"] @ 64 127.5 64 48
+    "\n"
+    div.f [style="height: 80px"] @ 0 180.5 300 80
+      img [src="picture.png" style="height: 50%"] @ 0 180.5 53.328125 40
+      img [src="picture.png" style="max-height: 50%"] @ 53.328125 180.5 53.328125 40
+    "\n"
+    div.f @ 0 265.5 300 48
+      img [src="picture.png" style="height: 50%"] @ 0 265.5 64 48
+      img [src="picture.png" style="max-height: 50%"] @ 64 265.5 64 48
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 318.5 300 108
+      img [src="picture.png" style="padding: 10%"] @ 0 318.5 124 108
+      img [src="picture.png" style="width: 100px; padding: 5%; box-sizing: border-box"] @ 124 318.5 100 82.5
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 431.5 300 112.5
+      img [src="picture.png" style="flex-basis: 50%"] @ 0 431.5 150 112.5
+      img [src="picture.png" style="flex: 0 0 25%"] @ 150 431.5 75 56.25
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 549 300 116.5
+      div [style="flex: 1"] @ 0 549 150 116.5
+        img [src="picture.png" style="width: 100%"] @ 0 549 150 112.5
+      div [style="flex: 1"] @ 150 549 150 52
+        img [src="picture.png" style="max-width: 100%"] @ 150 549 64 48
+    "\n"
+    div.f [style="width: 80px; align-items: flex-start"] @ 0 670.5 80 34
+      div @ 0 670.5 40 34
+        img [src="picture.png" style="width: 100%"] @ 0 670.5 40 30
+      div @ 40 670.5 40 34
+        img [src="picture.png" style="max-width: 100%"] @ 40 670.5 40 30
+    "\n\n"

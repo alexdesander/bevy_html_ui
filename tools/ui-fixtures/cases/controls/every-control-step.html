@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Recorder-only: every control step and record line, for the recorder's own tests. A field limited to three characters gets typed into, its text selected by chord and by script, deleted and restored; a checkbox, a radio, a select and a progress get set from script. -->
+<html><head>
+<style>
+body { margin: 0; font: 20px/1 Ahem; }
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+input, select, progress { display: block; font: inherit; }
+</style>
+</head><body>
+<input id="t" maxlength="3" placeholder="x">
+<input id="c" type="checkbox">
+<input id="r" type="radio" name="g" disabled>
+<select id="s"><option>a</option><option>b</option></select>
+<progress id="p" max="4" value="1"></progress>
+</body></html>

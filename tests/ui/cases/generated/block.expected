@@ -1,0 +1,23 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 172
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np { margin: 0 0 10px } .a::before { content: \"xx\"; display: block } .a::after { content: \"yyy\"; display: block; margin: 5px; padding: 2px; border: 1px solid }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 162
+    "\n"
+    p.a @ 0 0 800 71
+      "ab" @ 0 20 40 20
+    "\n"
+    p @ 0 81 800 20
+      "after" @ 0 81 100 20
+    "\n"
+    p.a @ 0 111 800 51
+    "\n\n\n"
+at 5 5: 0/2/1 0/2 0
+at 10 25: 0/2/1 0/2 0
+at 10 50: 0/2/1 0/2 0
+at 100 50: 0/2/1 0/2 0
+at 10 90: 0/2/3 0/2 0

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+html { font-family: Ahem; font-size: 10px; }
+#p { object-fit: cover; object-position: 10px 20%; }
+</style>
+</head><body>
+<img id="p" src="wide.png" width="10" height="10"><p id="p2" style="object-fit: contain"><b>a</b><b style="object-fit: inherit; object-position: inherit">b</b></p>
+<i style="object-fit: fill"></i><i style="object-fit: none"></i><i style="object-fit: scale-down"></i><i style="object-fit: Cover"></i>
+<i style="object-fit: cover; object-fit: bogus"></i><i style="object-fit: cover; object-fit: contain scale-down"></i><i style="object-fit: cover; object-fit: initial"></i>
+<i style="object-position: left"></i><i style="object-position: top"></i><i style="object-position: center"></i><i style="object-position: right bottom"></i><i style="object-position: bottom right"></i>
+<i style="object-position: 10px"></i><i style="object-position: 1em 2rem"></i><i style="object-position: right 10px bottom 20%"></i><i style="object-position: top 10px left 20%"></i><i style="object-position: calc(50% + 1em) calc(1px + 1px)"></i><i style="object-position: -5px 120%"></i><i style="object-position: left 1em top"></i><i style="object-position: left center"></i><i style="object-position: center 10px"></i>
+<i style="object-position: 1px 2px; object-position: left left"></i><i style="object-position: 1px 2px; object-position: 1px 2px 3px"></i><i style="object-position: 1px 2px; object-position: left, top"></i><i style="object-position: 1px 2px; object-position: 10px left"></i><i style="object-position: 1px 2px; object-position: auto"></i><i style="object-position: 1px 2px; object-position: unset"></i>
+</body></html>

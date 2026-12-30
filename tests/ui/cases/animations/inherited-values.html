@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Animated inherited values reach children: a parent's color and font-size animate, a child inherits them and resolves em on the animated font size, and a ::before and an ::after animate on their own, over a 1s linear animation. -->
+<html><head>
+<style>
+@keyframes parent { from { color: rgb(0, 0, 0); font-size: 10px; } to { color: rgb(0, 200, 0); font-size: 30px; } }
+@keyframes before { from { width: 0px; } to { width: 40px; } }
+@keyframes after { from { opacity: 0; } to { opacity: 1; } }
+html, body { width: 800px; }
+body { margin: 0; }
+#p { width: 800px; animation: parent 1s linear; }
+#c { width: 2em; height: 5px; }
+#c::before { content: ""; display: block; width: 5px; height: 2px; animation: before 1s linear; }
+#c::after { content: ""; display: block; height: 2px; animation: after 500ms linear 2; }
+</style>
+</head><body>
+<div id="p"><div id="c"></div></div>
+</body></html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- A 10 px select in a line of 10 px text stands on the line's baseline with the baseline of its label: with its default look, without it (an author background) and with appearance: none. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+body { margin: 0; }
+div { margin: 4px 0; }
+.ahem { font: 10px Ahem; }
+.bg { background-color: rgb(255, 220, 160); }
+.none { appearance: none; }
+</style>
+</head><body>
+<div style="font-size: 10px">ab <select class="ahem"><option>xx</option></select> cd <select class="ahem bg"><option>xx</option></select> ef <select class="ahem none"><option>xx</option></select> gh</div>
+</body></html>

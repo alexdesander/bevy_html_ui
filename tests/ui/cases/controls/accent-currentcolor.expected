@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 35
+  | accent-color: auto
+  | color: rgb(0, 0, 0)
+  head
+    | accent-color: auto
+    | color: rgb(0, 0, 0)
+    "\n"
+    style
+      | accent-color: auto
+      | color: rgb(0, 0, 0)
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\n.a { color: rgb(200, 0, 0); accent-color: currentcolor; }\n.b { color: rgb(0, 0, 200); }\n.c { color: rgb(0, 150, 0); accent-color: inherit; }\n.d { color: inherit; }\n.e { accent-color: rgb(10, 20, 30); }\n"
+    "\n"
+  body @ 8 8 784 19
+    | accent-color: auto
+    | color: rgb(0, 0, 0)
+    "\n"
+    div.a @ 8 8 784 19
+      | accent-color: rgb(200, 0, 0)
+      | color: rgb(200, 0, 0)
+      div.b @ 8 8 784 19
+        | accent-color: rgb(0, 0, 200)
+        | color: rgb(0, 0, 200)
+        input [type="checkbox"] @ 12 11 13 13
+          | accent-color: rgb(0, 0, 0)
+          | color: rgb(0, 0, 0)
+        span.d @ 28 11 0 16
+          | accent-color: rgb(0, 0, 200)
+          | color: rgb(0, 0, 200)
+      div.c @ 8 27 784 0
+        | accent-color: rgb(0, 150, 0)
+        | color: rgb(0, 150, 0)
+        span.b @ 8 27 0 0
+          | accent-color: rgb(0, 0, 200)
+          | color: rgb(0, 0, 200)
+      div.e @ 8 27 784 0
+        | accent-color: rgb(10, 20, 30)
+        | color: rgb(200, 0, 0)
+        span.b @ 8 27 0 0
+          | accent-color: rgb(10, 20, 30)
+          | color: rgb(0, 0, 200)
+    "\n\n"

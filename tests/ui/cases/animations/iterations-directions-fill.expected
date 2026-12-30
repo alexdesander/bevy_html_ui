@@ -1,0 +1,215 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 40
+  | width: 800px
+  head
+    | width: auto
+    "\n"
+    style
+      | width: auto
+      "\n@keyframes grow { from { width: 0px; } to { width: 100px; } }\nhtml, body { width: 800px; }\nbody { margin: 0; }\ndiv { width: 50px; height: 5px; animation: grow 400ms linear; }\n#a { animation-iteration-count: 1.5; animation-fill-mode: forwards; }\n#b { animation-iteration-count: infinite; }\n#c { animation-direction: reverse; animation-iteration-count: 2; }\n#d { animation-direction: alternate; animation-iteration-count: 3; }\n#e { animation-direction: alternate-reverse; animation-iteration-count: 2; animation-fill-mode: both; }\n#f { animation-delay: 200ms; animation-fill-mode: backwards; }\n#g { animation-delay: 200ms; }\n#h { animation-delay: -300ms; animation-iteration-count: 2; }\n"
+    "\n"
+  body @ 0 0 800 40
+    | width: 800px
+    "\n"
+    div#a @ 0 0 0 5
+      | width: 0px
+    "\n"
+    div#b @ 0 5 0 5
+      | width: 0px
+    "\n"
+    div#c @ 0 10 100 5
+      | width: 100px
+    "\n"
+    div#d @ 0 15 0 5
+      | width: 0px
+    "\n"
+    div#e @ 0 20 100 5
+      | width: 100px
+    "\n"
+    div#f @ 0 25 0 5
+      | width: 0px
+    "\n"
+    div#g @ 0 30 50 5
+      | width: 50px
+    "\n"
+    div#h @ 0 35 75 5
+      | width: 75px
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 grow 0
+  event animationstart 0/1/3 grow 0
+  event animationstart 0/1/5 grow 0
+  event animationstart 0/1/7 grow 0
+  event animationstart 0/1/9 grow 0
+  event animationstart 0/1/15 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 0px
+  | 0/1/3 width: 0px
+  | 0/1/5 width: 100px
+  | 0/1/7 width: 0px
+  | 0/1/9 width: 100px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 75px
+- wait 100
+  event animationiteration 0/1/15 grow 0.4
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 25px
+  | 0/1/3 width: 25px
+  | 0/1/5 width: 75px
+  | 0/1/7 width: 25px
+  | 0/1/9 width: 75px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 0px
+- wait 100
+  event animationstart 0/1/11 grow 0
+  event animationstart 0/1/13 grow 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 0px
+  | 0/1/15 width: 25px
+- wait 300
+  event animationiteration 0/1/1 grow 0.4
+  event animationiteration 0/1/3 grow 0.4
+  event animationiteration 0/1/5 grow 0.4
+  event animationiteration 0/1/7 grow 0.4
+  event animationiteration 0/1/9 grow 0.4
+  event animationend 0/1/15 grow 0.8
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 25px
+  | 0/1/3 width: 25px
+  | 0/1/5 width: 75px
+  | 0/1/7 width: 75px
+  | 0/1/9 width: 25px
+  | 0/1/11 width: 75px
+  | 0/1/13 width: 75px
+  | 0/1/15 width: 50px
+- wait 100
+  event animationend 0/1/1 grow 0.6000000000000001
+  event animationend 0/1/11 grow 0.4
+  event animationend 0/1/13 grow 0.4
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px
+- wait 500
+  event animationiteration 0/1/3 grow 0.8
+  event animationend 0/1/5 grow 0.8
+  event animationiteration 0/1/7 grow 0.8
+  event animationend 0/1/9 grow 0.8
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 75px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 75px
+  | 0/1/9 width: 100px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px
+- wait 1000
+  event animationiteration 0/1/3 grow 2
+  event animationend 0/1/7 grow 1.2000000000000002
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 25px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 100px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px
+- wait 3000
+  event animationiteration 0/1/3 grow 4.800000000000001
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 75px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 100px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px

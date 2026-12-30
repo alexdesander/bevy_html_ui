@@ -1,0 +1,83 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 866
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\nimg { margin: 0 5px 5px 0; vertical-align: top; }\n\n.a { width: auto; height: auto; }\n.c { width: 200px; }\n.f { display: flex; align-items: flex-start; }\n"
+    "\n"
+  body @ 0 20 400 826
+    "\n"
+    p @ 0 20 400 20
+      "a" @ 0 20 20 20
+      img @ 20 20 0 0
+      "b" @ 25 20 20 20
+      img [src=""] @ 45 20 0 0
+      "c" @ 50 20 20 20
+      img [src=" "] @ 70 20 0 0
+      "d" @ 75 20 20 20
+    "\n"
+    p @ 0 60 400 55
+      "a" @ 0 60 20 20
+      img [alt=""] @ 20 60 0 0
+      "b" @ 25 60 20 20
+      img [width="50"] @ 45 60 50 0
+      "c" @ 100 60 20 20
+      img [height="50"] @ 120 60 0 50
+      "d" @ 125 60 20 20
+    "\n"
+    p @ 0 135 400 55
+      img [height="50" width="100"] @ 0 135 100 50
+      img.a [height="50" width="100"] @ 105 135 0 0
+      "x" @ 110 135 20 20
+      img [height="50" style="width: auto" width="100"] @ 130 135 100 50
+      img [height="50" style="height: auto" width="100"] @ 235 135 100 50
+    "\n"
+    p @ 0 210 400 55
+      img [height="50" style="width: 60px; height: auto" width="100"] @ 0 210 60 30
+      img [height="50" style="width: auto; height: 30px" width="100"] @ 65 210 60 30
+      img [height="50" style="width: 25%; height: auto" width="100"] @ 130 210 100 50
+    "\n"
+    p @ 0 285 400 45
+      img.a [height="50" style="min-width: 40px" width="100"] @ 0 285 40 20
+      img.a [height="50" style="min-height: 40px" width="100"] @ 45 285 80 40
+      img [height="50" style="max-width: 40px; height: auto" width="100"] @ 130 285 40 20
+    "\n"
+    p @ 0 350 400 30
+      img [height="0" style="width: 50px; height: auto" width="100"] @ 0 350 50 0
+      img [height="100" style="width: 50px; height: auto" width="0"] @ 55 350 50 0
+      img [height="100" style="width: 50px; height: auto" width="50%"] @ 110 350 50 0
+      img [height="5.25px" style="width: 50px; height: auto" width="10.5"] @ 165 350 50 25
+    "\n"
+    p @ 0 400 400 65
+      img [style="width: 60px"] @ 0 400 60 0
+      "x" @ 65 400 20 20
+      img [style="height: 60px"] @ 85 400 0 60
+      img [style="width: 60px; height: 30px"] @ 90 400 60 30
+      img [style="padding: 5px; border: 1px solid"] @ 155 400 12 12
+    "\n"
+    div.c @ 0 485 200 116
+      img [height="50" style="display: block; width: 100%; height: auto" width="100"] @ 0 485 200 100
+      img [style="display: block; padding: 3px"] @ 0 590 6 6
+      img [style="display: block; width: 50%"] @ 0 601 100 0
+    "\n"
+    div.f @ 0 606 400 55
+      img [height="50" width="100"] @ 0 606 100 50
+      img [height="50" style="width: 60px; height: auto" width="100"] @ 105 606 60 30
+      img.a [height="50" width="100"] @ 170 606 0 0
+      img @ 175 606 0 0
+    "\n"
+    div [style="display: inline-block"] @ 0 661 105 55
+      img [height="50" style="max-width: 100%; height: auto" width="100"] @ 0 661 100 50
+    "\n"
+    p @ 0 736 400 55
+      "a" @ 0 736 20 20
+      img [alt="" height="50" src="none.png" width="100"] @ 20 736 100 50
+      "b" @ 125 736 20 20
+      img [alt="" src="none.png" style="width: 50px; height: 20px"] @ 145 736 50 20
+      "c" @ 200 736 20 20
+      img [alt="" src="none.png"] @ 220 736 0 0
+      "d" @ 225 736 20 20
+    "\n"
+    p @ 0 811 400 35
+      img [alt="" height="50" src="none.png" style="width: 60px; height: auto" width="100"] @ 0 811 60 30
+    "\n\n"

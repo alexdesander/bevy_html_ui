@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    title
+      "img"
+  body
+    "\n"
+    img
+    "\n"
+    p
+      "a"
+      img [alt="A & B" src="a.png"]
+      "b"
+      img [height="20%" src="b.png" width="10"]
+      "c"
+      img [src="c.png"]
+    "\n"
+    a [href="#"]
+      img [alt=""]
+    x-y
+      img
+    button
+      img
+    "\n"
+    ul
+      li
+        img
+    "\n"
+    h1
+      img
+      span
+        img
+    "\n\n"

@@ -1,0 +1,58 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv.s { position: absolute; left: 10px; top: 10px; width: 150px; height: 150px; overflow-y: scroll; overflow-x: hidden; background: #fff; }\n.s div { height: 450px; background: linear-gradient(#fff, #888); }\n.s::-webkit-scrollbar { width: 20px; }\n.s::-webkit-scrollbar-track { background: #eee; }\n.s::-webkit-scrollbar-thumb { background: #666; border-radius: 10px; }\n.s::-webkit-scrollbar-thumb:hover { background: #c33; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div.s @ 10 10 150 150
+      div @ 10 10 130 450
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 80 80
+  event pointerover 0/1/1/0
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerenter 0/1/1/0
+  event pointermove 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/0 0/1/1 0
+- wheel 80 80 0 100
+  event wheel 0/1/1/0
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1 0/1/1/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 100
+  at 0/1/1/0 0/1/1 0
+- move 150 80
+  event pointerout 0/1/1/0
+  event pointerleave 0/1/1/0
+  event pointerover 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 100
+  at 0/1/1 0

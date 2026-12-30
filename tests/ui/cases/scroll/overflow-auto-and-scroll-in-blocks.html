@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Group scroll: scroll containers laid out with classic scrollbars. Block scroll containers: scroll always keeps room for both scrollbars, auto only where the content overflows on that axis, overflow-x alone, percentages inside, nested ones. -->
+<html><head>
+<style>
+body { margin: 0; }
+.s { width: 120px; height: 80px; border: 2px solid #000; padding: 4px; margin: 6px; }
+#a { overflow: scroll; }
+#b { overflow: auto; }
+#c { overflow: auto; }
+#d { overflow-x: scroll; }
+#e { overflow-x: auto; overflow-y: hidden; }
+#f { overflow: auto; height: auto; max-height: 60px; }
+.tall { height: 200px; background: #888; }
+.wide { width: 300px; height: 20px; background: #888; }
+.pct { width: 50%; height: 50%; background: #888; }
+.n { width: 80px; height: 50px; overflow: auto; border: 1px solid #000; }
+</style>
+</head><body>
+<div class="s" id="a"><div class="pct"></div></div>
+<div class="s" id="b"><div class="pct"></div></div>
+<div class="s" id="c"><div class="tall"><div class="pct"></div></div></div>
+<div class="s" id="d"><div class="wide"></div><div class="pct"></div></div>
+<div class="s" id="e"><div class="wide"></div><div class="tall"></div></div>
+<div class="s" id="f"><div class="n"><div class="tall"></div></div><div class="pct"></div><div class="wide"></div></div>
+</body></html>

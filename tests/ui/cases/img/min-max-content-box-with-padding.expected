@@ -1,0 +1,77 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 1120
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\nimg { margin: 0 5px 5px 0; vertical-align: top; }\nimg { padding: 5px 7px 3px 2px; border: 1px solid; border-left-width: 4px; }\n"
+    "\n"
+  body @ 0 0 400 1120
+    "\n"
+    img [src="picture.png" style="max-width: 32px"] @ 0 0 46 34
+    "\n" @ 51 0 20 20
+    img [src="picture.png" style="min-width: 100px"] @ 71 0 114 85
+    "\n" @ 190 0 20 20
+    img [src="picture.png" style="max-height: 24px"] @ 210 0 46 34
+    "\n"
+    img [src="picture.png" style="min-height: 100px"] @ 0 90 147.328125 110
+    "\n" @ 152.328125 90 20 20
+    img [src="picture.png" style="max-width: 32px; max-height: 24px"] @ 172.328125 90 46 34
+    "\n" @ 223.328125 90 20 20
+    img [src="picture.png" style="max-width: 32px; max-height: 12px"] @ 243.328125 90 30 22
+    "\n" @ 278.328125 90 20 20
+    img [src="picture.png" style="max-width: 16px; max-height: 24px"] @ 298.328125 90 30 22
+    "\n"
+    img [src="picture.png" style="min-width: 100px; min-height: 100px"] @ 0 205 147.328125 110
+    "\n" @ 152.328125 205 20 20
+    img [src="picture.png" style="min-width: 200px; min-height: 100px"] @ 172.328125 205 214 160
+    "\n"
+    img [src="picture.png" style="min-width: 100px; max-height: 24px"] @ 0 370 114 34
+    "\n" @ 119 370 20 20
+    img [src="picture.png" style="max-width: 32px; min-height: 100px"] @ 139 370 46 110
+    "\n" @ 190 370 20 20
+    img [src="picture.png" style="max-width: 100px; max-height: 100px"] @ 210 370 78 58
+    "\n" @ 293 370 20 20
+    img [src="picture.png" style="min-width: 10px; min-height: 10px"] @ 313 370 78 58
+    "\n"
+    img [src="picture.png" style="min-width: 90px; max-width: 80px"] @ 0 485 104 77.5
+    "\n" @ 109 485 20 20
+    img [src="picture.png" style="min-height: 90px; max-height: 60px"] @ 129 485 134 100
+    "\n" @ 268 485 20 20
+    img [src="picture.png" style="max-width: 100px; min-height: 60px"] @ 288 485 94 70
+    "\n"
+    img [src="picture.png" style="max-height: 60px; min-width: 70px"] @ 0 590 84 62.5
+    "\n" @ 89 590 20 20
+    img [src="picture.png" style="min-width: 100px; max-width: 120px; min-height: 100px; max-height: 110px"] @ 109 590 134 110
+    "\n" @ 248 590 20 20
+    img [src="picture.png" style="max-width: 33.3px"] @ 268 590 47.28125 34.96875
+    "\n"
+    img [src="picture.png" style="max-height: 33.3px"] @ 0 705 58.390625 43.296875
+    "\n" @ 63.390625 705 20 20
+    img [src="picture.png" style="max-width: 20px; max-height: 17px"] @ 83.390625 705 34 25
+    "\n" @ 122.390625 705 20 20
+    img [src="picture.png" style="min-width: 101px; min-height: 80px"] @ 142.390625 705 120.65625 90
+    "\n" @ 268.046875 705 20 20
+    img [src="picture.png" style="max-width: 0"] @ 288.046875 705 14 10
+    "\n" @ 307.046875 705 20 20
+    img [src="picture.png" style="max-height: 0"] @ 327.046875 705 14 10
+    "\n"
+    img [src="picture.png" style="max-width: 25%"] @ 0 800 78 58
+    "\n" @ 83 800 20 20
+    img [src="picture.png" style="min-width: 25%"] @ 103 800 114 85
+    "\n" @ 222 800 20 20
+    img [src="picture.png" style="width: 100px; max-width: 80px"] @ 242 800 94 70
+    "\n"
+    img [src="picture.png" style="width: 100px; max-height: 30px"] @ 0 890 114 40
+    "\n" @ 119 890 20 20
+    img [src="picture.png" style="width: 20px; min-height: 30px"] @ 139 890 34 40
+    "\n" @ 178 890 20 20
+    img [src="picture.png" style="height: 100px; max-width: 30px"] @ 198 890 44 110
+    "\n" @ 247 890 20 20
+    img [src="picture.png" style="height: 100px; max-height: 80px"] @ 267 890 120.65625 90
+    "\n"
+    img [src="picture.png" style="height: 20px; min-width: 100px"] @ 0 1005 114 30
+    "\n" @ 119 1005 20 20
+    img [src="picture.png" style="width: 100px; height: 100px; max-width: 50px"] @ 139 1005 64 110
+    "\n" @ 208 1005 20 20
+    img [src="picture.png" style="width: 100px; height: 20px; min-height: 60px"] @ 228 1005 114 70
+    "\n\n"

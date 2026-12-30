@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p, div { margin: 0 0 4px } div::before { content: "x" } div:empty::after { content: "e"; padding: 5px } b:first-child { padding-left: 7px } b:nth-child(2)::after { content: "2" } b:only-child { padding-right: 9px } b:last-child::before { content: "l" } b::before { content: "b" }
+</style>
+</head>
+<body>
+<div></div>
+<div><b>a</b></div>
+<div><b>a</b><b>c</b></div>
+<div><b>a</b><b>c</b><b>d</b></div>
+<div> </div>
+</body>
+</html>

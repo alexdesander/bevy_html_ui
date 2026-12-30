@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 400px; height: 200px; }
+#i { flex: 1; padding: 10px; }
+#j { width: 25%; }
+#blk { width: 80%; height: 50%; }
+#g { display: flex; height: 50%; width: 75%; }
+#x { flex: 1; height: 50%; }
+#y { width: 20%; }
+#in { height: 50%; width: 50%; }
+</style>
+</head><body>
+<div id="f">
+  <div id="i">
+    <div id="blk">
+      <div id="g">
+        <div id="x"></div>
+        <div id="y"><div id="in"></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="j"></div>
+</div>
+</body></html>

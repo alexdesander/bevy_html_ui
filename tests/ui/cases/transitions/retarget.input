@@ -1,0 +1,10 @@
+class #a +on
+class #b +on
+wait 400
+class #b -on
+wait 100
+class #a +far
+wait 100
+class #b +on
+wait 400
+wait 1000

@@ -1,0 +1,46 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-size: 16px
+  | padding-left: 0px
+  | padding-top: 0px
+  | margin-left: 0px
+  head
+    | font-size: 16px
+    | padding-left: 0px
+    | padding-top: 0px
+    | margin-left: 0px
+    "\n"
+    style
+      | font-size: 16px
+      | padding-left: 0px
+      | padding-top: 0px
+      | margin-left: 0px
+      "\n.a { font-size: 2vw; padding-left: 10vw; padding-top: 10vh; }\n.b { padding-left: 5vmin; padding-top: 5vmax; margin-left: -1vw; }\n.c { font-size: calc(1vw + 1vh); padding-left: calc(10vw - 10vh); }\n"
+    "\n"
+  body
+    | font-size: 16px
+    | padding-left: 0px
+    | padding-top: 0px
+    | margin-left: 8px
+    "\n"
+    div.a
+      | font-size: 16px
+      | padding-left: 80px
+      | padding-top: 60px
+      | margin-left: 0px
+      "a"
+    "\n"
+    div.b
+      | font-size: 16px
+      | padding-left: 30px
+      | padding-top: 40px
+      | margin-left: -8px
+      "b"
+    "\n"
+    div.c
+      | font-size: 14px
+      | padding-left: 20px
+      | padding-top: 0px
+      | margin-left: 0px
+      "c"
+    "\n\n"

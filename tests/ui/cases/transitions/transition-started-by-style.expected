@@ -1,0 +1,354 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 30
+  | background-color: rgba(0, 0, 0, 0)
+  | visibility: visible
+  | opacity: 1
+  head
+    | background-color: rgba(0, 0, 0, 0)
+    | visibility: visible
+    | opacity: 1
+    "\n"
+    style
+      | background-color: rgba(0, 0, 0, 0)
+      | visibility: visible
+      | opacity: 1
+      "\n@keyframes fade { from { opacity: 0; } to { opacity: 1; } }\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; }\n#a { background-color: rgb(0, 0, 0); transition: background-color 500ms linear; }\n#b { visibility: visible; transition: visibility 400ms linear allow-discrete; }\n#c { animation: fade 1s linear; }\n"
+    "\n"
+  body @ 0 0 800 30
+    | background-color: rgba(0, 0, 0, 0)
+    | visibility: visible
+    | opacity: 1
+    "\n"
+    div#a @ 0 0 10 10
+      | background-color: rgb(0, 0, 0)
+      | visibility: visible
+      | opacity: 1
+    "\n"
+    div#b @ 0 10 10 10
+      | background-color: rgba(0, 0, 0, 0)
+      | visibility: visible
+      | opacity: 1
+    "\n"
+    div#c @ 0 20 10 10
+      | background-color: rgba(0, 0, 0, 0)
+      | visibility: visible
+      | opacity: 0
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/5 fade 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(0, 0, 0)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0
+- style #a background-color rgb(200, 100, 50)
+  event transitionrun 0/1/1 background-color 0
+  event transitionstart 0/1/1 background-color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(0, 0, 0)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0
+- style #b visibility hidden
+  event transitionrun 0/1/3 visibility 0
+  event transitionstart 0/1/3 visibility 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(0, 0, 0)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(40, 20, 10)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.1
+- style #c animation-play-state paused
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(40, 20, 10)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.1
+- wait 150
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(100, 50, 25)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: visible
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.1
+- wait 250
+  event transitionend 0/1/1 background-color 0.5
+  event transitionend 0/1/3 visibility 0.4
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(200, 100, 50)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: hidden
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.1
+- style #c animation-play-state running
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(200, 100, 50)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: hidden
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.1
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(200, 100, 50)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: hidden
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.35
+- style #a background-color
+  event transitionrun 0/1/1 background-color 0
+  event transitionstart 0/1/1 background-color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(200, 100, 50)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: hidden
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.35
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0 visibility: visible
+  | 0 opacity: 1
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 visibility: visible
+  | 0/0 opacity: 1
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 visibility: visible
+  | 0/0/1 opacity: 1
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 visibility: visible
+  | 0/1 opacity: 1
+  | 0/1/1 background-color: rgb(160, 80, 40)
+  | 0/1/1 visibility: visible
+  | 0/1/1 opacity: 1
+  | 0/1/3 background-color: rgba(0, 0, 0, 0)
+  | 0/1/3 visibility: hidden
+  | 0/1/3 opacity: 1
+  | 0/1/5 background-color: rgba(0, 0, 0, 0)
+  | 0/1/5 visibility: visible
+  | 0/1/5 opacity: 0.45

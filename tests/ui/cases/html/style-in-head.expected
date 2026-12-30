@@ -1,0 +1,19 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n  p > span { color: red; }\n  p::after { content: \"&amp; <b>\"; }\n"
+    "\n"
+    style [media="screen and (min-width: 100px)"]
+      "div { margin: 1px }"
+    "\n"
+  body
+    "\n"
+    p
+      span
+        "red"
+    "\n"
+    div
+      "margin"
+    "\n\n"

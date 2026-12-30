@@ -1,0 +1,27 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n#a { left: 10.25px; top: 10.25px; width: 30.5px; height: 20.5px; background: #c00; }\n#b { left: 40.75px; top: 10.25px; width: 30.5px; height: 20.5px; background: #0a0; }\n#c { left: 10.5px; top: 50.5px; width: 20px; height: 20px; background: #00c; }\n#d { left: 50.49px; top: 50.51px; width: 20.3px; height: 20.7px; background: #880; }\n#e { left: 90.33px; top: 10.66px; width: 40.2px; height: 40.9px; border: 2.6px solid #333; background: #ccc; }\n#f { left: 145.5px; top: 10.5px; width: 40px; height: 40px; border: 0.5px solid #c0c; }\n#g { left: 10.4px; top: 90.6px; width: 60.3px; height: 40.4px; border-radius: 10.5px; background: #357; }\n#h { left: 90.7px; top: 90.2px; width: 60.1px; height: 40.7px; border-radius: 8.3px 16.7px; border: 3.3px solid #753; }\n#i { left: 30px; top: 150px; width: 0.6px; height: 30px; background: red; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10.25 10.25 30.5 20.5
+    "\n"
+    div#b @ 40.75 10.25 30.5 20.5
+    "\n"
+    div#c @ 10.5 50.5 20 20
+    "\n"
+    div#d @ 50.484375 50.5 20.296875 20.6875
+    "\n"
+    div#e @ 90.328125 10.65625 44.1875 44.890625
+    "\n"
+    div#f @ 145.5 10.5 42 42
+    "\n"
+    div#g @ 10.390625 90.59375 60.296875 40.390625
+    "\n"
+    div#h @ 90.6875 90.1875 66.09375 46.6875
+    "\n"
+    div#i @ 30 150 0.59375 30
+    "\n\n"

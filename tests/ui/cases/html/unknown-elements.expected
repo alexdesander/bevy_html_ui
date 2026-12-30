@@ -1,0 +1,22 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    my-widget [size="2"]
+      "custom "
+      x-inner
+        "inner"
+    "\n"
+    foo
+      "foo"
+    "\n"
+    foo-bar
+      baz
+        "deep"
+    "\n"
+    p
+      "in a paragraph: "
+      thing
+        "thing"
+    "\n\n"

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Transform lists: matched functions one by one, none against a list (identity functions), a shorter list padded, and lists that do not match through matrix decomposition, over a 1s linear animation with fill forwards. -->
+<html><head>
+<style>
+@keyframes matched { from { transform: translate(10px, 0px) rotate(0deg); } to { transform: translate(50px, 20px) rotate(90deg); } }
+@keyframes fromnone { from { transform: none; } to { transform: scale(3) rotate(45deg); } }
+@keyframes padded { from { transform: translateX(20px); } to { transform: translateX(40px) scale(2); } }
+@keyframes matrix { from { transform: rotate(0deg); } to { transform: scale(2) translate(10px, 10px); } }
+@keyframes prefix { from { transform: translate(10px, 10px) rotate(30deg); } to { transform: translate(30px, 30px) scale(0.5); } }
+body { margin: 0; }
+div { width: 20px; height: 20px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }
+#a { animation-name: matched; }
+#b { animation-name: fromnone; }
+#c { animation-name: padded; }
+#d { animation-name: matrix; }
+#e { animation-name: prefix; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+</body></html>

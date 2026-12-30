@@ -1,0 +1,375 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-color: rgba(0, 0, 0, 0)
+  | background-image: none
+  | background-position-x: 0%
+  | background-position-y: 0%
+  | background-size: auto
+  | background-repeat: repeat
+  | background-origin: padding-box
+  | background-clip: border-box
+  head
+    | background-color: rgba(0, 0, 0, 0)
+    | background-image: none
+    | background-position-x: 0%
+    | background-position-y: 0%
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    style
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: none
+      | background-position-x: 0%
+      | background-position-y: 0%
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\nsection { color: rgb(9, 8, 7); background: linear-gradient(red, currentcolor) right 1em top 2px / 3px 4px space round content-box padding-box, radial-gradient(blue 1em, lime) rgb(4, 5, 6); }\n#i0 { background-image: inherit; }\n#i1 { background-position-x: inherit; }\n#i2 { background-position-y: inherit; background-image: linear-gradient(red), none, none; }\n#i3 { background-size: inherit; background-image: inherit; font-size: 30px; }\n#i4 { background-repeat: inherit; background-image: none, none; }\n#i5 { background-origin: inherit; background-clip: inherit; background-image: inherit; color: lime; }\n#i6 { background: inherit; background-size: 7px; }\n#i7 { background-size: 7px; background: inherit; }\n#i8 { background: inherit; background-image: initial; background-color: unset; }\n#i9 { background: inherit; background: unset; }\n#i10 { background: initial; background-color: inherit; }\n#i11 { background-position: inherit; background-position-x: 9px; background-image: inherit; }\n#i12 { background: inherit; }\n#i12 b { background-image: inherit; background-size: inherit; background-position: 1px 1px; color: lime; }\n#i12 b i { background-repeat: inherit; background-position: inherit; background-image: none, none, none; }\n#i13 { background: linear-gradient(red) 5px 6px / 7px !important; background-size: 1px; background-repeat: space !important; background-image: none; }\n#i14 { background-size: 1px !important; background: linear-gradient(red) 5px 6px / 7px 8px; }\n#i15 { background-position-y: 1px !important; background: linear-gradient(red) 5px 6px !important; }\n#i16 { background: linear-gradient(red) 5px 6px !important; background-position-y: 1px !important; }\n#i17 { --a: linear-gradient(red) 5px 6px / 7px no-repeat, content-box blue; background: var(--a); background-clip: border-box; }\n#i18 { --a: linear-gradient(red) 5px 6px 7px; background: lime; background: var(--a); }\n#i19 { --s: inherit; background-image: inherit; background-size: 1px; background-size: var(--s); }\n#i20 { --s: initial; background-image: inherit; background-size: 1px; background-size: var(--s, 9px); }\n#i21 { background-repeat: round; background-repeat: var(--missing); background-image: inherit; }\n#i22 { --r: 3px; background: radial-gradient(var(--r) calc(var(--r) * 2) at var(--r), red var(--r), blue) var(--r) / var(--r); background-origin: var(--r); }\n#i23 { --n: none; background-image: var(--n), linear-gradient(red), var(--n); background-size: var(--x, 1px, 2px), 3px; }\n#i24 { --p: right; background-position: var(--p) 1px top 2px; background-position-x: 4px; }\n#i25 { --p: right; background-position-x: 4px; background-position: var(--p) 1px top 2px; }\np { background: linear-gradient(lime) 1px 2px / 3px round; }\np.q { background-size: initial; }\np.q.r { background-image: unset; background-repeat: space; }\n"
+    "\n"
+  body
+    | background-color: rgba(0, 0, 0, 0)
+    | background-image: none
+    | background-position-x: 0%
+    | background-position-y: 0%
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    section
+      | background-color: rgb(4, 5, 6)
+      | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+      | background-position-x: calc(100% - 10px), 0%
+      | background-position-y: 2px, 0%
+      | background-size: 3px 4px, auto
+      | background-repeat: space round, repeat
+      | background-origin: content-box, padding-box
+      | background-clip: padding-box, border-box
+      div
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i0
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: auto, auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i1
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: calc(100% - 10px)
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i2
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0)), none, none
+        | background-position-x: 0%, 0%, 0%
+        | background-position-y: 2px, 0%, 2px
+        | background-size: auto, auto, auto
+        | background-repeat: repeat, repeat, repeat
+        | background-origin: padding-box, padding-box, padding-box
+        | background-clip: border-box, border-box, border-box
+      div#i3
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: 3px 4px, auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i4
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none, none
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: auto, auto
+        | background-repeat: space round, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i5
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 255, 0)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: auto, auto
+        | background-repeat: repeat, repeat
+        | background-origin: content-box, padding-box
+        | background-clip: padding-box, border-box
+      div#i6
+        | background-color: rgb(4, 5, 6)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: calc(100% - 10px), 0%
+        | background-position-y: 2px, 0%
+        | background-size: 7px auto, 7px auto
+        | background-repeat: space round, repeat
+        | background-origin: content-box, padding-box
+        | background-clip: padding-box, border-box
+      div#i7
+        | background-color: rgb(4, 5, 6)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: calc(100% - 10px), 0%
+        | background-position-y: 2px, 0%
+        | background-size: 3px 4px, auto
+        | background-repeat: space round, repeat
+        | background-origin: content-box, padding-box
+        | background-clip: padding-box, border-box
+      div#i8
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: calc(100% - 10px)
+        | background-position-y: 2px
+        | background-size: 3px 4px
+        | background-repeat: space round
+        | background-origin: content-box
+        | background-clip: padding-box
+      div#i9
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i10
+        | background-color: rgb(4, 5, 6)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i11
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 9px, 9px
+        | background-position-y: 2px, 0%
+        | background-size: auto, auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i12
+        | background-color: rgb(4, 5, 6)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: calc(100% - 10px), 0%
+        | background-position-y: 2px, 0%
+        | background-size: 3px 4px, auto
+        | background-repeat: space round, repeat
+        | background-origin: content-box, padding-box
+        | background-clip: padding-box, border-box
+        b
+          | background-color: rgba(0, 0, 0, 0)
+          | background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 255, 0)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+          | background-position-x: 1px, 1px
+          | background-position-y: 1px, 1px
+          | background-size: 3px 4px, auto
+          | background-repeat: repeat, repeat
+          | background-origin: padding-box, padding-box
+          | background-clip: border-box, border-box
+          i
+            | background-color: rgba(0, 0, 0, 0)
+            | background-image: none, none, none
+            | background-position-x: 1px, 1px, 1px
+            | background-position-y: 1px, 1px, 1px
+            | background-size: auto, auto, auto
+            | background-repeat: repeat, repeat, repeat
+            | background-origin: padding-box, padding-box, padding-box
+            | background-clip: border-box, border-box, border-box
+        b
+          | background-color: rgba(0, 0, 0, 0)
+          | background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 255, 0)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+          | background-position-x: 1px, 1px
+          | background-position-y: 1px, 1px
+          | background-size: 3px 4px, auto
+          | background-repeat: repeat, repeat
+          | background-origin: padding-box, padding-box
+          | background-clip: border-box, border-box
+      div#i13
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0))
+        | background-position-x: 5px
+        | background-position-y: 6px
+        | background-size: 7px auto
+        | background-repeat: space
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i14
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0))
+        | background-position-x: 5px
+        | background-position-y: 6px
+        | background-size: 1px auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i15
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0))
+        | background-position-x: 5px
+        | background-position-y: 6px
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i16
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0))
+        | background-position-x: 5px
+        | background-position-y: 1px
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i17
+        | background-color: rgb(0, 0, 255)
+        | background-image: linear-gradient(rgb(255, 0, 0)), none
+        | background-position-x: 5px, 0%
+        | background-position-y: 6px, 0%
+        | background-size: 7px auto, auto
+        | background-repeat: no-repeat, repeat
+        | background-origin: padding-box, content-box
+        | background-clip: border-box, border-box
+      div#i18
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i19
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: auto, auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i20
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: 9px auto, 9px auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i21
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 0%, 0%
+        | background-position-y: 0%, 0%
+        | background-size: auto, auto
+        | background-repeat: repeat, repeat
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div#i22
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: radial-gradient(3px 6px at 3px 50%, rgb(255, 0, 0) 3px, rgb(0, 0, 255))
+        | background-position-x: 3px
+        | background-position-y: 50%
+        | background-size: 3px auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i23
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none, linear-gradient(rgb(255, 0, 0)), none
+        | background-position-x: 0%, 0%, 0%
+        | background-position-y: 0%, 0%, 0%
+        | background-size: 1px auto, 2px auto, 3px auto
+        | background-repeat: repeat, repeat, repeat
+        | background-origin: padding-box, padding-box, padding-box
+        | background-clip: border-box, border-box, border-box
+      div#i24
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 4px
+        | background-position-y: 2px
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      div#i25
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: calc(100% - 1px)
+        | background-position-y: 2px
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      p
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(0, 255, 0))
+        | background-position-x: 1px
+        | background-position-y: 2px
+        | background-size: 3px auto
+        | background-repeat: round
+        | background-origin: padding-box
+        | background-clip: border-box
+      p.q
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(0, 255, 0))
+        | background-position-x: 1px
+        | background-position-y: 2px
+        | background-size: auto
+        | background-repeat: round
+        | background-origin: padding-box
+        | background-clip: border-box
+      p.q.r
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 1px
+        | background-position-y: 2px
+        | background-size: auto
+        | background-repeat: space
+        | background-origin: padding-box
+        | background-clip: border-box
+      p [style="background: none"]
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+      p [style="background-image: inherit"]
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: linear-gradient(rgb(255, 0, 0), rgb(9, 8, 7)), radial-gradient(rgb(0, 0, 255) 10px, rgb(0, 255, 0))
+        | background-position-x: 1px, 1px
+        | background-position-y: 2px, 2px
+        | background-size: 3px auto, 3px auto
+        | background-repeat: round, round
+        | background-origin: padding-box, padding-box
+        | background-clip: border-box, border-box
+      div
+        | background-color: rgba(0, 0, 0, 0)
+        | background-image: none
+        | background-position-x: 0%
+        | background-position-y: 0%
+        | background-size: auto
+        | background-repeat: repeat
+        | background-origin: padding-box
+        | background-clip: border-box
+    "\n\n"

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+.a { overflow: hidden; }
+.b { overflow: clip; }
+.c { overflow: clip hidden; }
+.d { overflow-x: clip; }
+.e { visibility: hidden; }
+.f { visibility: collapse; }
+.g { overflow: hidden hidden; visibility: visible; }
+</style>
+</head><body>
+<div class="a">a</div>
+<div class="b">b</div>
+<div class="c">c</div>
+<div class="d">d</div>
+<div class="e">e <span>inherits</span> <span class="g">visible again</span></div>
+<div class="f">f</div>
+</body></html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Images in boxes with round corners, clipped to each box of the element. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 80px; height: 40px; box-sizing: border-box; border-radius: 12px; }
+#d0 { left: 5px; top: 5px; background: linear-gradient(90deg, #f00, #00f); }
+#d1 { left: 100px; top: 5px; background: radial-gradient(#ff0, #080); }
+#d2 { left: 5px; top: 60px; background: linear-gradient(#000, #0cf) padding-box; border: 6px solid transparent; }
+#d3 { left: 100px; top: 60px; background: linear-gradient(#000, #0cf) content-box content-box; padding: 8px; }
+#d4 { left: 5px; top: 115px; background: linear-gradient(90deg, #f80 50%, #08f 50%) 0 0 / 10px 10px; }
+#d5 { left: 100px; top: 115px; background: linear-gradient(#a0a, #a0a) 10px 10px / 30px 20px no-repeat #ddd; }
+</style>
+</head><body>
+<div id="d0"></div>
+<div id="d1"></div>
+<div id="d2"></div>
+<div id="d3"></div>
+<div id="d4"></div>
+<div id="d5"></div>
+</body></html>

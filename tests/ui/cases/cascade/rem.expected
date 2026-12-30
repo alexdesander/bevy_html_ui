@@ -1,0 +1,38 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-size: 32px
+  | padding-left: 0px
+  | margin-left: 0px
+  head
+    | font-size: 32px
+    | padding-left: 0px
+    | margin-left: 0px
+    "\n"
+    style
+      | font-size: 32px
+      | padding-left: 0px
+      | margin-left: 0px
+      "\nhtml { font-size: 2rem; }\nbody { font-size: 12px; }\n.a { font-size: 1.5rem; padding-left: 1rem; }\n.b { padding-left: 0.5rem; margin-left: 2rem; }\n"
+    "\n"
+  body
+    | font-size: 12px
+    | padding-left: 0px
+    | margin-left: 8px
+    "\n"
+    div.a
+      | font-size: 48px
+      | padding-left: 32px
+      | margin-left: 0px
+      "a"
+    "\n"
+    div.b
+      | font-size: 12px
+      | padding-left: 16px
+      | margin-left: 64px
+      "b "
+      span.a
+        | font-size: 48px
+        | padding-left: 32px
+        | margin-left: 0px
+        "a in b"
+    "\n\n"

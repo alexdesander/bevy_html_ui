@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Text fields, checkboxes, radios, ranges, progress bars and buttons with display: inline stay atomic inline boxes, laid out as with inline-block. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+div { margin: 4px 0; }
+input, progress, button { display: inline; font: 20px Ahem; }
+.pad { padding: 3px 7px; margin: 2px 5px; border: 3px solid; }
+.wide { width: 60px; height: 30px; }
+</style>
+</head><body>
+<div>a <input size="3" value="b c d e f"> b <input type="password" size="2" value="xyz"> c</div>
+<div>a <input class="pad" size="2" placeholder="pp qq"> <input class="wide" value="w"> b</div>
+<div>a <input type="checkbox"> b <input type="radio" checked> c <input type="checkbox" class="wide"></div>
+<div>a <input type="range"> b <input type="range" class="pad wide"> c</div>
+<div>a <progress value="0.5"></progress> c <button>z</button></div>
+<div><span style="text-decoration: underline">u <input value="dd"> v</span></div>
+</body></html>

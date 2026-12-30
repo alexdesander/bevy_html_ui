@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { position: relative; width: 80px; height: 40px; margin: 10px; background: #ddd } .a::before { content: ""; position: absolute; left: 0; top: 0; width: 6px; height: 100%; background: #08f } .a::after { content: ""; position: absolute; right: -6px; top: -6px; width: 16px; height: 16px; border-radius: 8px; background: red; border: 2px solid white } .b::before { content: ""; display: block; height: 10px; background: linear-gradient(90deg, red, blue) } .b::after { content: ""; display: block; height: 10px; border-bottom: 3px solid green; background: url(tile.png) } .c { z-index: 0 } .c::before { content: ""; position: absolute; inset: -4px; background: #fc0; z-index: -1 }
+</style>
+</head>
+<body>
+<div class="a"></div>
+<div class="b"></div>
+<div class="c"></div>
+</body>
+</html>

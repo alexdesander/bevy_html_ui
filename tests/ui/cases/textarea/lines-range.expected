@@ -1,0 +1,572 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 126
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea, input { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 126
+    "\n"
+    textarea#t [rows="6"] @ 0 0 421 126
+      "abcd\nefgh\n\nijkl\nmn"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 1 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 1 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 2 5
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 5 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 2 10
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 10 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 7 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 6 7 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 5 7 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 13 13
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 13 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 13 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowDown
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 13 13
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 13 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Shift+ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 13 backward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 1 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 5 5 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 1 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key End
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 9 9 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Ctrl+a
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 18 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowUp
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Ctrl+a
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 18 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- select #t 1 7
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Enter
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "a\ngh\n\nijkl\nmn"
+- key Ctrl+z
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 7 forward scrollLeft 0 value "abcd\nefgh\n\nijkl\nmn"
+- key Ctrl+y
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "a\ngh\n\nijkl\nmn"

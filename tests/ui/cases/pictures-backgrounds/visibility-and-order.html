@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- An image over a color, under a border, in a clip and in order with its neighbors. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 60px; height: 60px; }
+#a { left: 10px; top: 10px; background: linear-gradient(#f00, #00f); border: 5px solid rgb(0 0 0 / 40%); }
+#b { left: 50px; top: 50px; background: linear-gradient(90deg, rgb(0 255 0 / 70%), transparent); }
+#c { left: 110px; top: 20px; overflow: hidden; }
+#c div { left: 20px; top: 20px; background: radial-gradient(#f0f, #000); }
+#d { left: 110px; top: 110px; visibility: hidden; background: linear-gradient(#f00, #00f); }
+#e { left: 20px; top: 125px; background: linear-gradient(35deg, #08f 22%, #fff 22% 48%, #f80 48% 73%, #000 73%) 0 0 / 20px 20px; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"><div></div></div>
+<div id="d"></div>
+<div id="e"></div>
+</body></html>

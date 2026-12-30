@@ -1,0 +1,9 @@
+class #a +on
+wait 500
+wait 100
+wait 100
+class #a -on
+wait 250
+wait 1000
+class #a +on
+wait 2000

@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n.c { overflow: hidden; }\n.f { left: -50px; top: -50px; width: 300px; height: 300px; background: #c30; }\n#a { left: 10px; top: 10px; width: 80px; height: 80px; border-radius: 30px; background: #ddd; }\n#a1 { left: 20px; top: 20px; width: 80px; height: 80px; border-radius: 20px; }\n#b { left: 110px; top: 10px; width: 60px; height: 80px; }\n#b1 { left: -10px; top: 10px; width: 90px; height: 50px; border-radius: 25px; }\n#c { left: 10px; top: 110px; width: 80px; height: 80px; border-radius: 40px; background: #ccf; }\n#c1 { left: 0; top: 30px; width: 80px; height: 30px; }\n#d { left: 120px; top: 120px; width: 60px; height: 60px; background: #cfc; }\n#d1 { position: static; width: 60px; height: 60px; border-radius: 30px; }\n#d2 { left: -10px; top: 20px; width: 80px; height: 10px; background: #609; }\n#d3 { position: relative; left: 0; top: 0; width: 60px; height: 20px; background: #0a0; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a.c @ 10 10 80 80
+      div#a1.c @ 30 30 80 80
+        div.f @ -20 -20 300 300
+    "\n"
+    div#b.c @ 110 10 60 80
+      div#b1.c @ 100 20 90 50
+        div.f @ 50 -30 300 300
+    "\n"
+    div#c.c @ 10 110 80 80
+      div#c1.c @ 10 140 80 30
+        div.f @ -40 90 300 300
+    "\n"
+    div#d @ 120 120 60 60
+      div#d1.c @ 120 120 60 60
+        div#d3 @ 120 120 60 20
+        div#d2 @ 110 140 80 10
+    "\n\n"

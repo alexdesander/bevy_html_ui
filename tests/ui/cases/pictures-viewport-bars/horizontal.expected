@@ -1,0 +1,53 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 150
+  head
+    "\n"
+    style
+      "\nhtml { overflow: auto; }\nbody { margin: 0; background: #fff; }\n::-webkit-scrollbar { width: 14px; height: 14px; background: #9b9; }\n::-webkit-scrollbar-track { background: #ddd; }\n::-webkit-scrollbar-thumb { background: #258; }\n::-webkit-scrollbar-corner { background: #a33; }\n.fill { display: flex; width: 900px; }\n.fill div { flex: none; width: 40px; height: 150px; background: #fdd; }\n.fill div:nth-child(even) { background: #ddf; }\n"
+    "\n"
+  body @ 0 0 800 150
+    "\n"
+    div.fill @ 0 0 900 150
+      div @ 0 0 40 150
+      div @ 40 0 40 150
+      div @ 80 0 40 150
+      div @ 120 0 40 150
+      div @ 160 0 40 150
+      div @ 200 0 40 150
+      div @ 240 0 40 150
+      div @ 280 0 40 150
+      div @ 320 0 40 150
+      div @ 360 0 40 150
+      div @ 400 0 40 150
+      div @ 440 0 40 150
+      div @ 480 0 40 150
+      div @ 520 0 40 150
+      div @ 560 0 40 150
+      div @ 600 0 40 150
+      div @ 640 0 40 150
+      div @ 680 0 40 150
+      div @ 720 0 40 150
+      div @ 760 0 40 150
+      div @ 800 0 40 150
+      div @ 840 0 40 150
+      div @ 880 0 40 150
+      div @ 920 0 40 150
+      div @ 960 0 40 150
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- scroll html 450 0
+  event scroll document
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 200 0

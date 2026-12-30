@@ -1,0 +1,169 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 25
+  | opacity: 1
+  head
+    | opacity: 1
+    "\n"
+    style
+      | opacity: 1
+      "\n@keyframes a { from { opacity: 0; } to { opacity: 1; } }\n@keyframes b { from { width: 0px; } to { width: 10px; } }\nbody { margin: 0; }\ndiv { width: 10px; height: 5px; }\n#x { animation: a 100ms linear infinite; }\n#x::after { content: \"\"; display: block; animation: b 300ms linear 2; }\n#x::before { content: \"\"; display: block; animation: a 200ms linear 50ms; }\n#y { animation: b 1s linear 250ms, a 300ms linear 3; }\n#z { animation: a 0s linear; }\n#w { animation: b 10s linear; }\n#v > div { animation: a 10s linear; }\n.off { animation: none !important; }\n.hidden { display: none; }\n"
+    "\n"
+  body @ 0 0 800 25
+    | opacity: 1
+    "\n"
+    div#x @ 0 0 10 5
+      | opacity: 0
+    "\n"
+    div#y @ 0 5 10 5
+      | opacity: 0
+    "\n"
+    div#z @ 0 10 10 5
+      | opacity: 1
+    "\n"
+    div#w @ 0 15 0 5
+      | opacity: 1
+    "\n"
+    div#v @ 0 20 10 5
+      | opacity: 1
+      div @ 0 20 10 5
+        | opacity: 0
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/5 a 0
+  event animationend 0/1/5 a 0
+  event animationstart 0/1/1 a 0
+  event animationstart 0/1/1 b 0 ::after
+  event animationstart 0/1/3 a 0
+  event animationstart 0/1/7 b 0
+  event animationstart 0/1/9/0 a 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 0
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0
+- wait 50
+  event animationstart 0/1/1 a 0 ::before
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.5
+  | 0/1/3 opacity: 0.166667
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0.005
+- wait 450
+  event animationiteration 0/1/1 a 0.5
+  event animationend 0/1/1 a 0.2 ::before
+  event animationiteration 0/1/1 b 0.3 ::after
+  event animationstart 0/1/3 b 0
+  event animationiteration 0/1/3 a 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 0.666667
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0.05
+- class #w +off
+  event animationcancel 0/1/7 b 0.5
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 0.666667
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0.05
+- wait 1000
+  event animationiteration 0/1/1 a 1.5
+  event animationend 0/1/1 b 0.6 ::after
+  event animationend 0/1/3 b 1
+  event animationend 0/1/3 a 0.8999999999999999
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0.15
+- class #v +hidden
+  event animationcancel 0/1/9/0 a 1.5
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+  | 0/1/3 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0
+- wait 10
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.1
+  | 0/1/3 opacity: 1
+  | 0/1/5 opacity: 1
+  | 0/1/7 opacity: 1
+  | 0/1/9 opacity: 1
+  | 0/1/9/0 opacity: 0

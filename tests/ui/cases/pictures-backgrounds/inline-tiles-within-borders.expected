@@ -1,0 +1,41 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px/20px Ahem; color: transparent; }\ndiv { position: absolute; width: 90.3px; }\nspan { padding: 1.4px 2px 0.7px 1.6px; }\n#d0 { left: 2.3px; top: 6.3px; }\n#d0 span { border: 2px solid #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 5px no-repeat border-box border-box }\n#d1 { left: 101.6px; top: 6.3px; }\n#d1 span { border: solid #080; border-width: 2px 0 0 3px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 5px space padding-box border-box }\n#d2 { left: 2.4px; top: 54.6px; }\n#d2 span { border: solid rgba(0, 0, 0, 0.2); border-width: 0 2px 3px 0; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 5px space padding-box border-box }\n#d3 { left: 101.7px; top: 54.6px; }\n#d3 span { border: 0; border-color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 5px round content-box border-box }\n#d4 { left: 2.3px; top: 102.4px; }\n#d4 span { border: 2px solid #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 5px round content-box border-box }\n#d5 { left: 101.6px; top: 102.4px; }\n#d5 span { border: solid #080; border-width: 2px 0 0 3px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 5px no-repeat padding-box content-box }\n#d6 { left: 2.4px; top: 150.7px; }\n#d6 span { border: solid rgba(0, 0, 0, 0.2); border-width: 0 2px 3px 0; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 5px no-repeat padding-box content-box }\n#d7 { left: 101.7px; top: 150.7px; }\n#d7 span { border: 0; border-color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 5px no-repeat border-box border-box }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 2.296875 6.296875 90.296875 20
+      span @ 2.296875 7.90625 87.59375 16.078125
+        "XXXX XXX" @ 5.890625 11.296875 80 10
+    "\n"
+    div#d1 @ 101.59375 6.296875 90.296875 20
+      span @ 101.59375 7.90625 86.59375 14.078125
+        "XXXX XXX" @ 106.1875 11.296875 80 10
+    "\n"
+    div#d2 @ 2.390625 54.59375 90.296875 20
+      span @ 2.390625 58.203125 85.59375 15.078125
+        "XXXX XXX" @ 3.984375 59.59375 80 10
+    "\n"
+    div#d3 @ 101.6875 54.59375 90.296875 20
+      span @ 101.6875 58.203125 83.59375 12.078125
+        "XXXX XXX" @ 103.28125 59.59375 80 10
+    "\n"
+    div#d4 @ 2.296875 102.390625 90.296875 60
+      span @ 2.296875 104 60 56.078125
+        "XXXXX XXXXXX XX" @ 5.890625 107.390625 50 10; 2.296875 127.390625 60 10; 2.296875 147.390625 20 10
+    "\n"
+    div#d5 @ 101.59375 102.390625 90.296875 60
+      span @ 101.59375 104 60 54.078125
+        "XXXXX XXXXXX XX" @ 106.1875 107.390625 50 10; 101.59375 127.390625 60 10; 101.59375 147.390625 20 10
+    "\n"
+    div#d6 @ 2.390625 150.6875 90.296875 60
+      span @ 2.390625 154.296875 60 55.078125
+        "XXXXX XXXXXX XX" @ 3.984375 155.6875 50 10; 2.390625 175.6875 60 10; 2.390625 195.6875 20 10
+    "\n"
+    div#d7 @ 101.6875 150.6875 90.296875 60
+      span @ 101.6875 154.296875 60 52.078125
+        "XXXXX XXXXXX XX" @ 103.28125 155.6875 50 10; 101.6875 175.6875 60 10; 101.6875 195.6875 20 10
+    "\n\n"

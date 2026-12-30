@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Round clips at two pixels per CSS px: with a border, in a fractional box and nested. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.c { overflow: hidden; }
+.f { left: -50px; top: -50px; width: 200px; height: 200px; background: #06c; }
+#a { left: 5px; top: 5px; width: 34px; height: 34px; border: 3px solid #333; border-radius: 12px; }
+#b { left: 55.3px; top: 5.3px; width: 40.3px; height: 35.3px; border-radius: 10px / 50%; }
+#c { left: 5px; top: 55px; width: 40px; height: 40px; border-radius: 15px; background: #ddd; }
+#c1 { left: 10px; top: 10px; width: 40px; height: 40px; border-radius: 10px; }
+</style>
+</head><body>
+<div id="a" class="c"><div class="f"></div></div>
+<div id="b" class="c"><div class="f"></div></div>
+<div id="c" class="c"><div id="c1" class="c"><div class="f"></div></div></div>
+</body></html>

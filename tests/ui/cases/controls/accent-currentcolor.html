@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- `accent-color: currentcolor` inherits as the keyword: each element resolves it against its own `color`, also through `inherit` and `color: inherit`. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+.a { color: rgb(200, 0, 0); accent-color: currentcolor; }
+.b { color: rgb(0, 0, 200); }
+.c { color: rgb(0, 150, 0); accent-color: inherit; }
+.d { color: inherit; }
+.e { accent-color: rgb(10, 20, 30); }
+</style>
+</head><body>
+<div class="a"><div class="b"><input type="checkbox"><span class="d"></span></div><div class="c"><span class="b"></span></div><div class="e"><span class="b"></span></div></div>
+</body></html>

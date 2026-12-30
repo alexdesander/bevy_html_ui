@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Elements shown with an animation of a property that also transitions: one with a @starting-style for another property only, one with a @starting-style for the animated property, one with none, and one there at load whose class changes the animated property under the animation. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { width: 10px; height: 10px; }
+@keyframes w { from { margin-left: 10px; } to { margin-left: 60px; } }
+#a { margin-left: 20px; opacity: 1; transition: margin-left 300ms linear, opacity 300ms linear; animation: w 400ms linear; }
+@starting-style { #a { opacity: 0; } }
+#b { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }
+@starting-style { #b { margin-left: 30px; } }
+#c { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }
+#d { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }
+#d.far { margin-left: 50px; }
+</style>
+</head><body>
+<div id="a" style="display: none"></div><div id="b" style="display: none"></div><div id="c" style="display: none"></div><div id="d"></div>
+</body></html>

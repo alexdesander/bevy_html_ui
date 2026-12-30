@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 256
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\nbody { margin: 0; }\ninput, button, select { font-family: Ahem; display: block; }\n.narrow { width: 60px; }\n.auto { margin: 2px auto; }\n.pct { width: 50%; }\n.pos { position: relative; left: 3px; }\n"
+    "\n"
+  body @ 0 0 800 256
+    "\n"
+    div @ 0 0 800 108
+      button @ 0 0 42.65625 20
+        "ab" @ 8 3 26.65625 14
+      button.auto @ 378.671875 22 42.65625 20
+        "ab" @ 386.671875 25 26.65625 14
+      button.pct @ 0 44 400 20
+        "ab" @ 186.671875 47 26.65625 14
+      button.pos @ 3 64 55.984375 20
+        "abc" @ 11 67 39.984375 14
+      input [style="appearance: none" type="checkbox"] @ 4 87 0 0
+      select.auto @ 375.5 90 49 18
+        option
+          "xx"
+    "\n"
+    div.narrow @ 0 110 60 128
+      button @ 0 110 60 48
+        "ab cd ef" @ 16.671875 113 26.65625 14; 16.671875 127 26.65625 14; 16.671875 141 26.65625 14
+      button @ 0 158 122.625 20
+        "abcdefgh" @ 8 161 106.625 14
+      input [size="10"] @ 0 178 139 20
+      button [style="height: 40px"] @ 0 198 42.65625 40
+        "ab" @ 8 211 26.65625 14
+    "\n"
+    label [style="display: block; border: 1px solid"] @ 0 238 800 18
+      "lab" @ 1 239 48.015625 16
+    "\n\n"

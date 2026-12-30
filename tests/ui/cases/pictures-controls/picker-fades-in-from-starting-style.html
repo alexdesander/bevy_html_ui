@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- An opened picker transitions its opacity from its @starting-style, and its options' ::checkmark its color when a class on the select changes, halfway after 200 ms of 400. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px Ahem; }
+body { margin: 0; background: white; color: rgb(0, 0, 0); }
+select, ::picker(select) { appearance: base-select; }
+select { margin: 10px; }
+select::picker-icon { color: transparent; }
+::picker(select) { background-color: rgb(0, 0, 160); border: none; padding: 3px; width: 100px; opacity: 1; transition: opacity 400ms linear; }
+@starting-style { ::picker(select) { opacity: 0; } }
+option:focus-visible { outline: none; }
+option { color: rgb(255, 255, 255); }
+option::checkmark { content: "x"; color: rgb(255, 0, 0); }
+option:checked::checkmark { transition: color 400ms linear; }
+.on option::checkmark { color: rgb(255, 255, 0); }
+</style>
+</head><body>
+<select id="s"><option>aa</option><option selected>bbbb</option><option>cc</option></select>
+</body></html>

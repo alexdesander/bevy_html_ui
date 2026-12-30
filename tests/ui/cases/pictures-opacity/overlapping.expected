@@ -1,0 +1,23 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ndiv { position: absolute; }\n#a { left: 10px; top: 10px; width: 80px; height: 80px; opacity: 0.5; background: #ddd; }\n#a div { width: 40px; height: 40px; }\n#a1 { left: 10px; top: 10px; background: #c33; }\n#a2 { left: 30px; top: 25px; background: #33c; }\n#b { left: 110px; top: 10px; width: 70px; height: 70px; background: #282; opacity: 30%; }\n#c { left: 10px; top: 110px; width: 80px; height: 70px; opacity: 0.8; background: #fc8; }\n#c1 { left: 10.5px; top: 10.25px; width: 60px; height: 50px; opacity: 0.6; background: #068; }\n#c2 { left: 20px; top: 20px; width: 60px; height: 20px; background: #a0a; }\n#d { left: 110px; top: 110px; width: 70px; height: 70px; opacity: 0.5; }\n#d1 { width: 30px; height: 70px; background: #333; opacity: 0.5; }\n#d2 { left: 20px; top: 20px; width: 50px; height: 30px; background: #e80; opacity: 0.9; }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+      div#a1
+      div#a2
+    "\n"
+    div#b
+    "\n"
+    div#c
+      div#c1
+        div#c2
+    "\n"
+    div#d
+      div#d1
+      div#d2
+    "\n\n"

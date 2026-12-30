@@ -1,0 +1,170 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | display: block
+  | width: 500px
+  | height: 300px
+  | overflow-x: visible
+  | overflow-y: visible
+  | object-fit: fill
+  | object-position: 50% 50%
+  | vertical-align: baseline
+  head
+    | display: none
+    | width: auto
+    | height: auto
+    | overflow-x: visible
+    | overflow-y: visible
+    | object-fit: fill
+    | object-position: 50% 50%
+    | vertical-align: baseline
+    "\n"
+    style
+      | display: none
+      | width: auto
+      | height: auto
+      | overflow-x: visible
+      | overflow-y: visible
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+      "\nhtml { font-family: Ahem; width: 500px; height: 300px; }\nbody { width: 400px; height: 200px; }\n.a { width: 5px; }\n.b { overflow: visible; }\n.c { overflow-x: visible; }\n"
+    "\n"
+  body
+    | display: block
+    | width: 400px
+    | height: 200px
+    | overflow-x: visible
+    | overflow-y: visible
+    | object-fit: fill
+    | object-position: 50% 50%
+    | vertical-align: baseline
+    "\n"
+    img [height="20" src="wide.png" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20px" src="wide.png" width="10.5"]
+      | display: inline
+      | width: 10.5px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20*" src="wide.png" style="height: 1px" width=" 10"]
+      | display: inline
+      | width: 10px
+      | height: 1px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img.a [height="20" src="wide.png" width="10"]
+      | display: inline
+      | width: 5px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" src="wide.png" style="width: 7px; height: 8px" width="10"]
+      | display: inline
+      | width: 7px
+      | height: 8px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    "\n"
+    img.b [height="20" src="wide.png" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: visible
+      | overflow-y: visible
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img.c [height="20" src="wide.png" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: visible
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" src="wide.png" style="overflow: hidden" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: hidden
+      | overflow-y: hidden
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" src="wide.png" style="overflow: initial" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: visible
+      | overflow-y: visible
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    "\n"
+    img [height="20" src="wide.png" style="display: flex" width="10"]
+      | display: flex
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" src="wide.png" style="display: inline-block" width="10"]
+      | display: inline-block
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" src="wide.png" style="position: absolute" width="10"]
+      | display: block
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [height="20" hidden="" src="wide.png" width="10"]
+      | display: none
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    img [alt="" height="20" width="10"]
+      | display: inline
+      | width: 10px
+      | height: 20px
+      | overflow-x: clip
+      | overflow-y: clip
+      | object-fit: fill
+      | object-position: 50% 50%
+      | vertical-align: baseline
+    "\n\n"

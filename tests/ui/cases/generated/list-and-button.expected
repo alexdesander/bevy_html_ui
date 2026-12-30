@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 120
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\nli { margin-left: 3px } li::before { content: \"- \" } button::after { content: \"!\" } a::after { content: \" >\" } ul { margin: 0; padding: 0 } hr { margin: 0 } br::before { content: \"x\" } button { padding: 0; border: 0; font: inherit }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 100
+    "\n"
+    ul @ 0 0 800 40
+      li @ 3 0 797 20
+        "a" @ 43 0 20 20
+      li @ 3 20 797 20
+        "b" @ 43 20 20 20
+    "\n"
+    button @ 0 40 60 20
+      "go" @ 0 40 40 20
+    "\n" @ 60 40 20 20
+    a [href="x"] @ 80 40 60 20
+      "l" @ 80 40 20 20
+    br @ 140 40 0 20
+    "\n"
+    p @ 0 80 800 20
+      "e" @ 0 80 20 20
+    "\n\n\n"

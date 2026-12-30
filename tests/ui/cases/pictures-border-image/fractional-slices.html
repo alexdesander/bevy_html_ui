@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Slices of a fraction of an image's pixels: tiles show the whole pixels around them. -->
+<html>
+<head>
+<style>
+body { margin: 0; position: relative }
+div { position: absolute; width: 46px; height: 40px; border: 24px solid #f0f; background: #cdf }
+#b0 { left: 3px; top: 4px; border-image: url(frame.png) 33% round }
+#b1 { left: 103px; top: 4px; border-image: url(frame.png) 33% repeat }
+#b2 { left: 3px; top: 104px; border-image: url(frame.png) 33% space }
+#b3 { left: 103px; top: 104px; border-image: url(frame.png) 30% fill round stretch }
+</style>
+</head>
+<body>
+<div id="b0"></div>
+<div id="b1"></div>
+<div id="b2"></div>
+<div id="b3"></div>
+</body>
+</html>

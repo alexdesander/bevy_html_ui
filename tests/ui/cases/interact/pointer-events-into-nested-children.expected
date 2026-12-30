@@ -1,0 +1,82 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n#a, #b { top: 10px; width: 150px; height: 150px; background: #ccc; }\n#a { left: 10px; } #b { left: 200px; }\n.i { left: 25px; top: 25px; width: 100px; height: 100px; background: #888; }\n.j { left: 25px; top: 25px; width: 50px; height: 50px; background: #444; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 150 150
+      div.i @ 35 35 100 100
+        div.j @ 60 60 50 50
+    div#b @ 200 10 150 150
+      div.i @ 225 35 100 100
+        div.j @ 250 60 50 50
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 70 70
+  event pointerover 0/1/1/0/0
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerenter 0/1/1/0
+  event pointerenter 0/1/1/0/0
+  event pointermove 0/1/1/0/0
+  :hover 0 0/1 0/1/1 0/1/1/0 0/1/1/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/0/0 0/1/1/0 0/1/1 0
+- move 260 70
+  event pointerout 0/1/1/0/0
+  event pointerleave 0/1/1/0/0
+  event pointerleave 0/1/1/0
+  event pointerleave 0/1/1
+  event pointerover 0/1/2/0/0
+  event pointerenter 0/1/2
+  event pointerenter 0/1/2/0
+  event pointerenter 0/1/2/0/0
+  event pointermove 0/1/2/0/0
+  :hover 0 0/1 0/1/2 0/1/2/0 0/1/2/0/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/2/0/0 0/1/2/0 0/1/2 0
+- move 20 20
+  event pointerout 0/1/2/0/0
+  event pointerleave 0/1/2/0/0
+  event pointerleave 0/1/2/0
+  event pointerleave 0/1/2
+  event pointerover 0/1/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- leave
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerleave 0/1
+  event pointerleave 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1

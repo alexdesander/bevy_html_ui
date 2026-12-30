@@ -1,0 +1,11 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    title
+      "a<!-- x -->b < </titlex> <i>c</i>"
+    style [media="x"]
+      "/* "
+  body
+    style
+      "<!-- p{} --> </b> </styles> &amp;"
+    "t"

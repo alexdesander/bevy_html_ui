@@ -1,0 +1,151 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 30
+  | border-top-width: 0px
+  head
+    | border-top-width: 0px
+    "\n"
+    style
+      | border-top-width: 0px
+      "\n@keyframes a { from { border-top-width: 0px; } to { border-top-width: 10px; } }\n@keyframes b { from { border-top-width: 1px; } to { border-top-width: 2px; } }\n@keyframes c { from { border-top-width: 0.2px; } to { border-top-width: 0.8px; } }\n@keyframes d { from { border-top-width: 3px; } to { border-top-width: 0px; } }\nbody { margin: 0; }\ndiv { width: 10px; height: 5px; border-top: 1px solid; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }\n#a { animation-name: a; }\n#b { animation-name: b; }\n#c { animation-name: c; }\n#d { animation-name: d; }\n#e { animation-name: a; border-top-style: none; }\n"
+    "\n"
+  body @ 0 0 800 30
+    | border-top-width: 0px
+    "\n"
+    div#a @ 0 0 10 5
+      | border-top-width: 0px
+    "\n"
+    div#b @ 0 5 10 6
+      | border-top-width: 1px
+    "\n"
+    div#c @ 0 11 10 6
+      | border-top-width: 1px
+    "\n"
+    div#d @ 0 17 10 8
+      | border-top-width: 3px
+    "\n"
+    div#e @ 0 25 10 5
+      | border-top-width: 0px
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 a 0
+  event animationstart 0/1/3 b 0
+  event animationstart 0/1/5 c 0
+  event animationstart 0/1/7 d 0
+  event animationstart 0/1/9 a 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 0px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 3px
+  | 0/1/9 border-top-width: 0px
+- wait 130
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 1px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 2px
+  | 0/1/9 border-top-width: 0px
+- wait 120
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 2px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 2px
+  | 0/1/9 border-top-width: 0px
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 5px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 1px
+  | 0/1/9 border-top-width: 0px
+- wait 230
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 7px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 1px
+  | 0/1/9 border-top-width: 0px
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 8px
+  | 0/1/3 border-top-width: 1px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 1px
+  | 0/1/9 border-top-width: 0px
+- wait 170
+  event animationend 0/1/1 a 1
+  event animationend 0/1/3 b 1
+  event animationend 0/1/5 c 1
+  event animationend 0/1/7 d 1
+  event animationend 0/1/9 a 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 border-top-width: 0px
+  | 0/0 border-top-width: 0px
+  | 0/0/1 border-top-width: 0px
+  | 0/1 border-top-width: 0px
+  | 0/1/1 border-top-width: 10px
+  | 0/1/3 border-top-width: 2px
+  | 0/1/5 border-top-width: 1px
+  | 0/1/7 border-top-width: 0px
+  | 0/1/9 border-top-width: 0px

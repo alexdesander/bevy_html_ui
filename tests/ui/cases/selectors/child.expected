@@ -1,0 +1,28 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    div
+      p
+        "1 "
+        span
+          "a"
+      span
+        "b"
+      section
+        span
+          "c"
+    "\n\n"
+? div > span
+0/1/1/1
+? div > p > span
+0/1/1/0/1
+? body > div
+0/1/1
+? html > body > div > section > span
+0/1/1/2/0
+? p>span
+0/1/1/0/1
+? div > em
+? body > span

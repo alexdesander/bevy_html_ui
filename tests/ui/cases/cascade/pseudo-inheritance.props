@@ -1,0 +1,16 @@
+::before color
+::before font-size
+::before text-align
+::before margin-left
+::before padding-left
+::before border-left-width
+::before border-left-color
+::before --x
+::after color
+::after font-size
+::after text-align
+::after margin-left
+::after padding-left
+::after border-left-width
+::after border-left-color
+::after --x

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Group scrollbar-parts: scroll containers with ::-webkit-scrollbar parts, laid out with classic scrollbars. width sizes the vertical bar and height the horizontal one: a child of height 100% fills what the horizontal bar leaves. -->
+<html><head>
+<style>
+body { margin: 0; }
+div.s { position: absolute; width: 100px; height: 100px; }
+.fill { height: 100%; background: #888; }
+#a { left: 10px; top: 10px; overflow-x: scroll; overflow-y: hidden; } #a::-webkit-scrollbar { width: 8px; height: 25px; }
+#b { left: 130px; top: 10px; overflow: scroll; } #b::-webkit-scrollbar { width: 8px; height: 25px; }
+#c { left: 250px; top: 10px; overflow: scroll; } #c::-webkit-scrollbar { width: 30px; height: 5px; }
+#d { left: 370px; top: 10px; overflow-x: scroll; overflow-y: hidden; height: auto; } #d::-webkit-scrollbar { height: 25px; } #d .fill { height: 40px; }
+</style>
+</head><body>
+<div class="s" id="a"><div class="fill"></div></div>
+<div class="s" id="b"><div class="fill"></div></div>
+<div class="s" id="c"><div class="fill"></div></div>
+<div class="s" id="d"><div class="fill"></div></div>
+</body></html>

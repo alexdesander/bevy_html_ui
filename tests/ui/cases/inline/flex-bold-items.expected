@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 120
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\ndiv { display: flex; gap: 4px; width: 180px; margin: 10px } i { width: 20px; background: red } u { flex: 1; text-decoration: none }\n"
+    "\n"
+  "\n"
+  body @ 0 10 800 90
+    "\n"
+    div @ 10 10 180 20
+      i @ 10 10 20 20
+      b @ 34 10 20 20
+        "b" @ 34 10 20 20
+      u @ 58 10 132 20
+    "\n"
+    div [style="flex-direction: column"] @ 10 40 180 20
+      b @ 10 40 180 20
+        "bcd" @ 10 40 60 20
+    "\n"
+    p @ 0 80 800 20
+      b @ 0 80 40 20
+        "ab" @ 0 80 40 20
+      span @ 40 80 20 20
+        "c" @ 40 80 20 20
+    "\n\n\n"

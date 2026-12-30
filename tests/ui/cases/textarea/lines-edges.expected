@@ -1,0 +1,279 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 46
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea, input { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 46
+    "\n"
+    textarea#t [cols="5" rows="2"] @ 0 0 121 46
+      "abcdefghi\nxy\n  cd\nijklmno\nz"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 28 13 3
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- scroll #t 0 20
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 20
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 2 33 3
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 20
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 13 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- scroll #t 0 20
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 20
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 13 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 2 33 1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 20
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 2 33 2
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  event dblclick 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 20
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 12 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- scroll #t 0 40
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 40
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 12 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 33 33 1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 40
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 15 15 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- click 33 33 2
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  event dblclick 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 40
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 15 17 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- key Ctrl+Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 2
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- select #t 15 15
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 2
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 15 15 forward scrollLeft 0 value "abcdefghi\nxy\n  cd\nijklmno\nz"
+- key Ctrl+Backspace
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 38
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "abcdefghi\nxy\ncd\nijklmno\nz"
+- key Ctrl+Backspace
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 38
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 12 12 forward scrollLeft 0 value "abcdefghi\nxycd\nijklmno\nz"

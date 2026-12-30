@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+body { color: rgb(1, 1, 1); padding-left: 2px; --a: 3px; --b: 4px; --c: 5px; }
+.a { padding-left: var(--missing, inherit); color: var(--missing, initial); }
+.b { --a: var(--missing, initial); --b: var(--missing, inherit); --c: var(--missing, unset); padding-left: var(--a, 6px); }
+.c { --d: var(--missing, inherit); padding-left: var(--d, 7px); }
+</style>
+</head><body>
+<p class="a">a</p>
+<p class="b">b</p>
+<p class="c">c</p>
+</body></html>

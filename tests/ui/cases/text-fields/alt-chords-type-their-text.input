@@ -1,0 +1,6 @@
+focus #t
+key Alt+x
+key Alt+Shift+Y
+type a
+key Ctrl+Alt+z
+key Alt+Space

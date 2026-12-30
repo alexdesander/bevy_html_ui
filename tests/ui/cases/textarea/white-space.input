@@ -1,0 +1,6 @@
+focus #a
+type ab cd ef gh
+focus #b
+type ab cd ef gh
+focus #c
+type ab  cd ef gh

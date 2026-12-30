@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 100px; }
+#f > div { flex: 1; height: 5px; }
+#g { display: flex; width: 100px; }
+#g > div { flex: 1 1 0; height: 5px; }
+#g > :nth-child(odd) { flex-grow: 2.5; }
+#h { display: flex; width: 100px; }
+#h > div { width: 20px; flex-shrink: 1; height: 5px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a1"></div><div id="a2"></div><div id="a3"></div><div id="a4"></div><div id="a5"></div><div id="a6"></div><div id="a7"></div>
+</div>
+<div id="g">
+  <div id="b1"></div><div id="b2"></div><div id="b3"></div><div id="b4"></div><div id="b5"></div><div id="b6"></div><div id="b7"></div>
+</div>
+<div id="h">
+  <div id="c1"></div><div id="c2"></div><div id="c3"></div><div id="c4"></div><div id="c5"></div><div id="c6"></div><div id="c7"></div>
+</div>
+</body></html>

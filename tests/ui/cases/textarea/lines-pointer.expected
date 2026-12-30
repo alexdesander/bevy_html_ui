@@ -1,0 +1,342 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 106
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea, input { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 106
+    "\n"
+    textarea#t [cols="6" rows="5"] @ 0 0 141 106
+      "abcdef gh\nij kl\n\nmn"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 28 13 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 13 2
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  event dblclick 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 6 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 33 3
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 53 1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- down 18 53 left 2
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 12 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- move 38 93
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 19 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- up 38 93 left
+  event pointerup 0/1/1
+  event click 0/1/1
+  event dblclick 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 19 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 53 3
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 10 16 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 73 3
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 16 17 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- click 18 93 3
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 17 19 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- down 23 13 left
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- move 43 53
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 12 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- move 8 93
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 17 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- up 8 93 left
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 17 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- down 18 13 left 3
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 10 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- move 38 93
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 19 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"
+- up 38 93 left
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 19 forward scrollLeft 0 value "abcdef gh\nij kl\n\nmn"

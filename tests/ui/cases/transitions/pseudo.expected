@@ -1,0 +1,93 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 20
+  | width: 800px
+  | ::before background-color: rgba(0, 0, 0, 0)
+  head
+    | width: auto
+    | ::before background-color: rgba(0, 0, 0, 0)
+    "\n"
+    style
+      | width: auto
+      | ::before background-color: rgba(0, 0, 0, 0)
+      "\nhtml, body { width: 800px; }\nbody { margin: 0; }\n#a { width: 20px; height: 20px; }\n#a::before { content: \"\"; display: block; width: 10px; height: 10px; background-color: rgb(0, 0, 0); transition: background-color 400ms linear; }\n#a.on::before { background-color: rgb(255, 0, 0); }\n"
+    "\n"
+  body @ 0 0 800 20
+    | width: 800px
+    | ::before background-color: rgba(0, 0, 0, 0)
+    "\n"
+    div#a @ 0 0 20 20
+      | width: 20px
+      | ::before background-color: rgb(0, 0, 0)
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 width: 20px
+  | 0/1/1 ::before background-color: rgb(0, 0, 0)
+- class #a +on
+  event transitionrun 0/1/1 background-color 0 ::before
+  event transitionstart 0/1/1 background-color 0 ::before
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 width: 20px
+  | 0/1/1 ::before background-color: rgb(0, 0, 0)
+- wait 200
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 width: 20px
+  | 0/1/1 ::before background-color: rgb(128, 0, 0)
+- wait 300
+  event transitionend 0/1/1 background-color 0.4 ::before
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0 width: auto
+  | 0/0 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 width: auto
+  | 0/0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1 width: 800px
+  | 0/1 ::before background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 width: 20px
+  | 0/1/1 ::before background-color: rgb(255, 0, 0)

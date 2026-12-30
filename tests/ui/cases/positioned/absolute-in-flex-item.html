@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 400px; }
+#f > div { flex: 1; height: 100px; position: relative; }
+#a { position: absolute; right: 5px; top: 5px; width: 20px; height: 20px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="i1"></div>
+  <div id="i2">
+    <div id="a"></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,21 @@
+focus #a
+type x
+key Backspace
+type yz w
+key Ctrl+Backspace
+key Ctrl+Backspace
+focus #b
+key End
+key Backspace
+key Backspace
+type q
+key Delete
+key Backspace
+focus #c
+type abcde
+key Home
+key Delete
+key ArrowRight
+key Backspace
+key End
+key Ctrl+Backspace

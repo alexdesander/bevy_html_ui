@@ -1,0 +1,7 @@
+focus #t
+type ab
+key Enter
+type cd
+key Enter
+key Backspace
+key Enter

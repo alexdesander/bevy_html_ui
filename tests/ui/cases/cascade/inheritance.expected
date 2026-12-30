@@ -1,0 +1,115 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | font-weight: 400
+  | font-style: normal
+  | visibility: visible
+  | letter-spacing: normal
+  | word-spacing: 0px
+  | text-align: start
+  | white-space: normal
+  | padding-left: 0px
+  | border-top-width: 0px
+  | text-decoration-line: none
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | font-weight: 400
+    | font-style: normal
+    | visibility: visible
+    | letter-spacing: normal
+    | word-spacing: 0px
+    | text-align: start
+    | white-space: normal
+    | padding-left: 0px
+    | border-top-width: 0px
+    | text-decoration-line: none
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | font-weight: 400
+      | font-style: normal
+      | visibility: visible
+      | letter-spacing: normal
+      | word-spacing: 0px
+      | text-align: start
+      | white-space: normal
+      | padding-left: 0px
+      | border-top-width: 0px
+      | text-decoration-line: none
+      "\nbody { color: rgb(1, 2, 3); background-color: rgb(4, 5, 6); font-weight: 700; font-style: italic; visibility: hidden; letter-spacing: 2px; word-spacing: 3px; text-align: center; white-space: pre; padding-left: 4px; border: 1px solid; text-decoration: underline; }\n.v { visibility: visible; }\n"
+    "\n"
+  body
+    | color: rgb(1, 2, 3)
+    | background-color: rgb(4, 5, 6)
+    | font-weight: 700
+    | font-style: italic
+    | visibility: hidden
+    | letter-spacing: 2px
+    | word-spacing: 3px
+    | text-align: center
+    | white-space: pre
+    | padding-left: 4px
+    | border-top-width: 1px
+    | text-decoration-line: underline
+    "\n"
+    div
+      | color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      | font-weight: 700
+      | font-style: italic
+      | visibility: hidden
+      | letter-spacing: 2px
+      | word-spacing: 3px
+      | text-align: center
+      | white-space: pre
+      | padding-left: 0px
+      | border-top-width: 0px
+      | text-decoration-line: none
+      "div "
+      span
+        | color: rgb(1, 2, 3)
+        | background-color: rgba(0, 0, 0, 0)
+        | font-weight: 700
+        | font-style: italic
+        | visibility: hidden
+        | letter-spacing: 2px
+        | word-spacing: 3px
+        | text-align: center
+        | white-space: pre
+        | padding-left: 0px
+        | border-top-width: 0px
+        | text-decoration-line: none
+        "span"
+    "\n"
+    div.v
+      | color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      | font-weight: 700
+      | font-style: italic
+      | visibility: visible
+      | letter-spacing: 2px
+      | word-spacing: 3px
+      | text-align: center
+      | white-space: pre
+      | padding-left: 0px
+      | border-top-width: 0px
+      | text-decoration-line: none
+      "visible "
+      span
+        | color: rgb(1, 2, 3)
+        | background-color: rgba(0, 0, 0, 0)
+        | font-weight: 700
+        | font-style: italic
+        | visibility: visible
+        | letter-spacing: 2px
+        | word-spacing: 3px
+        | text-align: center
+        | white-space: pre
+        | padding-left: 0px
+        | border-top-width: 0px
+        | text-decoration-line: none
+        "span"
+    "\n\n"

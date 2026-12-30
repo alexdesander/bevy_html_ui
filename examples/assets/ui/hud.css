@@ -1,0 +1,84 @@
+@font-face { font-family: Adwaita; src: url(AdwaitaSans-Regular.ttf) }
+
+body {
+    font-family: Adwaita;
+    margin: 0;
+    font-size: 16px;
+    color: #edf9ff;
+}
+
+.plate {
+    position: absolute;
+    transform: translate(-50%, -100%) translateY(-20px);
+    padding: 4px 14px;
+    background: #071b28dd;
+    border-radius: 14px;
+    color: #ffda95;
+    pointer-events: none;
+}
+
+.panel, .map {
+    background: #081e2bf2;
+    border: 1px solid #47707e;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px #04182766;
+}
+
+.stats, .scores {
+    position: absolute;
+    left: 24px;
+    padding: 12px 18px;
+}
+
+.stats { top: 24px; width: 240px; }
+.scores { bottom: 24px; width: 174px; }
+h2 { font-size: 18px; margin: 2px 0 10px; }
+.row { display: flex; justify-content: space-between; line-height: 1.6; }
+span { color: #ffda95; }
+
+.track {
+    background: #274452;
+    margin: 4px 0 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.health { height: 10px; background: linear-gradient(90deg, #ef635e, #ffa978); }
+.mana { height: 10px; background: linear-gradient(90deg, #318bdb, #8ee6fd); }
+
+.map {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+}
+
+.abilities {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.spell {
+    position: relative;
+    overflow: hidden;
+    width: 88px;
+    padding: 12px 0;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.spell > * { position: relative; }
+
+.charge {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(#318bdb22, #318bdb99);
+}

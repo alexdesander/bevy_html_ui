@@ -1,0 +1,73 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 13.4px; height: 35px; padding: 1.4px 1.3px 0.7px 2.6px; }\n#d0 { left: 2.3px; top: 2.6px; border: 3px none #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d1 { left: 26.6px; top: 2.6px; border: 3px none rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d2 { left: 51.4px; top: 2.6px; border: solid; border-width: 0 2px; border-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080 #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d3 { left: 75.7px; top: 2.6px; border: solid; border-width: 0 2px; border-color: #080 #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d4 { left: 100.3px; top: 2.6px; border: solid; border-width: 3px 0 2px; border-color: #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d5 { left: 124.6px; top: 2.6px; border: solid; border-width: 3px 0 2px; border-color: rgba(0, 0, 0, 0.2) #080 #080 rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d6 { left: 149.4px; top: 2.6px; border: solid #080; border-width: 2px 0 0 3px; border-style: none solid solid none; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d7 { left: 173.7px; top: 2.6px; border: 2px solid transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box border-box }\n#d8 { left: 2.3px; top: 51.3px; border: 3px none #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d9 { left: 26.6px; top: 51.3px; border: 3px none rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d10 { left: 51.4px; top: 51.3px; border: solid; border-width: 0 2px; border-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080 #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d11 { left: 75.7px; top: 51.3px; border: solid; border-width: 0 2px; border-color: #080 #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d12 { left: 100.3px; top: 51.3px; border: solid; border-width: 3px 0 2px; border-color: #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d13 { left: 124.6px; top: 51.3px; border: solid; border-width: 3px 0 2px; border-color: rgba(0, 0, 0, 0.2) #080 #080 rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d14 { left: 149.4px; top: 51.3px; border: solid #080; border-width: 2px 0 0 3px; border-style: none solid solid none; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d15 { left: 173.7px; top: 51.3px; border: 2px solid transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 7px space padding-box border-box }\n#d16 { left: 2.3px; top: 100.7px; border: 3px none #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d17 { left: 26.6px; top: 100.7px; border: 3px none rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d18 { left: 51.4px; top: 100.7px; border: solid; border-width: 0 2px; border-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080 #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d19 { left: 75.7px; top: 100.7px; border: solid; border-width: 0 2px; border-color: #080 #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d20 { left: 100.3px; top: 100.7px; border: solid; border-width: 3px 0 2px; border-color: #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d21 { left: 124.6px; top: 100.7px; border: solid; border-width: 3px 0 2px; border-color: rgba(0, 0, 0, 0.2) #080 #080 rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d22 { left: 149.4px; top: 100.7px; border: solid #080; border-width: 2px 0 0 3px; border-style: none solid solid none; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d23 { left: 173.7px; top: 100.7px; border: 2px solid transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 7px round padding-box border-box }\n#d24 { left: 2.3px; top: 149.4px; border: 3px none #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d25 { left: 26.6px; top: 149.4px; border: 3px none rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d26 { left: 51.4px; top: 149.4px; border: solid; border-width: 0 2px; border-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080 #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d27 { left: 75.7px; top: 149.4px; border: solid; border-width: 0 2px; border-color: #080 #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d28 { left: 100.3px; top: 149.4px; border: solid; border-width: 3px 0 2px; border-color: #080 rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.2) #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d29 { left: 124.6px; top: 149.4px; border: solid; border-width: 3px 0 2px; border-color: rgba(0, 0, 0, 0.2) #080 #080 rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d30 { left: 149.4px; top: 149.4px; border: solid #080; border-width: 2px 0 0 3px; border-style: none solid solid none; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n#d31 { left: 173.7px; top: 149.4px; border: 2px solid transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 7px no-repeat content-box padding-box }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 2.296875 2.59375 17.28125 37.078125
+    "\n"
+    div#d1 @ 26.59375 2.59375 17.28125 37.078125
+    "\n"
+    div#d2 @ 51.390625 2.59375 21.28125 37.078125
+    "\n"
+    div#d3 @ 75.6875 2.59375 21.28125 37.078125
+    "\n"
+    div#d4 @ 100.296875 2.59375 17.28125 42.078125
+    "\n"
+    div#d5 @ 124.59375 2.59375 17.28125 42.078125
+    "\n"
+    div#d6 @ 149.390625 2.59375 17.28125 37.078125
+    "\n"
+    div#d7 @ 173.6875 2.59375 21.28125 41.078125
+    "\n"
+    div#d8 @ 2.296875 51.296875 17.28125 37.078125
+    "\n"
+    div#d9 @ 26.59375 51.296875 17.28125 37.078125
+    "\n"
+    div#d10 @ 51.390625 51.296875 21.28125 37.078125
+    "\n"
+    div#d11 @ 75.6875 51.296875 21.28125 37.078125
+    "\n"
+    div#d12 @ 100.296875 51.296875 17.28125 42.078125
+    "\n"
+    div#d13 @ 124.59375 51.296875 17.28125 42.078125
+    "\n"
+    div#d14 @ 149.390625 51.296875 17.28125 37.078125
+    "\n"
+    div#d15 @ 173.6875 51.296875 21.28125 41.078125
+    "\n"
+    div#d16 @ 2.296875 100.6875 17.28125 37.078125
+    "\n"
+    div#d17 @ 26.59375 100.6875 17.28125 37.078125
+    "\n"
+    div#d18 @ 51.390625 100.6875 21.28125 37.078125
+    "\n"
+    div#d19 @ 75.6875 100.6875 21.28125 37.078125
+    "\n"
+    div#d20 @ 100.296875 100.6875 17.28125 42.078125
+    "\n"
+    div#d21 @ 124.59375 100.6875 17.28125 42.078125
+    "\n"
+    div#d22 @ 149.390625 100.6875 17.28125 37.078125
+    "\n"
+    div#d23 @ 173.6875 100.6875 21.28125 41.078125
+    "\n"
+    div#d24 @ 2.296875 149.390625 17.28125 37.078125
+    "\n"
+    div#d25 @ 26.59375 149.390625 17.28125 37.078125
+    "\n"
+    div#d26 @ 51.390625 149.390625 21.28125 37.078125
+    "\n"
+    div#d27 @ 75.6875 149.390625 21.28125 37.078125
+    "\n"
+    div#d28 @ 100.296875 149.390625 17.28125 42.078125
+    "\n"
+    div#d29 @ 124.59375 149.390625 17.28125 42.078125
+    "\n"
+    div#d30 @ 149.390625 149.390625 17.28125 37.078125
+    "\n"
+    div#d31 @ 173.6875 149.390625 21.28125 41.078125
+    "\n\n\n"

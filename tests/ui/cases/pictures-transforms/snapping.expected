@@ -1,0 +1,41 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n.o { width: 50px; height: 50px; background: #ddd; }\n.i { left: 10.3px; top: 5.6px; width: 20.4px; height: 15.5px; background: #363; border: 1px solid #000; }\n.i + .i { left: 12.5px; top: 30.5px; width: 10.5px; height: 10.5px; background: #636; }\n#a { left: 5.4px; top: 5.6px; transform: translate(3px, 2px); }\n#b { left: 70.4px; top: 5.6px; transform: translate(3.5px, 2.25px); }\n#c { left: 135.4px; top: 10.6px; transform: scale(1.1); }\n#d { left: 5.4px; top: 75.6px; transform: scale(2); transform-origin: 0 0; width: 30px; height: 25px; }\n#e { left: 80.7px; top: 75.6px; transform: rotate(90deg); }\n#f { left: 140.5px; top: 75.5px; transform: rotate(10deg); }\n#g { left: 80.3px; top: 140.3px; transform: scale(0.75) translate(0.5px, 0.5px); }\n#h { left: 140.3px; top: 140.7px; transform: scale(1); }\n"
+    "\n"
+  body
+    "\n"
+    div#a.o
+      div.i
+      div.i
+    "\n"
+    div#b.o
+      div.i
+      div.i
+    "\n"
+    div#c.o
+      div.i
+      div.i
+    "\n"
+    div#d.o
+      div.i
+      div.i
+    "\n"
+    div#e.o
+      div.i
+      div.i
+    "\n"
+    div#f.o
+      div.i
+      div.i
+    "\n"
+    div#g.o
+      div.i
+      div.i
+    "\n"
+    div#h.o
+      div.i
+      div.i
+    "\n\n"

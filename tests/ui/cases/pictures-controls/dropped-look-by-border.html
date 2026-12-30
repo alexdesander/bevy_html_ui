@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- Each author border, border-radius and border-image property drops the default look of a button, text field and select, as recorded from Chromium. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+div { height: 22px; }
+input, button, select { font: 10px Ahem; margin: 2px 4px; vertical-align: top; color: rgb(0, 0, 0); }
+.r0 * { border-image-source: none }
+.r1 * { border-image-slice: 100% }
+.r2 * { border-image-width: 1 }
+.r3 * { border-image-outset: 0 }
+.r4 * { border-image-repeat: stretch }
+.r5 * { border-top-left-radius: 5px }
+.r6 * { border-top-width: 4px }
+.r7 * { border-left-style: solid }
+.r8 * { border-bottom-color: rgb(0, 150, 0) }
+</style>
+</head><body>
+<div class="r0"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r1"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r2"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r3"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r4"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r5"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r6"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r7"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+<div class="r8"><button>ab</button><input size="3" value="x"><select><option>xx</option></select></div>
+</body></html>

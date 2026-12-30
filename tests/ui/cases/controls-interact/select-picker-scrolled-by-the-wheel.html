@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A picker that fills the room below its select with its border box and scrolls inside, scrolled by the wheel: points on its top border hit only the select before the scroll, and the options that meet the square of the point after it, as hit testing clips its content to its border box; points just inside its padding box hit the option there. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 20px; top: 250px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="s"><option>a0</option><option>a1</option><option>a2</option><option>a3</option><option>a4</option><option>a5</option><option>a6</option><option>a7</option><option>a8</option><option>a9</option><option>b0</option><option>b1</option><option>b2</option><option>b3</option><option>b4</option><option>b5</option><option>b6</option><option>b7</option><option>b8</option><option>b9</option><option>c0</option><option>c1</option><option>c2</option><option>c3</option></select>
+</body></html>

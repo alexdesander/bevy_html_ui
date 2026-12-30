@@ -1,0 +1,53 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 76
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; background: white; }\ninput { appearance: none; display: block; margin: 20px 10px; width: 160px; }\ninput::-webkit-slider-runnable-track { height: 8px; background: rgb(120, 120, 120); }\ninput::-webkit-slider-runnable-track:hover { background: rgb(120, 0, 120); }\ninput::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -6px; background: rgb(0, 120, 0); }\ninput::-webkit-slider-thumb:hover { background: rgb(200, 0, 0); }\ninput::-webkit-slider-thumb:active { background: rgb(0, 0, 200); }\ninput:hover { background: rgb(255, 230, 200); }\n"
+    "\n"
+  body @ 0 20 800 36
+    input [type="range" value="50"] @ 10 20 160 8
+    input [type="range" value="0"] @ 10 48 160 8
+    "\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/0 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/0 value "50"
+  control 0/1/1 value "0"
+- down 40 24 left
+  event pointerover 0/1/0
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/0
+  event pointerdown 0/1/0
+  event input 0/1/0
+  event focus 0/1/0
+  event focusin 0/1/0
+  :hover 0 0/1 0/1/0
+  :active 0 0/1 0/1/0
+  :focus 0/1/0
+  :focus-visible
+  :focus-within 0 0/1 0/1/0
+  activeElement 0/1/0
+  at 0/1/0 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/0 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/0 value "14"
+  control 0/1/1 value "0"

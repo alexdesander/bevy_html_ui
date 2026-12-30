@@ -1,0 +1,198 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 10
+  | margin-left: 0px
+  | opacity: 1
+  head
+    | margin-left: 0px
+    | opacity: 1
+    "\n"
+    style
+      | margin-left: 0px
+      | opacity: 1
+      "\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; }\n@keyframes w { from { margin-left: 10px; } to { margin-left: 60px; } }\n#a { margin-left: 20px; opacity: 1; transition: margin-left 300ms linear, opacity 300ms linear; animation: w 400ms linear; }\n@starting-style { #a { opacity: 0; } }\n#b { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }\n@starting-style { #b { margin-left: 30px; } }\n#c { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }\n#d { margin-left: 20px; transition: margin-left 300ms linear; animation: w 400ms linear; }\n#d.far { margin-left: 50px; }\n"
+    "\n"
+  body @ 0 0 800 10
+    | margin-left: 0px
+    | opacity: 1
+    "\n"
+    div#a [style="display: none"]
+      | margin-left: 20px
+      | opacity: 1
+    div#b [style="display: none"]
+      | margin-left: 20px
+      | opacity: 1
+    div#c [style="display: none"]
+      | margin-left: 20px
+      | opacity: 1
+    div#d @ 10 0 10 10
+      | margin-left: 10px
+      | opacity: 1
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/4 w 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 20px
+  | 0/1/1 opacity: 1
+  | 0/1/2 margin-left: 20px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 20px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 10px
+  | 0/1/4 opacity: 1
+- show #a
+  event transitionrun 0/1/1 opacity 0
+  event transitionstart 0/1/1 opacity 0
+  event animationstart 0/1/1 w 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 10px
+  | 0/1/1 opacity: 0
+  | 0/1/2 margin-left: 20px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 20px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 10px
+  | 0/1/4 opacity: 1
+- show #b
+  event animationstart 0/1/2 w 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 10px
+  | 0/1/1 opacity: 0
+  | 0/1/2 margin-left: 10px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 20px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 10px
+  | 0/1/4 opacity: 1
+- show #c
+  event animationstart 0/1/3 w 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 10px
+  | 0/1/1 opacity: 0
+  | 0/1/2 margin-left: 10px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 10px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 10px
+  | 0/1/4 opacity: 1
+- class #d +far
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 10px
+  | 0/1/1 opacity: 0
+  | 0/1/2 margin-left: 10px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 10px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 10px
+  | 0/1/4 opacity: 1
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 22.5px
+  | 0/1/1 opacity: 0.333333
+  | 0/1/2 margin-left: 22.5px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 22.5px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 22.5px
+  | 0/1/4 opacity: 1
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 margin-left: 0px
+  | 0 opacity: 1
+  | 0/0 margin-left: 0px
+  | 0/0 opacity: 1
+  | 0/0/1 margin-left: 0px
+  | 0/0/1 opacity: 1
+  | 0/1 margin-left: 0px
+  | 0/1 opacity: 1
+  | 0/1/1 margin-left: 35px
+  | 0/1/1 opacity: 0.666667
+  | 0/1/2 margin-left: 35px
+  | 0/1/2 opacity: 1
+  | 0/1/3 margin-left: 35px
+  | 0/1/3 opacity: 1
+  | 0/1/4 margin-left: 35px
+  | 0/1/4 opacity: 1

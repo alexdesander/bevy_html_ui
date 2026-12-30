@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 0 0 4px; width: 105px } .a::before { content: "one two " } .a::after { content: " three four" } .g::before { content: "ab" } .g::after { content: "cd" }
+</style>
+</head>
+<body>
+<p class="a">x y z</p>
+<p class="a">longword</p>
+<p class="g">wxyz</p>
+<p>m <span class="g">n o</span> p</p>
+<p><span class="a">k</span></p>
+</body>
+</html>

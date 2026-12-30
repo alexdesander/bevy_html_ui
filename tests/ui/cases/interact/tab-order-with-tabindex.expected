@@ -1,0 +1,157 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 222
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv, a, button { display: block; width: 50px; height: 20px; margin: 2px; }\n.gone { display: none; } .hidden { visibility: hidden; }\n"
+    "\n"
+  body @ 0 2 800 218
+    "\n"
+    div#z1 [tabindex="0"] @ 2 2 50 20
+    "\n"
+    button#b1 @ 2 24 50 20
+    "\n"
+    div#p2 [tabindex="2"] @ 2 46 50 20
+    "\n"
+    div#n [tabindex="-1"] @ 2 68 50 20
+    "\n"
+    a#l [href="#x"] @ 2 90 50 20
+    "\n"
+    div#p1 [tabindex="1"] @ 2 112 50 20
+    "\n"
+    button#g.gone
+    "\n"
+    div#h.hidden [tabindex="0"] @ 2 134 50 20
+    "\n"
+    div.gone
+      div#gc [tabindex="0"]
+    "\n"
+    a#nohref @ 2 156 50 20
+    "\n"
+    div#p1b [tabindex="1"] @ 2 178 50 20
+    "\n"
+    div#z2 [tabindex="0"] @ 2 200 50 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- key Tab
+  event keydown 0/1
+  event focus 0/1/11
+  event focusin 0/1/11
+  event keyup 0/1/11
+  :hover
+  :active
+  :focus 0/1/11
+  :focus-visible 0/1/11
+  :focus-within 0 0/1 0/1/11
+  activeElement 0/1/11
+- key Tab
+  event keydown 0/1/11
+  event blur 0/1/11
+  event focusout 0/1/11
+  event focus 0/1/21
+  event focusin 0/1/21
+  event keyup 0/1/21
+  :hover
+  :active
+  :focus 0/1/21
+  :focus-visible 0/1/21
+  :focus-within 0 0/1 0/1/21
+  activeElement 0/1/21
+- key Tab
+  event keydown 0/1/21
+  event blur 0/1/21
+  event focusout 0/1/21
+  event focus 0/1/5
+  event focusin 0/1/5
+  event keyup 0/1/5
+  :hover
+  :active
+  :focus 0/1/5
+  :focus-visible 0/1/5
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+- key Tab
+  event keydown 0/1/5
+  event blur 0/1/5
+  event focusout 0/1/5
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+- key Tab
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+- key Tab
+  event keydown 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/9
+  event focusin 0/1/9
+  event keyup 0/1/9
+  :hover
+  :active
+  :focus 0/1/9
+  :focus-visible 0/1/9
+  :focus-within 0 0/1 0/1/9
+  activeElement 0/1/9
+- key Tab
+  event keydown 0/1/9
+  event blur 0/1/9
+  event focusout 0/1/9
+  event focus 0/1/23
+  event focusin 0/1/23
+  event keyup 0/1/23
+  :hover
+  :active
+  :focus 0/1/23
+  :focus-visible 0/1/23
+  :focus-within 0 0/1 0/1/23
+  activeElement 0/1/23
+- key Shift+Tab
+  event keydown 0/1/23
+  event blur 0/1/23
+  event focusout 0/1/23
+  event focus 0/1/9
+  event focusin 0/1/9
+  event keyup 0/1/9
+  :hover
+  :active
+  :focus 0/1/9
+  :focus-visible 0/1/9
+  :focus-within 0 0/1 0/1/9
+  activeElement 0/1/9
+- key Shift+Tab
+  event keydown 0/1/9
+  event blur 0/1/9
+  event focusout 0/1/9
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3

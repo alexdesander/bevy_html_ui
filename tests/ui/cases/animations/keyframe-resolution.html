@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Keyframe resolution: a property missing at 0% or 100% takes the element's value there, keyframes with the same offset merge (the later declaration wins), keyframe lists and per-keyframe easing, an !important declaration in a keyframe ignored, an !important declaration of the element winning over the animation, var() in a keyframe resolved on the element, shorthands expanded, the last @keyframes of a name winning (also one in an @media that applies), and animation-timing-function: inherit in a keyframe. -->
+<html><head>
+<style>
+@keyframes missing { 50% { width: 100px; } }
+@keyframes merged { from { width: 0px; height: 0px; } 50% { width: 10px; } 50% { height: 40px; width: 20px; } to { width: 40px; height: 0px; } }
+@keyframes list { from, 50% { width: 10px; animation-timing-function: steps(2, end); } to { width: 50px; } }
+@keyframes important { from { width: 0px; height: 30px !important; } to { width: 40px; height: 30px; } }
+@keyframes vars { from { width: var(--w); margin: var(--m) 0px; } to { width: 0px; margin: 0px; } }
+@keyframes last { from { width: 1px; } to { width: 2px; } }
+@keyframes last { from { width: 10px; } to { width: 90px; } }
+@media (min-width: 100px) { @keyframes media { from { height: 20px; } to { height: 60px; } } }
+@media (max-width: 100px) { @keyframes media { from { height: 0px; } to { height: 1px; } } }
+html, body { width: 800px; height: 300px; }
+body { margin: 0; }
+div { width: 60px; height: 10px; margin: 0px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }
+#a { animation-name: missing; }
+#b { animation-name: merged; }
+#c { animation-name: list; }
+#d { animation-name: important; height: 5px !important; }
+#e { animation-name: vars; --w: 80px; --m: 6px; }
+#f { animation-name: last; }
+#g { animation-name: media; }
+@keyframes inherited { from { width: 0px; animation-timing-function: inherit; } to { width: 40px; } }
+#hp { animation-timing-function: steps(2, end); }
+#h { animation-name: inherited; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+<div id="hp"><div id="h"></div></div>
+</body></html>

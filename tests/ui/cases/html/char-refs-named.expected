@@ -1,0 +1,17 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    p
+      "& < > \" ' a b © ® ™ … — –"
+    "\n"
+    p
+      "‘q’ “q” «q» • · × ÷ − ±"
+    "\n"
+    p
+      "≤ ≥ ≠ ∞ ° ½ € £ ¥ ← → ♥ ✓ ‡"
+    "\n"
+    p
+      "soft­hyphen zero‍width‌joiners"
+    "\n\n"

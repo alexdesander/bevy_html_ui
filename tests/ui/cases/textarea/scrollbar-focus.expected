@@ -1,0 +1,185 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 372
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px Ahem; }\ntextarea { font: 20px Ahem; display: block; }\nlabel { display: block; }\n"
+    "\n"
+  body @ 0 0 800 372
+    "\n"
+    textarea#t [cols="6" rows="8"] @ 0 0 141 166
+      "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+    "\n"
+    textarea#u [cols="6" rows="8"] @ 0 166 141 166
+      "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+    "\n"
+    div#d @ 0 332 800 20
+      "plain" @ 0 332 100 20
+    "\n"
+    label#l [for="t"] @ 0 352 800 20
+      "label" @ 0 352 100 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- click 133 120 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 143
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- click 133 286 1
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1/3
+  event pointerenter 0/1/3
+  event pointerdown 0/1/3
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  event pointerup 0/1/3
+  event scroll 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 0 143
+  offset 0/1/3 0 143
+  at 0/1/3 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- click 133 186 1
+  event pointerdown 0/1/3
+  event pointerup 0/1/3
+  event scroll 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 0 143
+  at 0/1/3 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- click 10 341 1
+  event pointerout 0/1/3
+  event pointerleave 0/1/3
+  event pointerover 0/1/5
+  event pointerenter 0/1/5
+  event pointerdown 0/1/5
+  event blur 0/1/3
+  event focusout 0/1/3
+  event pointerup 0/1/5
+  event click 0/1/5
+  :hover 0 0/1 0/1/5
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 143
+  at 0/1/5 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+- click 133 30 1
+  event pointerout 0/1/5
+  event pointerleave 0/1/5
+  event pointerover 0/1/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event scroll 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"
+  control 0/1/3 scrollLeft 0 value "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt"

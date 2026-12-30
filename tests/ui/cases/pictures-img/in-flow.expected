@@ -1,0 +1,29 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 140
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative; font: 20px/1 Ahem }\nimg { image-rendering: pixelated }\n.r { position: relative; left: 4px; top: 6px }\n.c { width: 90px; height: 30px; background-color: #ccc; margin: 4px; overflow: hidden }\n.f { display: flex; gap: 3px; width: 190px; height: 40px; background-color: #eee; align-items: center }\np { margin: 4px; font: 20px/1 Ahem; color: transparent; width: 180px; background-color: #def }\n"
+    "\n"
+  "\n"
+  body @ 0 4 800 132
+    "\n"
+    p @ 4 4 180 20
+      "a" @ 4 4 20 20
+      img [src="wide.png"] @ 24 12 24 8
+      "b" @ 48 4 20 20
+      img [src="leaf.png" style="vertical-align: middle"] @ 68 4 16 16
+      "c" @ 84 4 20 20
+      img.r [src="tile.png"] @ 108 18 8 8
+    "\n"
+    div.c @ 4 28 90 30
+      img [src="picture.png" style="display: block"] @ 4 28 64 48
+    "\n"
+    div.f @ 0 62 190 40
+      img [src="tile.png"] @ 0 78 8 8
+      img [src="wide.png" style="flex: 1; height: 20px"] @ 11 72 122.671875 20
+      img [src="picture.png" style="height: 100%"] @ 136.671875 62 53.328125 40
+    "\n"
+    div.c @ 4 106 90 30
+      img [src="picture.png" style="width: 100%"] @ 4 106 90 67.5
+    "\n\n\n"

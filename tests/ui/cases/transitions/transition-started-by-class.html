@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Transitions started by a class step: opacity 1s linear and width 400ms ease after 100ms, sampled after waits; the class removed after 700ms cancels and reverses the opacity transition (in a shortened time) and starts the width transition back; transitionrun, transitionstart, transitionend and transitioncancel with their elapsed times. -->
+<html><head>
+<style>
+html, body { width: 800px; }
+body { margin: 0; }
+#a { width: 10px; height: 10px; opacity: 1; background: rgb(0, 0, 255); transition: opacity 1s linear, width 400ms linear 100ms; }
+#a.on { opacity: 0; width: 50px; }
+</style>
+</head><body>
+<div id="a"></div>
+</body></html>

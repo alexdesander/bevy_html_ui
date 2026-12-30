@@ -1,0 +1,8 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  "\n  \t\n"
+  body
+    p
+      "text"
+    "\n"

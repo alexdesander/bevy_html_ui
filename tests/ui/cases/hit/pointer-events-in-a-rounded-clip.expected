@@ -1,0 +1,18 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 140
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px Ahem; }\n#clip { margin: 20px; width: 100px; height: 100px; overflow: hidden; border-radius: 40px; pointer-events: none; background: red; }\n#in { pointer-events: auto; width: 200px; height: 200px; background: blue; }\n"
+    "\n"
+  body @ 0 20 800 100
+    "\n"
+    div#clip @ 20 20 100 100
+      div#in @ 20 20 200 200
+    "\n\n"
+at 22 22: 0/1 0
+at 30 30: 0/1 0
+at 70 70: 0/1/1/0 0/1 0
+at 118 118: 0/1 0
+at 110 60: 0/1/1/0 0/1 0
+at 125 60: 0/1 0

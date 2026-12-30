@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- A customizable select near the right edge of the viewport whose options are wider than it: its picker, with no room right of the select's left edge, ends at the select's right edge; another whose picker is wider than the viewport. The points hit the options and the pickers' borders. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }
+#a { left: 700px; }
+#b { left: 20px; top: 300px; width: 30px; }
+#b option { width: 900px; }
+option::checkmark { content: "x"; }
+</style>
+</head><body>
+<select id="a"><option>aaaaaaaaaaaaaaa</option><option>aaaaaaaaaaaaaaa</option><option>aaaaaaaaaaaaaaa</option></select><select id="b"><option>b</option></select>
+</body></html>

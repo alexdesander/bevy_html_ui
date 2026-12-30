@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 300px; height: 100px; padding: 10px; }
+#f > div { width: 50px; height: 20px; position: relative; }
+#a { left: 10%; top: 10%; }
+#b { right: 10%; bottom: 10%; }
+#c { left: 5px; right: 100px; top: -5px; }
+#g { display: flex; width: 300px; }
+#d { position: relative; width: 50px; height: 20px; top: 50%; left: 50%; }
+#e { position: relative; width: 50px; top: 50%; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"></div>
+  <div id="b"></div>
+  <div id="c"></div>
+</div>
+<div id="g">
+  <div id="d"></div>
+  <div id="e"></div>
+</div>
+</body></html>

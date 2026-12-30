@@ -1,0 +1,61 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | opacity: 1
+  head
+    | color: rgb(0, 0, 0)
+    | opacity: 1
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | opacity: 1
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n@starting-style { #p0 { color: rgb(255, 0, 0); opacity: 0.5; } }\n#p1 { color: rgb(0, 0, 9); @starting-style { color: rgb(255, 0, 0); opacity: 0.25; } opacity: 0.75; }\n@media all { @starting-style { #p2 { color: rgb(255, 0, 0); } } #p2 { opacity: 0.5; } }\n@keyframes k { from { color: rgb(255, 0, 0); } to { opacity: 0; } }\n#p3 { color: rgb(0, 9, 0); }\n@keyframes { from { color: red } }\n#p4 { opacity: 0.5; }\n@keyframes 1bad { from { color: red } }\n#p5 { opacity: 0.5; }\n@keyframes \"quoted\" { 50% { color: red } }\n#p6 { opacity: 0.5; }\n#p7 { @keyframes inner { from { color: red } } opacity: 0.5; }\n@starting-style { @media all { #p8 { color: rgb(255, 0, 0); } } }\n#p8 { opacity: 0.5; }\n@starting-style bad { #p9 { color: rgb(255, 0, 0); } }\n#p9 { opacity: 0.5; }\n@-webkit-keyframes w { from { color: red } }\n#p10 { opacity: 0.5; }\n"
+    "\n"
+  body
+    | color: rgb(1, 2, 3)
+    | opacity: 1
+    "\n"
+    p#p0
+      | color: rgb(1, 2, 3)
+      | opacity: 1
+    "\n"
+    p#p1
+      | color: rgb(0, 0, 9)
+      | opacity: 0.75
+    "\n"
+    p#p2
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p3
+      | color: rgb(0, 9, 0)
+      | opacity: 1
+    "\n"
+    p#p4
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p5
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p6
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p7
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p8
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p9
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n"
+    p#p10
+      | color: rgb(1, 2, 3)
+      | opacity: 0.5
+    "\n\n"

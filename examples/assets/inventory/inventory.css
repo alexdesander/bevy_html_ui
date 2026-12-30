@@ -1,0 +1,126 @@
+/* One pixel of the art is 3 px. Jersey 10 is sharp at multiples of 10 px. */
+@font-face { font-family: Jersey; src: url(Jersey10.ttf) }
+
+body {
+    margin: 0;
+    font: 20px/20px Jersey;
+    color: #4a2a1c;
+}
+
+.table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 100vh;
+    background: url(floor.png) 0 0 / 96px 96px;
+    image-rendering: pixelated;
+}
+
+/* Windows */
+section {
+    position: relative;
+    padding: 24px 15px 12px;
+    border: 24px solid;
+    border-image: url(frame.png) 8 fill / 24px;
+}
+
+h1 {
+    position: absolute;
+    top: -36px;
+    left: 50%;
+    width: 168px;
+    margin: 0 0 0 -84px;
+    box-sizing: border-box;
+    padding: 6px 0 9px;
+    border: 9px solid;
+    border-image: url(button.png) 3 fill / 9px;
+    color: #f6e2a8;
+    font-size: 30px;
+    font-weight: normal;
+    line-height: 21px;
+    text-align: center;
+}
+
+.grid { display: flex; flex-wrap: wrap; gap: 6px; }
+.chest { width: 234px; }
+.bag { width: 294px; }
+.worn { width: 54px; }
+.sides { display: flex; gap: 21px; }
+
+footer { display: flex; align-items: center; gap: 21px; height: 42px; margin-top: 12px; }
+footer button { margin-left: auto; }
+footer strong { font-weight: normal; color: #93283a; }
+
+button {
+    padding: 0 9px 6px;
+    border: 9px solid;
+    border-image: url(button.png) 3 fill / 9px;
+    background: none;
+    color: #f6e2a8;
+    font: inherit;
+    cursor: pointer;
+}
+button:hover, button:focus { border-image-source: url(button-lit.png); color: #4a2a1c; }
+button:active { transform: translateY(3px); }
+
+/* Slots and items */
+.slot {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    background: url(slot.png) 0 0 / 54px 54px;
+    cursor: grab;
+}
+.slot:hover, .fits { background-image: url(slot-lit.png); }
+.dragging, .dragging .slot { cursor: none; }
+
+.icon {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 48px;
+    height: 48px;
+    background: url(items.png) 0 0 / 768px 48px;
+    animation: land 160ms ease-out;
+}
+.hint { opacity: 0.22; animation: none; }
+@keyframes land { from { transform: translateY(-9px) } 60% { transform: translateY(3px) } }
+
+.slot b, .held b {
+    position: absolute;
+    right: 3px;
+    bottom: 2px;
+    padding: 0 3px;
+    background: #2b1a1e;
+    color: #fff6e0;
+    font-weight: normal;
+    line-height: 16px;
+}
+
+/* What follows the pointer */
+.held, .tip { position: absolute; pointer-events: none; }
+.held { width: 54px; height: 54px; margin: -27px 0 0 -27px; }
+.held .icon { animation: lift 120ms ease-out forwards; }
+@keyframes lift { to { transform: translateY(-6px) scale(1.25) } }
+
+.tip {
+    --x: 18px;
+    --y: 18px;
+    width: 210px;
+    transform: translate(var(--x), var(--y));
+    padding: 3px 9px 6px;
+    border: 6px solid;
+    border-image: url(tip.png) 2 fill / 6px;
+    color: #ecd6a6;
+}
+.tip.left { --x: calc(-100% - 12px); }
+.tip.above { --y: calc(-100% - 12px); }
+.tip h2 { margin: 0 0 3px; font-size: 30px; font-weight: normal; line-height: 27px; color: #fff6e0; }
+.tip p { margin: 9px 0; color: #b99c7a; }
+.rare h2 { color: #7fd0ec; }
+.epic h2 { color: #c69cf0; }
+.kind { margin-bottom: 9px; color: #b99c7a; }
+.better { color: #a9cf62; }
+.worse { color: #f58f7a; }
+.worth { color: #f4c542; }

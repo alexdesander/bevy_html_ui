@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+.f { display: flex; flex-wrap: wrap; width: 100px; height: 50px; margin-bottom: 60px; }
+.f > div { width: 60px; height: 40px; }
+#f1 { align-content: center; }
+#f2 { align-content: space-between; }
+#f3 { align-content: space-around; }
+#f4 { align-content: space-evenly; }
+#f5 { align-content: flex-end; }
+#f6 { align-content: stretch; }
+</style>
+</head><body>
+<div class="f" id="f1"><div id="a1"></div><div id="b1"></div></div>
+<div class="f" id="f2"><div id="a2"></div><div id="b2"></div></div>
+<div class="f" id="f3"><div id="a3"></div><div id="b3"></div></div>
+<div class="f" id="f4"><div id="a4"></div><div id="b4"></div></div>
+<div class="f" id="f5"><div id="a5"></div><div id="b5"></div></div>
+<div class="f" id="f6"><div id="a6"></div><div id="b6"></div></div>
+</body></html>

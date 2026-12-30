@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.b { display: block; }
+.over { margin-top: -20px; width: 60px; height: 30px; background-color: lime; }
+.r { border-radius: 24px; }
+.p { position: absolute; left: 200px; top: 0; }
+.q { position: absolute; left: 220px; top: 20px; width: 50px; height: 50px; }
+</style>
+</head><body>
+<img src="picture.png" class="b" id="a"><div class="over" id="b"></div>
+<p id="c">a<img src="picture.png" id="d" style="padding: 5px">b</p>
+<div class="over" id="e"></div>
+<div style="display: flex" id="f"><img src="picture.png" id="g"><img src="wide.png" id="h" style="margin-left: -20px"></div>
+<img src="picture.png" class="b r" id="i">
+<div id="j"><img src="picture.png" id="k" style="visibility: hidden"><img id="l" width="20" height="20"><img src="wide.png" class="b" id="m" style="position: relative; z-index: -1; top: -20px"></div>
+<img src="picture.png" class="p" id="n"><div class="q" id="o"></div>
+<img src="picture.png" id="s" style="overflow: visible; object-fit: none; width: 10px; height: 10px; position: absolute; left: 300px; top: 100px">
+</body></html>

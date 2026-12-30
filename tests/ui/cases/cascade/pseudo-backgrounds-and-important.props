@@ -1,0 +1,16 @@
+::before content
+::before color
+::before background-color
+::before background-image
+::before border-top-width
+::before white-space
+::before text-decoration-line
+::before z-index
+::after content
+::after color
+::after background-color
+::after background-image
+::after border-top-width
+::after white-space
+::after text-decoration-line
+::after z-index

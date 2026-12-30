@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative; font: 20px/1 Ahem }\nimg { position: absolute; width: 44px; height: 44px; background-color: #ddd; image-rendering: pixelated }\n#b0 { left: 4px; top: 4px; object-fit: none; object-position: 0 0 }\n#b1 { left: 52px; top: 4px; object-fit: none; object-position: right bottom }\n#b2 { left: 100px; top: 4px; object-fit: none; object-position: 10px 5px }\n#b3 { left: 148px; top: 4px; object-fit: none; object-position: -10px 100% }\n#b4 { left: 4px; top: 52px; object-fit: none; object-position: right 5px bottom 7px }\n#b5 { left: 52px; top: 52px; object-fit: none; object-position: calc(50% + 4px) 25% }\n#b6 { left: 100px; top: 52px; object-fit: contain; object-position: 0 0 }\n#b7 { left: 148px; top: 52px; object-fit: contain; object-position: bottom }\n#b8 { left: 4px; top: 100px; object-fit: contain; object-position: 20% 80% }\n#b9 { left: 52px; top: 100px; object-fit: cover; object-position: left }\n#b10 { left: 100px; top: 100px; object-fit: cover; object-position: right }\n#b11 { left: 148px; top: 100px; object-fit: cover; object-position: 25% 10px }\n#b12 { left: 4px; top: 148px; object-fit: scale-down; object-position: right top }\n#b13 { left: 52px; top: 148px; object-fit: fill; object-position: 10px 20px }\n#b14 { left: 100px; top: 148px; object-fit: fill; object-position: -5px 25% }\n#b15 { left: 148px; top: 148px; object-fit: none; object-position: 200px 0 }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    img#b0 [src="picture.png"] @ 4 4 44 44
+    "\n"
+    img#b1 [src="picture.png"] @ 52 4 44 44
+    "\n"
+    img#b2 [src="picture.png"] @ 100 4 44 44
+    "\n"
+    img#b3 [src="picture.png"] @ 148 4 44 44
+    "\n"
+    img#b4 [src="picture.png"] @ 4 52 44 44
+    "\n"
+    img#b5 [src="picture.png"] @ 52 52 44 44
+    "\n"
+    img#b6 [src="wide.png"] @ 100 52 44 44
+    "\n"
+    img#b7 [src="wide.png"] @ 148 52 44 44
+    "\n"
+    img#b8 [src="wide.png"] @ 4 100 44 44
+    "\n"
+    img#b9 [src="picture.png"] @ 52 100 44 44
+    "\n"
+    img#b10 [src="picture.png"] @ 100 100 44 44
+    "\n"
+    img#b11 [src="picture.png"] @ 148 100 44 44
+    "\n"
+    img#b12 [src="wide.png"] @ 4 148 44 44
+    "\n"
+    img#b13 [src="wide.png"] @ 52 148 44 44
+    "\n"
+    img#b14 [src="wide.png"] @ 100 148 44 44
+    "\n"
+    img#b15 [src="picture.png"] @ 148 148 44 44
+    "\n\n\n"

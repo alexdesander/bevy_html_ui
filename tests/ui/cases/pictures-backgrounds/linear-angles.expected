@@ -1,0 +1,41 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 40px; height: 40px; }\n#d0 { left: 5px; top: 5px; background-image: linear-gradient(0, #f00, #00f); }\n#d1 { left: 55px; top: 5px; background-image: linear-gradient(30deg, #f00, #00f); }\n#d2 { left: 105px; top: 5px; background-image: linear-gradient(45deg, #f00, #00f); }\n#d3 { left: 155px; top: 5px; background-image: linear-gradient(90deg, #f00, #00f); }\n#d4 { left: 5px; top: 55px; background-image: linear-gradient(100grad, #f00, #00f); }\n#d5 { left: 55px; top: 55px; background-image: linear-gradient(2rad, #f00, #00f); }\n#d6 { left: 105px; top: 55px; background-image: linear-gradient(0.4turn, #f00, #00f); }\n#d7 { left: 155px; top: 55px; background-image: linear-gradient(180deg, #f00, #00f); }\n#d8 { left: 5px; top: 105px; background-image: linear-gradient(200deg, #f00, #00f); }\n#d9 { left: 55px; top: 105px; background-image: linear-gradient(-60deg, #f00, #00f); }\n#d10 { left: 105px; top: 105px; background-image: linear-gradient(270deg, #f00, #00f); }\n#d11 { left: 155px; top: 105px; background-image: linear-gradient(315deg, #f00, #00f); }\n#d12 { left: 5px; top: 155px; background-image: linear-gradient(400deg, #f00, #00f); }\n#d13 { left: 55px; top: 155px; background-image: linear-gradient(-400deg, #f00, #00f); }\n#d14 { left: 105px; top: 155px; background-image: linear-gradient(359deg, #f00, #00f); }\n#d15 { left: 155px; top: 155px; background-image: linear-gradient(1deg, #f00, #00f); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 40 40
+    "\n"
+    div#d1 @ 55 5 40 40
+    "\n"
+    div#d2 @ 105 5 40 40
+    "\n"
+    div#d3 @ 155 5 40 40
+    "\n"
+    div#d4 @ 5 55 40 40
+    "\n"
+    div#d5 @ 55 55 40 40
+    "\n"
+    div#d6 @ 105 55 40 40
+    "\n"
+    div#d7 @ 155 55 40 40
+    "\n"
+    div#d8 @ 5 105 40 40
+    "\n"
+    div#d9 @ 55 105 40 40
+    "\n"
+    div#d10 @ 105 105 40 40
+    "\n"
+    div#d11 @ 155 105 40 40
+    "\n"
+    div#d12 @ 5 155 40 40
+    "\n"
+    div#d13 @ 55 155 40 40
+    "\n"
+    div#d14 @ 105 155 40 40
+    "\n"
+    div#d15 @ 155 155 40 40
+    "\n\n"

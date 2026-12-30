@@ -1,0 +1,170 @@
+@font-face { font-family: Archivo; src: url(Archivo.ttf) }
+
+html {
+    --paper: #fffaf0;
+    --ink: #2f2e3a;
+    --line: #e6dcc8;
+    --red: #e0522d;
+    --yellow: #ffc83d;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font: 500 16px/1.3 Archivo;
+    color: var(--ink);
+}
+
+/* The panel. Its right edge is a curb of the track. */
+main {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: 404px;
+    box-sizing: border-box;
+    padding: 26px 46px 26px 34px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    background:
+        linear-gradient(var(--red) 50%, white 50%) right top / 12px 72px repeat-y,
+        var(--paper);
+    transition: transform 320ms cubic-bezier(0.3, 0, 0.1, 1), visibility 320ms;
+}
+
+main.closed {
+    transform: translateX(-100%);
+    visibility: hidden;
+}
+
+h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.5px; }
+h2 { margin: 18px 0 2px; font-size: 14px; font-weight: 700; color: var(--red); }
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 38px;
+    border-bottom: 1px solid var(--line);
+    cursor: pointer;
+}
+
+.row:focus-within { box-shadow: inset 0 -2px var(--red); }
+
+/* Controls */
+input, select, button { font: inherit; color: inherit; cursor: pointer; }
+
+.slider { display: flex; align-items: center; gap: 12px; }
+.slider b { width: 52px; text-align: right; white-space: nowrap; }
+
+input[type=range] { appearance: none; width: 130px; height: 20px; margin: 0; background: none; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--line); }
+input[type=range]::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 20px;
+    margin-top: -7px;
+    border-radius: 4px;
+    background: var(--ink);
+}
+input[type=range]:hover::-webkit-slider-thumb, input[type=range]:focus::-webkit-slider-thumb { background: var(--red); }
+
+input[type=checkbox] {
+    appearance: none;
+    width: 44px;
+    height: 24px;
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background: #c9bfae;
+    transition: background-color 150ms;
+}
+input[type=checkbox]::before {
+    content: "";
+    display: block;
+    width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    background: white;
+    transition: transform 150ms;
+}
+input[type=checkbox]:checked { background: var(--ink); }
+input[type=checkbox]:checked::before { transform: translateX(20px); }
+
+select {
+    appearance: base-select;
+    width: 134px;
+    padding: 4px 10px;
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    background: white;
+    font-weight: 700;
+}
+select::picker-icon { margin-top: 5px; font-size: 11px; }
+select::picker(select) {
+    appearance: base-select;
+    margin-top: 4px;
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    background: white;
+}
+option { padding: 6px 10px; }
+option::checkmark { display: none; }
+option:hover, option:focus { background: var(--yellow); }
+
+/* Keys */
+.keys { display: flex; gap: 10px; margin-top: 8px; }
+
+.keys button {
+    flex: 1 1 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font-size: 14px;
+}
+
+.key {
+    display: block;
+    margin-bottom: 6px;
+    padding: 8px 0 10px;
+    border-radius: 7px;
+    background: white;
+    border: 2px solid var(--ink);
+    box-shadow: inset 0 -4px var(--line);
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.keys button:hover .key, .keys button:focus .key { background: var(--yellow); box-shadow: inset 0 -4px #e0a51f; }
+.waiting .key { animation: wait 700ms ease-in-out infinite alternate; }
+@keyframes wait { to { transform: translateY(3px) } }
+
+footer { display: flex; gap: 10px; margin-top: auto; padding-top: 18px; }
+
+footer button, .open {
+    padding: 10px 16px;
+    border: 2px solid var(--ink);
+    border-radius: 7px;
+    background: none;
+    font-weight: 700;
+}
+footer .primary { flex-grow: 1; background: var(--ink); color: var(--paper); }
+footer button:hover, footer button:focus { background: var(--red); border-color: var(--red); color: white; }
+
+/* Over the race */
+.open, .speed {
+    position: absolute;
+    border: none;
+    border-radius: 8px;
+    background: var(--ink);
+    color: var(--paper);
+}
+.open { top: 20px; left: 20px; display: flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; }
+.open .key { display: block; margin: 0; padding: 3px 8px 5px; color: var(--ink); font-size: 13px; }
+
+.speed { right: 20px; bottom: 20px; padding: 6px 16px; }
+.speed b { font-size: 34px; font-weight: 800; }

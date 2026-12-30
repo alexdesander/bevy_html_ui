@@ -1,0 +1,103 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-image: none
+  head
+    | background-image: none
+    "\n"
+    style
+      | background-image: none
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { background-image: linear-gradient(red, blue); }\n#p1 { background-image: linear-gradient(red); }\n#p2 { background-image: linear-gradient(to top, red, blue); }\n#p3 { background-image: linear-gradient(to bottom, red, blue); }\n#p4 { background-image: linear-gradient(to left top, red, blue); }\n#p5 { background-image: linear-gradient(to top left, red, blue); }\n#p6 { background-image: linear-gradient(TO Bottom Right, red); }\n#p7 { background-image: linear-gradient(0, red, blue); }\n#p8 { background-image: linear-gradient(45deg, red); }\n#p9 { background-image: linear-gradient(1turn, red); }\n#p10 { background-image: linear-gradient(0.5turn, red); }\n#p11 { background-image: linear-gradient(0.5rad, red); }\n#p12 { background-image: linear-gradient(100grad, red); }\n#p13 { background-image: linear-gradient(180deg, red); }\n#p14 { background-image: linear-gradient(-180deg, red); }\n#p15 { background-image: linear-gradient(450deg, red); }\n#p16 { background-image: linear-gradient(1e40deg, red); }\n#p17 { background-image: linear-gradient(0.1deg, red); }\n#p18 { background-image: linear-gradient(red 10px 20%, blue); }\n#p19 { background-image: linear-gradient(red 10%, 30%, blue); }\n#p20 { background-image: linear-gradient(red 1em, currentcolor 50%); }\n#p21 { background-image: linear-gradient(red calc(10px + 5%), blue); }\n#p22 { background-image: linear-gradient(red calc(10px + 1em), blue calc(2 * 10%)); }\n#p23 { background-image: linear-gradient(red -10px, blue 110%); }\n#p24 { background-image: linear-gradient(red 10% 20px, 25%, blue 50% 60%, green); }\n#p25 { background-image: linear-gradient(transparent, rgba(1, 2, 3, .5)); }\n#p26 { background-image: linear-gradient(to right, hsl(120 50% 50% / 30%), #abcd); }\n#p27 { background-image: linear-gradient(red 1rem 2vw, blue 3vh); }\n#p28 { background-image: linear-gradient(red 1e30px, blue 1e39px); }\n#p29 { background-image: linear-gradient(currentColor 0); }\n"
+    "\n"
+  body
+    | background-image: none
+    "\n"
+    p#p0
+      | background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p1
+      | background-image: linear-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p2
+      | background-image: linear-gradient(to top, rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p3
+      | background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p4
+      | background-image: linear-gradient(to left top, rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p5
+      | background-image: linear-gradient(to left top, rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p6
+      | background-image: linear-gradient(to right bottom, rgb(255, 0, 0))
+    "\n"
+    p#p7
+      | background-image: linear-gradient(0deg, rgb(255, 0, 0), rgb(0, 0, 255))
+    "\n"
+    p#p8
+      | background-image: linear-gradient(45deg, rgb(255, 0, 0))
+    "\n"
+    p#p9
+      | background-image: linear-gradient(360deg, rgb(255, 0, 0))
+    "\n"
+    p#p10
+      | background-image: linear-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p11
+      | background-image: linear-gradient(28.6479deg, rgb(255, 0, 0))
+    "\n"
+    p#p12
+      | background-image: linear-gradient(90deg, rgb(255, 0, 0))
+    "\n"
+    p#p13
+      | background-image: linear-gradient(rgb(255, 0, 0))
+    "\n"
+    p#p14
+      | background-image: linear-gradient(-180deg, rgb(255, 0, 0))
+    "\n"
+    p#p15
+      | background-image: linear-gradient(450deg, rgb(255, 0, 0))
+    "\n"
+    p#p16
+      | background-image: linear-gradient(2.86708e+15deg, rgb(255, 0, 0))
+    "\n"
+    p#p17
+      | background-image: linear-gradient(0.1deg, rgb(255, 0, 0))
+    "\n"
+    p#p18
+      | background-image: linear-gradient(rgb(255, 0, 0) 10px, rgb(255, 0, 0) 20%, rgb(0, 0, 255))
+    "\n"
+    p#p19
+      | background-image: linear-gradient(rgb(255, 0, 0) 10%, 30%, rgb(0, 0, 255))
+    "\n"
+    p#p20
+      | background-image: linear-gradient(rgb(255, 0, 0) 10px, rgb(1, 2, 3) 50%)
+    "\n"
+    p#p21
+      | background-image: linear-gradient(rgb(255, 0, 0) calc(5% + 10px), rgb(0, 0, 255))
+    "\n"
+    p#p22
+      | background-image: linear-gradient(rgb(255, 0, 0) 20px, rgb(0, 0, 255) 20%)
+    "\n"
+    p#p23
+      | background-image: linear-gradient(rgb(255, 0, 0) -10px, rgb(0, 0, 255) 110%)
+    "\n"
+    p#p24
+      | background-image: linear-gradient(rgb(255, 0, 0) 10%, rgb(255, 0, 0) 20px, 25%, rgb(0, 0, 255) 50%, rgb(0, 0, 255) 60%, rgb(0, 128, 0))
+    "\n"
+    p#p25
+      | background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(1, 2, 3, 0.5))
+    "\n"
+    p#p26
+      | background-image: linear-gradient(to right, rgba(64, 191, 64, 0.3), rgba(170, 187, 204, 0.867))
+    "\n"
+    p#p27
+      | background-image: linear-gradient(rgb(255, 0, 0) 16px, rgb(255, 0, 0) 2vw, rgb(0, 0, 255) 3vh)
+    "\n"
+    p#p28
+      | background-image: linear-gradient(rgb(255, 0, 0) 1e+30px, rgb(0, 0, 255) 3.40282e+38px)
+    "\n"
+    p#p29
+      | background-image: linear-gradient(rgb(1, 2, 3) 0px)
+    "\n\n"

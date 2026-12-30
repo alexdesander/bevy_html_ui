@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head>
+<style media="(max-width: 500px)">.a { color: rgb(1, 0, 0); }</style>
+<style media="screen">.b { color: rgb(2, 0, 0); }</style>
+<style media="print, (min-width: 800px)">.c { color: rgb(3, 0, 0); }</style>
+<style media="">.d { color: rgb(4, 0, 0); }</style>
+<style media="not all">.e { color: rgb(5, 0, 0); }</style>
+<link rel="stylesheet" href="media-attribute.css" media="(orientation: portrait), (min-height: 1000px)">
+<link rel="stylesheet" href="media-attribute.css" media="all and (min-height: 600px)">
+</head><body>
+<p class="a">a</p><p class="b">b</p><p class="c">c</p><p class="d">d</p><p class="e">e</p><p class="f">f</p>
+</body></html>

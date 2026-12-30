@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+img { margin: 0 5px 5px 0; vertical-align: top; }
+
+.a { width: auto; height: auto; }
+.c { width: 200px; }
+.f { display: flex; align-items: flex-start; }
+</style>
+</head><body>
+<p>a<img>b<img src="">c<img src=" ">d</p>
+<p>a<img alt="">b<img width="50">c<img height="50">d</p>
+<p><img width="100" height="50"><img width="100" height="50" class="a">x<img width="100" height="50" style="width: auto"><img width="100" height="50" style="height: auto"></p>
+<p><img width="100" height="50" style="width: 60px; height: auto"><img width="100" height="50" style="width: auto; height: 30px"><img width="100" height="50" style="width: 25%; height: auto"></p>
+<p><img width="100" height="50" class="a" style="min-width: 40px"><img width="100" height="50" class="a" style="min-height: 40px"><img width="100" height="50" style="max-width: 40px; height: auto"></p>
+<p><img width="100" height="0" style="width: 50px; height: auto"><img width="0" height="100" style="width: 50px; height: auto"><img width="50%" height="100" style="width: 50px; height: auto"><img width="10.5" height="5.25px" style="width: 50px; height: auto"></p>
+<p><img style="width: 60px">x<img style="height: 60px"><img style="width: 60px; height: 30px"><img style="padding: 5px; border: 1px solid"></p>
+<div class="c"><img width="100" height="50" style="display: block; width: 100%; height: auto"><img style="display: block; padding: 3px"><img style="display: block; width: 50%"></div>
+<div class="f"><img width="100" height="50"><img width="100" height="50" style="width: 60px; height: auto"><img width="100" height="50" class="a"><img></div>
+<div style="display: inline-block"><img width="100" height="50" style="max-width: 100%; height: auto"></div>
+<p>a<img src="none.png" alt="" width="100" height="50">b<img src="none.png" alt="" style="width: 50px; height: 20px">c<img src="none.png" alt="">d</p>
+<p><img src="none.png" alt="" width="100" height="50" style="width: 60px; height: auto"></p>
+</body></html>

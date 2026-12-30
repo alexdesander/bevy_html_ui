@@ -1,0 +1,70 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-weight: 400
+  head
+    | font-weight: 400
+    "\n"
+    style
+      | font-weight: 400
+      "\n.bolder { font-weight: bolder; }\n.lighter { font-weight: lighter; }\n.w100 { font-weight: 100; }\n.w300 { font-weight: 300; }\n.w500 { font-weight: 500; }\n.w600 { font-weight: 600; }\n.w800 { font-weight: 800; }\n.w950 { font-weight: 950; }\n"
+    "\n"
+  body
+    | font-weight: 400
+    "\n"
+    div.w100
+      | font-weight: 100
+      span.bolder
+        | font-weight: 400
+        "a"
+      span.lighter
+        | font-weight: 100
+        "b"
+    "\n"
+    div.w300
+      | font-weight: 300
+      span.bolder
+        | font-weight: 400
+        "c"
+      span.lighter
+        | font-weight: 100
+        "d"
+    "\n"
+    div.w500
+      | font-weight: 500
+      span.bolder
+        | font-weight: 700
+        "e"
+      span.lighter
+        | font-weight: 100
+        "f"
+    "\n"
+    div.w600
+      | font-weight: 600
+      span.bolder
+        | font-weight: 900
+        "g"
+      span.lighter
+        | font-weight: 400
+        "h"
+    "\n"
+    div.w800
+      | font-weight: 800
+      span.bolder
+        | font-weight: 900
+        "i"
+      span.lighter
+        | font-weight: 700
+        "j"
+    "\n"
+    div.w950
+      | font-weight: 950
+      span.bolder
+        | font-weight: 950
+        "k "
+        b
+          | font-weight: 950
+          "bold in bolder"
+      span.lighter
+        | font-weight: 700
+        "l"
+    "\n\n"

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+p { color: rgb(0, 0, 0); }
+@media (min-width: 700px) { .a { color: rgb(1, 0, 0); } }
+@media (max-width: 700px) { .b { color: rgb(2, 0, 0); } }
+@media screen and (min-height: 600px) { .c { color: rgb(3, 0, 0); } }
+@media print { .d { color: rgb(4, 0, 0); } }
+@media (width >= 800px) and (height < 601px) { .e { color: rgb(5, 0, 0); } }
+@media not (min-width: 1000px) { .f { color: rgb(6, 0, 0); } }
+@media (min-width: 50em) { .g { color: rgb(7, 0, 0); } }
+@media (min-width: 51em) { .h { color: rgb(8, 0, 0); } }
+@media (min-width: 100px) { @media (max-width: 200px) { .i { color: rgb(9, 0, 0); } } }
+@media (unknown-feature) { .j { color: rgb(10, 0, 0); } }
+</style>
+</head><body>
+<p class="a">a</p><p class="b">b</p><p class="c">c</p><p class="d">d</p><p class="e">e</p>
+<p class="f">f</p><p class="g">g</p><p class="h">h</p><p class="i">i</p><p class="j">j</p>
+</body></html>

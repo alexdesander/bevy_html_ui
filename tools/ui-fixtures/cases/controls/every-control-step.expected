@@ -1,0 +1,362 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 102
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; font: 20px/1 Ahem; }\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\ninput, select, progress { display: block; font: inherit; }\n"
+    "\n"
+  body @ 0 0 800 102
+    "\n"
+    input#t [maxlength="3" placeholder="x"] @ 0 0 408 26
+    "\n"
+    input#c [type="checkbox"] @ 4 29 13 13
+    "\n"
+    input#r [disabled="" name="g" type="radio"] @ 5 45 13 13
+    "\n"
+    select#s @ 0 58 42 24
+      option
+        "a"
+      option
+        "b"
+    "\n"
+    progress#p [max="4" value="1"] @ 0 82 200 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown 0/1/1
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value ""
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown 0/1/1
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value ""
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- type ab cd
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 3 3 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Ctrl+A
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 3 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Backspace
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown 0/1/1
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value ""
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Ctrl+Z
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 3 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Shift+ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 2 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Ctrl+Shift+ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- select #t 1 2
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 2 forward scrollLeft 0 value "ab "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Delete
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "a "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- key Insert
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "a "
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- value #t a "b" c
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "a \"b\" c"
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- check #c on
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/3 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "a \"b\" c"
+  control 0/1/3 checked true indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- check #c off
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/0
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "a \"b\" c"
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 0 value "a"
+  control 0/1/9 value "1"
+- value #s b
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/1
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "a \"b\" c"
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 1 value "b"
+  control 0/1/9 value "1"
+- key Alt+Tab
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/7/1
+  :disabled 0/1/5
+  :enabled 0/1/1 0/1/3 0/1/7 0/1/7/0 0/1/7/1
+  :placeholder-shown
+  :indeterminate 0/1/5
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "a \"b\" c"
+  control 0/1/3 checked false indeterminate false value "on"
+  control 0/1/5 checked false value "on"
+  control 0/1/7 selectedIndex 1 value "b"
+  control 0/1/9 value "1"

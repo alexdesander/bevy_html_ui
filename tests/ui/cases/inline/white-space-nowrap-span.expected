@@ -1,0 +1,15 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 76
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { font: 20px Ahem; }\ndiv { width: 100px; } span { white-space: nowrap; }\n"
+    "\n"
+  body @ 8 8 784 60
+    "\n"
+    div @ 8 8 100 60
+      "aa bb " @ 8 8 100 20
+      span @ 8 28 160 20
+        "cc dd ee" @ 8 28 160 20
+      " ff gg" @ 8 48 100 20
+    "\n\n"

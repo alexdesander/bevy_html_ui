@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 44px; height: 44px; background-color: #ddd }\n#b0 { left: 4px; top: 4px; width: 92px; height: 20px; background: #ccc url(picture.png) center / contain no-repeat }\n#b1 { left: 52px; top: 4px; left: 100px; width: 20px; height: 92px; background: #ccc url(picture.png) center / contain no-repeat }\n#b2 { left: 100px; top: 4px; left: 124px; width: 20px; height: 92px; background: #ccc url(wide.png) center / cover no-repeat }\n#b3 { left: 148px; top: 4px; left: 148px; width: 44px; height: 92px; background: #ccc url(leaf.png) center / cover }\n#b4 { left: 4px; top: 52px; top: 100px; left: 4px; width: 92px; height: 31px; background: url(picture.png) bottom right / cover }\n#b5 { left: 52px; top: 52px; top: 100px; left: 100px; width: 92px; height: 31px; background: #ccc url(wide.png) bottom / contain no-repeat }\n#b6 { left: 100px; top: 52px; top: 136px; left: 4px; width: 92px; height: 50px; background: #ccc url(sprites.png) 0 0 / contain }\n#b7 { left: 148px; top: 52px; top: 136px; left: 100px; width: 92px; height: 50px; background: #ccc url(tile.png) 0 0 / contain; image-rendering: pixelated }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 4 4 92 20
+    "\n"
+    div#b1 @ 100 4 20 92
+    "\n"
+    div#b2 @ 124 4 20 92
+    "\n"
+    div#b3 @ 148 4 44 92
+    "\n"
+    div#b4 @ 4 100 92 31
+    "\n"
+    div#b5 @ 100 100 92 31
+    "\n"
+    div#b6 @ 4 136 92 50
+    "\n"
+    div#b7 @ 100 136 92 50
+    "\n\n\n"

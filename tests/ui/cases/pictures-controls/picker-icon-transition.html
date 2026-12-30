@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- A select's ::picker-icon transitions its background color when a class on the select changes, halfway after 200 ms of 400. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px Ahem; }
+body { margin: 0; background: white; color: rgb(0, 0, 0); }
+select { appearance: base-select; margin: 10px; }
+select::picker-icon { color: transparent; background-color: rgb(0, 0, 0); transition: background-color 400ms linear; }
+select.on::picker-icon { background-color: rgb(200, 0, 200); }
+</style>
+</head><body>
+<select id="s"><option>aa</option><option>bbbb</option></select>
+</body></html>

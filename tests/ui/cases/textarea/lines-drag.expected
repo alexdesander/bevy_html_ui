@@ -1,0 +1,107 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 46
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea, input { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 46
+    "\n"
+    textarea#t [cols="6" rows="2"] @ 0 0 141 46
+      "abc\ndef\nghi\njkl\nmno"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "abc\ndef\nghi\njkl\nmno"
+- down 23 13 left
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "abc\ndef\nghi\njkl\nmno"
+- move 43 55
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerleave 0/1
+  event pointerover 0
+  event pointermove 0
+  :hover 0
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 10 forward scrollLeft 0 value "abc\ndef\nghi\njkl\nmno"
+- move 43 65
+  event pointermove 0
+  :hover 0
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 14 forward scrollLeft 0 value "abc\ndef\nghi\njkl\nmno"
+- up 43 65 left
+  event pointerup 0
+  event click 0
+  :hover 0
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 14 forward scrollLeft 0 value "abc\ndef\nghi\njkl\nmno"

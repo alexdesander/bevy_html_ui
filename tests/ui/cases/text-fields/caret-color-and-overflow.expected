@@ -1,0 +1,57 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 76
+  | caret-color: rgb(0, 0, 0)
+  | overflow-x: visible
+  | overflow-y: visible
+  | white-space: normal
+  head
+    | caret-color: rgb(0, 0, 0)
+    | overflow-x: visible
+    | overflow-y: visible
+    | white-space: normal
+    "\n"
+    style
+      | caret-color: rgb(0, 0, 0)
+      | overflow-x: visible
+      | overflow-y: visible
+      | white-space: normal
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\ninput { font-family: Ahem; background: white; }\n.a { caret-color: rgb(200, 0, 0); }\n.b { caret-color: auto; }\n.c { caret-color: currentcolor; color: rgb(0, 0, 200); }\n.d { caret-color: inherit; }\n"
+    "\n"
+  body @ 8 8 784 60
+    | caret-color: rgb(0, 0, 0)
+    | overflow-x: visible
+    | overflow-y: visible
+    | white-space: normal
+    "\n"
+    div.a @ 8 8 784 40
+      | caret-color: rgb(200, 0, 0)
+      | overflow-x: visible
+      | overflow-y: visible
+      | white-space: normal
+      input @ 8 8 270 20
+        | caret-color: rgb(200, 0, 0)
+        | overflow-x: clip
+        | overflow-y: clip
+        | white-space: normal
+      input.b [type="password"] @ 278 8 270 20
+        | caret-color: rgb(0, 0, 0)
+        | overflow-x: clip
+        | overflow-y: clip
+        | white-space: normal
+      span.c @ 8 29 270 16
+        | caret-color: rgb(0, 0, 200)
+        | overflow-x: visible
+        | overflow-y: visible
+        | white-space: normal
+        input.d @ 8 28 270 20
+          | caret-color: rgb(0, 0, 0)
+          | overflow-x: clip
+          | overflow-y: clip
+          | white-space: normal
+    "\n"
+    input.c [style="overflow: visible; white-space: normal"] @ 8 48 270 20
+      | caret-color: rgb(0, 0, 200)
+      | overflow-x: clip
+      | overflow-y: clip
+      | white-space: normal
+    "\n\n"

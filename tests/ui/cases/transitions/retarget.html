@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Retargeting and reversing: a width transition whose target changes mid-run starts from its current value; an opacity transition reversed (shortened) and reversed again (shortened from the shortened one). -->
+<html><head>
+<style>
+html, body { width: 800px; }
+body { margin: 0; }
+div { height: 10px; }
+#a { width: 0px; transition: width 1s linear; }
+#a.on { width: 100px; }
+#a.on.far { width: 200px; }
+#b { width: 10px; opacity: 1; transition: opacity 1s linear; }
+#b.on { opacity: 0; }
+</style>
+</head><body>
+<div id="a"></div><div id="b"></div>
+</body></html>

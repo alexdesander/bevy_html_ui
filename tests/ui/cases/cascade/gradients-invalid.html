@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Values that are no gradients are dropped: the ones before them stay. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(); }
+#p1 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(to, red); }
+#p2 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(to center, red); }
+#p3 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(top, red); }
+#p4 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red blue); }
+#p5 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red,); }
+#p6 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(, red); }
+#p7 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red 5); }
+#p8 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(to left right, red); }
+#p9 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(45deg red); }
+#p10 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(30%, red); }
+#p11 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red, 30%); }
+#p12 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red, 10%, 20%, blue); }
+#p13 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(10px red, blue); }
+#p14 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red 1px 2px 3px); }
+#p15 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(0px, red); }
+#p16 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(0%, red); }
+#p17 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(calc(0), red); }
+#p18 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(to top 5deg, red); }
+#p19 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red), bogus; }
+#p20 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: linear-gradient(red) linear-gradient(red); }
+#p21 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: none none; }
+#p22 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(10%, red); }
+#p23 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle 10%, red); }
+#p24 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(ellipse 10px, red); }
+#p25 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle 1px 2px, red); }
+#p26 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(-10px, red); }
+#p27 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(-10px 5px, red); }
+#p28 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(1px 2px 3px, red); }
+#p29 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(calc(10% + 1em) 5px, red); }
+#p30 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(at, red); }
+#p31 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle circle, red); }
+#p32 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(closest-side 10px, red); }
+#p33 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle closest-side farthest-side, red); }
+#p34 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(at left right, red); }
+#p35 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(at top 10px, red); }
+#p36 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(at left 10px top, red); }
+#p37 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle at right 10px center, red); }
+#p38 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(circle red); }
+#p39 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(at 1px 2px circle, red); }
+#p40 { background-image: linear-gradient(rgb(0, 0, 9)); background-image: radial-gradient(cover, red); }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+</body></html>

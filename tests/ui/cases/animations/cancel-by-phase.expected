@@ -1,0 +1,261 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 40
+  | width: 800px
+  head
+    | width: auto
+    "\n"
+    style
+      | width: auto
+      "\n@keyframes grow { from { width: 0px; } to { width: 100px; } }\nhtml, body { width: 800px; }\nbody { margin: 0; }\ndiv { width: 50px; height: 5px; }\n#a { animation: grow 1s linear 500ms; }\n#b { animation: grow 1s linear 500ms backwards; }\n#c { animation: grow 200ms linear; }\n#d { animation: grow 200ms linear forwards; }\n#e { animation: grow 1s linear; }\n#f { animation: grow 1s linear paused; }\n#g { animation: grow 1s linear; }\n#h { animation: grow 1s linear 2 -1500ms reverse; }\n.off { animation-name: none !important; }\n.gone { display: none; }\n"
+    "\n"
+  body @ 0 0 800 40
+    | width: 800px
+    "\n"
+    div#a @ 0 0 50 5
+      | width: 50px
+    "\n"
+    div#b @ 0 5 0 5
+      | width: 0px
+    "\n"
+    div#c @ 0 10 0 5
+      | width: 0px
+    "\n"
+    div#d @ 0 15 0 5
+      | width: 0px
+    "\n"
+    div#e @ 0 20 0 5
+      | width: 0px
+    "\n"
+    div#f @ 0 25 0 5
+      | width: 0px
+    "\n"
+    div#g @ 0 30 0 5
+      | width: 0px
+    "\n"
+    div#h @ 0 35 50 5
+      | width: 50px
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/11 grow 0
+  event animationstart 0/1/5 grow 0
+  event animationstart 0/1/7 grow 0
+  event animationstart 0/1/9 grow 0
+  event animationstart 0/1/13 grow 0
+  event animationstart 0/1/15 grow 1.5
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 0px
+  | 0/1/5 width: 0px
+  | 0/1/7 width: 0px
+  | 0/1/9 width: 0px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 0px
+  | 0/1/15 width: 50px
+- wait 300
+  event animationend 0/1/5 grow 0.2
+  event animationend 0/1/7 grow 0.2
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 0px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 100px
+  | 0/1/9 width: 30px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #a +off
+  event animationcancel 0/1/1 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 0px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 100px
+  | 0/1/9 width: 30px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #b +off
+  event animationcancel 0/1/3 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 100px
+  | 0/1/9 width: 30px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #c +off
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 100px
+  | 0/1/9 width: 30px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #d +off
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 30px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #e +off
+  event animationcancel 0/1/9 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 0px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #f +off
+  event animationcancel 0/1/11 grow 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 30px
+  | 0/1/15 width: 20px
+- class #g +gone
+  event animationcancel 0/1/13 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 20px
+- class #h +off
+  event animationcancel 0/1/15 grow 0.3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px
+- wait 10
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 width: 800px
+  | 0/0 width: auto
+  | 0/0/1 width: auto
+  | 0/1 width: 800px
+  | 0/1/1 width: 50px
+  | 0/1/3 width: 50px
+  | 0/1/5 width: 50px
+  | 0/1/7 width: 50px
+  | 0/1/9 width: 50px
+  | 0/1/11 width: 50px
+  | 0/1/13 width: 50px
+  | 0/1/15 width: 50px

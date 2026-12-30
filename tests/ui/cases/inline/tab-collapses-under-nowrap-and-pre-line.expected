@@ -1,0 +1,20 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 136
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { font: 20px Ahem; }\ndiv { width: 150px; }\n"
+    "\n"
+  body @ 8 8 784 120
+    "\n"
+    div [style="white-space: nowrap"] @ 8 8 150 20
+      "aa\tbb\t \tcc dd ee" @ 8 8 280 20
+    "\n"
+    div [style="white-space: pre-line"] @ 8 28 150 80
+      "aa\tbb\t \tcc\n\tdd\t\nee" @ 8 28 100 20; 8 48 40 20; 48 48 0 20; 8 68 40 20; 48 68 0 20; 8 88 40 20
+    "\n"
+    div [style="white-space: nowrap"] @ 8 108 150 20
+      span @ 8 108 40 20
+        "a\t" @ 8 108 40 20
+      "\tb" @ 48 108 20 20
+    "\n\n"

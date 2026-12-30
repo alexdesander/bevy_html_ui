@@ -1,0 +1,11 @@
+div
+DIV
+*
+body *
+span
+custom-el
+CUSTOM-EL span
+x-y z
+section *
+p > *
+em, strong

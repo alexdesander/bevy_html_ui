@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+p { margin: 0 0 10px; line-height: 30px; }
+.t { vertical-align: top; } .m { vertical-align: middle; } .b { vertical-align: bottom; }
+.p { padding: 4px; margin: 3px; border: 1px solid; }
+</style>
+</head><body>
+<p>x<img src="picture.png" class="t">y<img src="wide.png" class="b">z</p>
+<p>x<img src="picture.png" class="m">y<img src="wide.png" class="m">z</p>
+<p>x<img src="picture.png" class="b">y<img src="wide.png" class="t">z</p>
+<p>x<img src="wide.png" class="m p">y<img src="leaf.png" class="t p">z<img src="leaf.png" class="b p"></p>
+<p>x<span style="vertical-align: middle">a<img src="leaf.png">b</span>z</p>
+<p style="line-height: 0">x<img src="leaf.png" class="m">y</p>
+<p style="line-height: normal">x<img src="leaf.png">y</p>
+</body></html>

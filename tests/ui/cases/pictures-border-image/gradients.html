@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; position: relative }
+div { position: absolute; width: 36px; height: 28px; border: 6px solid #f0f; background: #cdf }
+#b0 { left: 4px; top: 4px; border-image: linear-gradient(90deg, #f00, #00f) 1;  }
+#b1 { left: 70px; top: 4px; border-image: linear-gradient(90deg, #f00, #00f) 10 fill;  }
+#b2 { left: 136px; top: 4px; border-image: linear-gradient(45deg, #f80, #08f 50%, #0a0) 30%;  }
+#b3 { left: 4px; top: 70px; border-image: radial-gradient(circle, #ff0, #000) 8 round;  }
+#b4 { left: 70px; top: 70px; border-image: linear-gradient(90deg, #f00, #00f) 6 / 4px / 4px;  }
+#b5 { left: 136px; top: 70px; border-image: linear-gradient(#0a0, #a0a) 25% repeat;  }
+#b6 { left: 4px; top: 136px; border-image: linear-gradient(red, red) 6;  }
+#b7 { left: 70px; top: 136px; border-image: linear-gradient(to right, transparent, #000) 6 fill;  }
+#b8 { left: 136px; top: 136px; border-image: radial-gradient(#fff, #a00) 6 space;  }
+</style>
+</head>
+<body>
+<div id="b0"></div>
+<div id="b1"></div>
+<div id="b2"></div>
+<div id="b3"></div>
+<div id="b4"></div>
+<div id="b5"></div>
+<div id="b6"></div>
+<div id="b7"></div>
+<div id="b8"></div>
+</body>
+</html>

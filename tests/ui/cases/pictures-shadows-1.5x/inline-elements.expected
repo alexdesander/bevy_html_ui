@@ -1,0 +1,25 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px/30px Ahem; color: transparent }\ndiv { position: absolute; left: 10px; width: 120px }\nspan { background: #ffc }\n#a { top: 5px } #a span { box-shadow: 4px 4px 3px #000 }\n#b { top: 70px } #b span { box-shadow: inset 3px 3px 4px #a00, 0 0 0 3px #08f; padding: 0 5px }\n#c { top: 135px } #c span { box-shadow: 0 0 6px 2px #0a0, inset 0 0 5px #00f; border-radius: 6px; border: 2px solid #444 }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 5 120 60
+      "xx " @ 10 15 30 10
+      span @ 10 15 120 40
+        "xxxxxx xxxxxxxx xxx" @ 40 15 60 10; 10 45 120 10
+    "\n"
+    div#b @ 10 70 120 90
+      "xx " @ 10 80 30 10
+      span @ 10 80 95 70
+        "xxxxxx xxxxxxxx xxx" @ 45 80 60 10; 10 110 80 10; 10 140 30 10
+    "\n"
+    div#c @ 10 135 120 90
+      "xx " @ 10 145 30 10
+      span @ 10 143 92 74
+        "xxxxxx xxxxxxxx xxx" @ 42 145 60 10; 10 175 80 10; 10 205 30 10
+    "\n\n\n"

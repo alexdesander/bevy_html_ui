@@ -1,0 +1,246 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px/1 Ahem; }\nbody { margin: 0; }\nselect, ::picker(select) { appearance: base-select; }\nselect { position: absolute; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }\n#a { left: 700px; }\n#b { left: 20px; top: 300px; width: 30px; }\n#b option { width: 900px; }\noption::checkmark { content: \"x\"; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    select#a @ 700 20 60 24
+      option
+        "aaaaaaaaaaaaaaa"
+      option
+        "aaaaaaaaaaaaaaa"
+      option
+        "aaaaaaaaaaaaaaa"
+    select#b @ 20 300 30 24
+      option
+        "b"
+    "\n\n"
+at 589 50: 0
+at 589.5 50: 0
+at 590 50: 0
+at 591 50: 0
+at 600 50: 0
+at 759 50: 0
+at 759.5 50: 0
+at 760 50: 0
+at 761 50: 0
+at 0 330: 0
+at 0.5 330: 0
+at 1 330: 0
+at 2 330: 0
+at 798 330: 0
+at 799 330: 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 589 50: 0
+  point 589.5 50: 0
+  point 590 50: 0
+  point 591 50: 0
+  point 600 50: 0
+  point 759 50: 0
+  point 759.5 50: 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0
+  point 0.5 330: 0
+  point 1 330: 0
+  point 2 330: 0
+  point 798 330: 0
+  point 799 330: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"
+- focus #a
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 589 50: 0
+  point 589.5 50: 0
+  point 590 50: 0
+  point 591 50: 0
+  point 600 50: 0
+  point 759 50: 0
+  point 759.5 50: 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0
+  point 0.5 330: 0
+  point 1 330: 0
+  point 2 330: 0
+  point 798 330: 0
+  point 799 330: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"
+- key Enter
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/1/0
+  event focusin 0/1/1/0
+  event keyup 0/1/1/0
+  :hover
+  :active
+  :focus 0/1/1/0
+  :focus-visible 0/1/1/0
+  :focus-within 0/1/1/0
+  activeElement 0/1/1/0
+  point 589 50: 0/1/1/0 0/1/1 0
+  point 589.5 50: 0/1/1/0 0/1/1 0
+  point 590 50: 0/1/1/0 0/1/1 0
+  point 591 50: 0/1/1/0 0/1/1 0
+  point 600 50: 0/1/1/0 0/1/1 0
+  point 759 50: 0/1/1 0
+  point 759.5 50: 0/1/1 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0
+  point 0.5 330: 0
+  point 1 330: 0
+  point 2 330: 0
+  point 798 330: 0
+  point 799 330: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"
+- key Escape
+  event keydown 0/1/1/0
+  event blur 0/1/1/0
+  event focusout 0/1/1/0
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  point 589 50: 0
+  point 589.5 50: 0
+  point 590 50: 0
+  point 591 50: 0
+  point 600 50: 0
+  point 759 50: 0
+  point 759.5 50: 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0
+  point 0.5 330: 0
+  point 1 330: 0
+  point 2 330: 0
+  point 798 330: 0
+  point 799 330: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"
+- focus #b
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  point 589 50: 0
+  point 589.5 50: 0
+  point 590 50: 0
+  point 591 50: 0
+  point 600 50: 0
+  point 759 50: 0
+  point 759.5 50: 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0
+  point 0.5 330: 0
+  point 1 330: 0
+  point 2 330: 0
+  point 798 330: 0
+  point 799 330: 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"
+- key Enter
+  event keydown 0/1/2
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/2/0
+  event focusin 0/1/2/0
+  event keyup 0/1/2/0
+  :hover
+  :active
+  :focus 0/1/2/0
+  :focus-visible 0/1/2/0
+  :focus-within 0/1/2/0
+  activeElement 0/1/2/0
+  point 589 50: 0
+  point 589.5 50: 0
+  point 590 50: 0
+  point 591 50: 0
+  point 600 50: 0
+  point 759 50: 0
+  point 759.5 50: 0
+  point 760 50: 0
+  point 761 50: 0
+  point 0 330: 0/1/2 0
+  point 0.5 330: 0/1/2/0 0/1/2 0
+  point 1 330: 0/1/2/0 0/1/2 0
+  point 2 330: 0/1/2/0 0/1/2 0
+  point 798 330: 0/1/2/0 0/1/2 0
+  point 799 330: 0/1/2/0 0/1/2 0
+  :checked 0/1/1/0 0/1/2/0
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2 0/1/2 0/1/2/0
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/2
+  control 0/1/1 selectedIndex 0 value "aaaaaaaaaaaaaaa"
+  control 0/1/2 selectedIndex 0 value "b"

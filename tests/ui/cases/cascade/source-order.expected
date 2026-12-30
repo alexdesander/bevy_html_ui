@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      "\np { color: rgb(1, 0, 0); }\np { color: rgb(2, 0, 0); }\n.a { color: rgb(3, 0, 0); }\np.a { color: rgb(4, 0, 0); }\n.b { color: rgb(5, 0, 0); }\n.c { color: rgb(6, 0, 0); }\n"
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      "\n.b { color: rgb(7, 0, 0); }\np { background-color: rgb(0, 1, 0); background-color: rgb(0, 2, 0); }\n"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    p
+      | color: rgb(2, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "p"
+    "\n"
+    p.a
+      | color: rgb(4, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "a"
+    "\n"
+    p.b.c
+      | color: rgb(7, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "bc"
+    "\n"
+    p.c.b
+      | color: rgb(7, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "cb"
+    "\n\n"

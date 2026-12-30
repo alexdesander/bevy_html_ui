@@ -1,0 +1,27 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 55px; height: 50px; }\n#d0 { left: 5px; top: 5px; background-image: radial-gradient(circle, #f00 10px, #00f 20px); }\n#d1 { left: 68px; top: 5px; background-image: radial-gradient(circle 20px, #f00 50%, #00f 50%); }\n#d2 { left: 131px; top: 5px; background-image: radial-gradient(#f00, 20%, #00f); }\n#d3 { left: 5px; top: 63px; background-image: radial-gradient(closest-side, #f00 90%, #00f); }\n#d4 { left: 68px; top: 63px; background-image: radial-gradient(circle closest-side, #f00 -50%, #00f 100%); }\n#d5 { left: 131px; top: 63px; background-image: radial-gradient(circle closest-side, #fff 0 5px, #000 5px 10px, #fff 10px 15px, #0a0 15px); }\n#d6 { left: 5px; top: 121px; background-image: radial-gradient(20px 10px, #f00 5px, #00f 10px); }\n#d7 { left: 68px; top: 121px; background-image: radial-gradient(circle closest-side, #f00, #ff0 150%); }\n#d8 { left: 131px; top: 121px; background-image: radial-gradient(#f00 200%, #00f 300%); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 55 50
+    "\n"
+    div#d1 @ 68 5 55 50
+    "\n"
+    div#d2 @ 131 5 55 50
+    "\n"
+    div#d3 @ 5 63 55 50
+    "\n"
+    div#d4 @ 68 63 55 50
+    "\n"
+    div#d5 @ 131 63 55 50
+    "\n"
+    div#d6 @ 5 121 55 50
+    "\n"
+    div#d7 @ 68 121 55 50
+    "\n"
+    div#d8 @ 131 121 55 50
+    "\n\n"

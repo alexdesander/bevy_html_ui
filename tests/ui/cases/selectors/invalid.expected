@@ -1,0 +1,38 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    div
+      p
+        "x"
+    "\n\n"
+? p:unknown
+! invalid
+? p >
+! invalid
+? [data-x
+? ..a
+! invalid
+? p::nope
+! invalid
+? #1
+! invalid
+? div/**/p
+! invalid
+? p!
+! invalid
+? > p
+! invalid
+? p ++ p
+! invalid
+? a|
+! invalid
+? p:
+! invalid
+? p::
+! invalid
+? p{
+! invalid
+? p)
+! invalid

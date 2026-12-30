@@ -1,0 +1,91 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 20
+  | opacity: 1
+  head
+    | opacity: 1
+    "\n"
+    style
+      | opacity: 1
+      "\n@keyframes fade { from { opacity: 0; } to { opacity: 1; } }\nbody { margin: 0; }\n#a { width: 20px; height: 20px; background: rgb(0, 0, 255); animation: fade 1s linear; }\n"
+    "\n"
+  body @ 0 0 800 20
+    | opacity: 1
+    "\n"
+    div#a @ 0 0 20 20
+      | opacity: 0
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 fade 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.25
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.5
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 0.75
+- wait 250
+  event animationend 0/1/1 fade 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 1
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 opacity: 1
+  | 0/0 opacity: 1
+  | 0/0/1 opacity: 1
+  | 0/1 opacity: 1
+  | 0/1/1 opacity: 1

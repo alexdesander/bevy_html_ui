@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 44px; height: 44px; background-color: #ddd }\n#b0 { left: 4px; top: 4px; box-sizing: border-box; border: 4px solid rgba(0, 0, 0, 0.4); background: url(tile.png) }\n#b1 { left: 52px; top: 4px; box-sizing: border-box; border: 4px solid rgba(0, 0, 0, 0.4); background: url(tile.png) border-box }\n#b2 { left: 100px; top: 4px; box-sizing: border-box; border: 4px solid rgba(0, 0, 0, 0.4); padding: 4px; background: url(tile.png) content-box }\n#b3 { left: 148px; top: 4px; box-sizing: border-box; border: 4px solid rgba(0, 0, 0, 0.4); padding: 4px; background: url(wide.png) 0 0 / cover padding-box content-box }\n#b4 { left: 4px; top: 52px; border-radius: 10px; background: url(tile.png) 0 0 / cover }\n#b5 { left: 52px; top: 52px; border-radius: 8px; background: url(picture.png) center no-repeat }\n#b6 { left: 100px; top: 52px; box-sizing: border-box; border: 6px solid; background: url(leaf.png) round }\n#b7 { left: 148px; top: 52px; box-sizing: border-box; border: 2px solid; padding: 5px; background: #ccc url(wide.png) center / contain no-repeat content-box }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 4 4 44 44
+    "\n"
+    div#b1 @ 52 4 44 44
+    "\n"
+    div#b2 @ 100 4 44 44
+    "\n"
+    div#b3 @ 148 4 44 44
+    "\n"
+    div#b4 @ 4 52 44 44
+    "\n"
+    div#b5 @ 52 52 44 44
+    "\n"
+    div#b6 @ 100 52 44 44
+    "\n"
+    div#b7 @ 148 52 44 44
+    "\n\n\n"

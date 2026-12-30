@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inventory</title>
+<link rel="stylesheet" href="inventory.css">
+</head>
+<body>
+<div class="table" data-class-dragging="pack.held.count" data-on-pointerup="drop">
+
+  <section>
+    <h1>Old chest</h1>
+    <div class="grid chest">
+      <div class="slot" data-for="slot, index : pack.chest"
+           data-on-pointerdown="grab('chest', index)" data-on-pointerup="drop('chest', index)" data-stop-pointerup
+           data-on-dblclick="send('chest', index)" data-on-pointerenter="enter('chest', index)" data-on-pointerleave="leave">
+        <i class="icon" data-if="slot.count" data-style-background-position="slot.item * -48 + 'px 0'"></i>
+        <b data-if="slot.count > 1">{{slot.count}}</b>
+      </div>
+    </div>
+    <footer><button data-on-click="take">Take all</button></footer>
+  </section>
+
+  <section>
+    <h1>Bag</h1>
+    <div class="sides">
+      <div class="grid worn">
+        <div class="slot" data-for="slot, index : pack.worn"
+             data-class-fits="pack.held.count && pack.items[pack.held.item].kind == pack.items[pack.fits[index]].kind"
+             data-on-pointerdown="grab('worn', index)" data-on-pointerup="drop('worn', index)" data-stop-pointerup
+             data-on-dblclick="send('worn', index)" data-on-pointerenter="enter('worn', index)" data-on-pointerleave="leave">
+          <i class="icon hint" data-if="!slot.count" data-style-background-position="pack.fits[index] * -48 + 'px 0'"></i>
+          <i class="icon" data-if="slot.count" data-style-background-position="slot.item * -48 + 'px 0'"></i>
+        </div>
+      </div>
+      <div class="grid bag">
+        <div class="slot" data-for="slot, index : pack.bag"
+             data-on-pointerdown="grab('bag', index)" data-on-pointerup="drop('bag', index)" data-stop-pointerup
+             data-on-dblclick="send('bag', index)" data-on-pointerenter="enter('bag', index)" data-on-pointerleave="leave">
+          <i class="icon" data-if="slot.count" data-style-background-position="slot.item * -48 + 'px 0'"></i>
+          <b data-if="slot.count > 1">{{slot.count}}</b>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <span>Attack <strong>{{pack.attack}}</strong></span>
+      <span>Armor <strong>{{pack.armor}}</strong></span>
+      <button data-on-click="sort">Sort</button>
+    </footer>
+  </section>
+
+  <div class="tip {{pack.items[pack.tip.item].rarity}}" data-if="pack.tip.count && !pack.held.count" data-class-left="pointer.right" data-class-above="pointer.low"
+       data-style-left="pointer.x + 'px'" data-style-top="pointer.y + 'px'">
+    <h2>{{pack.items[pack.tip.item].name}}</h2>
+    <div class="kind">{{pack.items[pack.tip.item].kind}}</div>
+    <div data-if="pack.items[pack.tip.item].attack">Attack {{pack.items[pack.tip.item].attack}}</div>
+    <div data-if="pack.items[pack.tip.item].armor">Armor {{pack.items[pack.tip.item].armor}}</div>
+    <div class="better" data-if="pack.gain > 0">{{pack.gain}} better than worn</div>
+    <div class="worse" data-if="pack.gain &lt; 0">{{-pack.gain}} worse than worn</div>
+    <p>{{pack.items[pack.tip.item].text}}</p>
+    <div class="worth" data-if="pack.items[pack.tip.item].worth">Worth {{pack.items[pack.tip.item].worth * pack.tip.count}}</div>
+  </div>
+
+  <div class="held" data-if="pack.held.count" data-style-left="pointer.x + 'px'" data-style-top="pointer.y + 'px'">
+    <i class="icon" data-style-background-position="pack.held.item * -48 + 'px 0'"></i>
+    <b data-if="pack.held.count > 1">{{pack.held.count}}</b>
+  </div>
+
+</div>
+</body>
+</html>

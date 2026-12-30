@@ -1,0 +1,646 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-property: all
+  | transition-duration: 0s
+  | transition-timing-function: ease
+  | transition-delay: 0s
+  | transition-behavior: normal
+  | animation-name: none
+  | animation-duration: 0s
+  | animation-timing-function: ease
+  | animation-delay: 0s
+  | animation-iteration-count: 1
+  | animation-direction: normal
+  | animation-fill-mode: none
+  | animation-play-state: running
+  head
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | transition-behavior: normal
+    | animation-name: none
+    | animation-duration: 0s
+    | animation-timing-function: ease
+    | animation-delay: 0s
+    | animation-iteration-count: 1
+    | animation-direction: normal
+    | animation-fill-mode: none
+    | animation-play-state: running
+    "\n"
+    style
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition: normal normal; }\n#p1 { transition: ease-in-out ease; }\n#p2 { transition: step-end opacity; }\n#p3 { transition: steps(2) 1s; }\n#p4 { transition: none none; }\n#p5 { transition: --x 1s; }\n#p6 { transition: -1s -2s; }\n#p7 { transition: 1s -1s 2s; }\n#p8 { transition: allow-discrete allow-discrete; }\n#p9 { transition: all 1s, all 2s, all 3s; }\n#p10 { transition: NONE; }\n#p11 { transition: opacity 1s, ; }\n#p12 { transition: linear(0, 1) 1s; }\n#p13 { transition: 0s; }\n#p14 { transition: inherit, opacity; }\n#p15 { transition: default; }\n#p16 { animation: auto auto; }\n#p17 { animation: 1s auto; }\n#p18 { animation: \"none\"; }\n#p19 { animation: none \"none\"; }\n#p20 { animation: running paused; }\n#p21 { animation: alternate-reverse alternate; }\n#p22 { animation: backwards both forwards; }\n#p23 { animation: infinite 2; }\n#p24 { animation: 2 infinite; }\n#p25 { animation: 0 spin; }\n#p26 { animation: -1s 1s; }\n#p27 { animation: -1s -2s; }\n#p28 { animation: 1s 2s spin -3s; }\n#p29 { animation: spin 1s linear(0, 1) 2s; }\n#p30 { animation: auto 1s; }\n#p31 { animation: auto -1s auto; }\n#p32 { animation: initial; }\n#p33 { animation: unset, spin; }\n#p34 { animation: steps(2, start) steps(3); }\n#p35 { animation: ease-in ease-in-out; }\n#p36 { animation: none, none; }\n#p37 { animation: a, b, c; }\n#p38 { animation: running 1s spin running; }\n"
+    "\n"
+  body
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | transition-behavior: normal
+    | animation-name: none
+    | animation-duration: 0s
+    | animation-timing-function: ease
+    | animation-delay: 0s
+    | animation-iteration-count: 1
+    | animation-direction: normal
+    | animation-fill-mode: none
+    | animation-play-state: running
+    "\n"
+    p#p0
+      | transition-property: normal
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p1
+      | transition-property: ease
+      | transition-duration: 0s
+      | transition-timing-function: ease-in-out
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p2
+      | transition-property: opacity
+      | transition-duration: 0s
+      | transition-timing-function: steps(1)
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p3
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: steps(2)
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p4
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p5
+      | transition-property: --x
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p6
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p7
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p8
+      | transition-property: allow-discrete
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: allow-discrete
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p9
+      | transition-property: all, all, all
+      | transition-duration: 1s, 2s, 3s
+      | transition-timing-function: ease, ease, ease
+      | transition-delay: 0s, 0s, 0s
+      | transition-behavior: normal, normal, normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p10
+      | transition-property: none
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p11
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p12
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: linear(0 0%, 1 100%)
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p13
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p14
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p15
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p16
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: auto
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p17
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: auto
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p18
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: "none"
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p19
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: "none"
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p20
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: paused
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p21
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: alternate
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: alternate-reverse
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p22
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p23
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p24
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: infinite
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 2
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p25
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: spin
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 0
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p26
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 1s
+      | animation-timing-function: ease
+      | animation-delay: -1s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p27
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p28
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p29
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: spin
+      | animation-duration: 1s
+      | animation-timing-function: linear(0 0%, 1 100%)
+      | animation-delay: 2s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p30
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 1s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p31
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: auto
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: -1s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p32
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p33
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p34
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p35
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: ease-in-out
+      | animation-duration: 0s
+      | animation-timing-function: ease-in
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n"
+    p#p36
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none, none
+      | animation-duration: 0s, 0s
+      | animation-timing-function: ease, ease
+      | animation-delay: 0s, 0s
+      | animation-iteration-count: 1, 1
+      | animation-direction: normal, normal
+      | animation-fill-mode: none, none
+      | animation-play-state: running, running
+    "\n"
+    p#p37
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: a, b, c
+      | animation-duration: 0s, 0s, 0s
+      | animation-timing-function: ease, ease, ease
+      | animation-delay: 0s, 0s, 0s
+      | animation-iteration-count: 1, 1, 1
+      | animation-direction: normal, normal, normal
+      | animation-fill-mode: none, none, none
+      | animation-play-state: running, running, running
+    "\n"
+    p#p38
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      | animation-name: none
+      | animation-duration: 0s
+      | animation-timing-function: ease
+      | animation-delay: 0s
+      | animation-iteration-count: 1
+      | animation-direction: normal
+      | animation-fill-mode: none
+      | animation-play-state: running
+    "\n\n"

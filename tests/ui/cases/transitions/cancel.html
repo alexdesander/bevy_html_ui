@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Cancelling: removing the property from transition-property (during the delay and while active), display: none on an ancestor, transition-property: none with a negative delay; transitioncancel with the active time, the value jumping to the new one, and nothing restarting on show; an element removed mid-run sends nothing that reaches the document. -->
+<html><head>
+<style>
+body { margin: 0; }
+#b { width: 10px; opacity: 1; transition: opacity 1s linear 200ms; }
+#b.on { opacity: 0; }
+#c { width: 10px; opacity: 1; transition: opacity 1s linear; }
+#c.on { opacity: 0; }
+#d { width: 10px; opacity: 1; transition: opacity 1s linear 400ms; }
+#d.on { opacity: 0; }
+#e { width: 10px; opacity: 1; transition: opacity 1s linear -200ms; }
+#e.on { opacity: 0; }
+#r { width: 10px; opacity: 1; transition: opacity 1s linear; }
+#r.on { opacity: 0; }
+</style>
+</head><body>
+<div id="b"></div><div id="p"><div id="c"></div></div><div id="d"></div><div id="e"></div><div id="r"></div>
+</body></html>

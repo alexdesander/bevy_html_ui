@@ -1,0 +1,199 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-timing-function: ease
+  head
+    | transition-timing-function: ease
+    "\n"
+    style
+      | transition-timing-function: ease
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition-timing-function: steps(7); transition-timing-function: linear; }\n#p1 { transition-timing-function: steps(7); transition-timing-function: ease; }\n#p2 { transition-timing-function: steps(7); transition-timing-function: ease-in; }\n#p3 { transition-timing-function: steps(7); transition-timing-function: ease-out; }\n#p4 { transition-timing-function: steps(7); transition-timing-function: ease-in-out; }\n#p5 { transition-timing-function: steps(7); transition-timing-function: EASE-IN; }\n#p6 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1); }\n#p7 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0, 0, 1, 1); }\n#p8 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.42, 0, 1, 1); }\n#p9 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.1, -0.5, 0.9, 1.5); }\n#p10 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(.1, 2, .3, -3); }\n#p11 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(1.1, 0, 1, 1); }\n#p12 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(-0.1, 0, 1, 1); }\n#p13 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0, 0, 1); }\n#p14 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0 0 1 1); }\n#p15 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(1, 1, 0, 0); }\n#p16 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.5, 1e40, 0.5, 0); }\n#p17 { transition-timing-function: steps(7); transition-timing-function: steps(1); }\n#p18 { transition-timing-function: steps(7); transition-timing-function: steps(4); }\n#p19 { transition-timing-function: steps(7); transition-timing-function: steps(4, end); }\n#p20 { transition-timing-function: steps(7); transition-timing-function: steps(4, start); }\n#p21 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-end); }\n#p22 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-start); }\n#p23 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-none); }\n#p24 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-both); }\n#p25 { transition-timing-function: steps(7); transition-timing-function: steps(1, jump-none); }\n#p26 { transition-timing-function: steps(7); transition-timing-function: steps(2, jump-none); }\n#p27 { transition-timing-function: steps(7); transition-timing-function: steps(0); }\n#p28 { transition-timing-function: steps(7); transition-timing-function: steps(-1); }\n#p29 { transition-timing-function: steps(7); transition-timing-function: steps(1.5); }\n#p30 { transition-timing-function: steps(7); transition-timing-function: steps(3, middle); }\n#p31 { transition-timing-function: steps(7); transition-timing-function: steps(start, 3); }\n#p32 { transition-timing-function: steps(7); transition-timing-function: steps(); }\n#p33 { transition-timing-function: steps(7); transition-timing-function: step-start; }\n#p34 { transition-timing-function: steps(7); transition-timing-function: step-end; }\n#p35 { transition-timing-function: steps(7); transition-timing-function: steps(1, start); }\n#p36 { transition-timing-function: steps(7); transition-timing-function: steps(1, end); }\n#p37 { transition-timing-function: steps(7); transition-timing-function: linear(); }\n#p38 { transition-timing-function: steps(7); transition-timing-function: linear(0); }\n#p39 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1); }\n#p40 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.5, 1); }\n#p41 { transition-timing-function: steps(7); transition-timing-function: linear(0 0%, 1 100%); }\n#p42 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.25 75%, 1); }\n#p43 { transition-timing-function: steps(7); transition-timing-function: linear(0 0% 50%, 1); }\n#p44 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1 50% 100%); }\n#p45 { transition-timing-function: steps(7); transition-timing-function: linear(0, 2, -1, 1); }\n#p46 { transition-timing-function: steps(7); transition-timing-function: linear(0 20%, 0.5 10%, 1); }\n#p47 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.5 25% 75%, 1 100%); }\n#p48 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1 120%); }\n#p49 { transition-timing-function: steps(7); transition-timing-function: linear(0 -10%, 1); }\n#p50 { transition-timing-function: steps(7); transition-timing-function: linear(0 %, 1); }\n#p51 { transition-timing-function: steps(7); transition-timing-function: linear(0 1px, 1); }\n#p52 { transition-timing-function: steps(7); transition-timing-function: linear(0, , 1); }\n#p53 { transition-timing-function: steps(7); transition-timing-function: linear(1, 0); }\n#p54 { transition-timing-function: steps(7); transition-timing-function: linear(0.5); }\n#p55 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.2, 0.4, 0.6, 0.8, 1); }\n#p56 { transition-timing-function: steps(7); transition-timing-function: ease, linear; }\n#p57 { transition-timing-function: steps(7); transition-timing-function: ease-in, steps(2), cubic-bezier(0, 0, 1, 1); }\n#p58 { transition-timing-function: steps(7); transition-timing-function: bounce; }\n#p59 { transition-timing-function: steps(7); transition-timing-function: ease ease; }\n#p60 { transition-timing-function: steps(7); transition-timing-function: steps(3, jump-none), step-end; }\n#p61 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1.0); }\n"
+    "\n"
+  body
+    | transition-timing-function: ease
+    "\n"
+    p#p0
+      | transition-timing-function: linear
+    "\n"
+    p#p1
+      | transition-timing-function: ease
+    "\n"
+    p#p2
+      | transition-timing-function: ease-in
+    "\n"
+    p#p3
+      | transition-timing-function: ease-out
+    "\n"
+    p#p4
+      | transition-timing-function: ease-in-out
+    "\n"
+    p#p5
+      | transition-timing-function: ease-in
+    "\n"
+    p#p6
+      | transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1)
+    "\n"
+    p#p7
+      | transition-timing-function: cubic-bezier(0, 0, 1, 1)
+    "\n"
+    p#p8
+      | transition-timing-function: cubic-bezier(0.42, 0, 1, 1)
+    "\n"
+    p#p9
+      | transition-timing-function: cubic-bezier(0.1, -0.5, 0.9, 1.5)
+    "\n"
+    p#p10
+      | transition-timing-function: cubic-bezier(0.1, 2, 0.3, -3)
+    "\n"
+    p#p11
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p12
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p13
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p14
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p15
+      | transition-timing-function: cubic-bezier(1, 1, 0, 0)
+    "\n"
+    p#p16
+      | transition-timing-function: cubic-bezier(0.5, 3.40282e+38, 0.5, 0)
+    "\n"
+    p#p17
+      | transition-timing-function: steps(1)
+    "\n"
+    p#p18
+      | transition-timing-function: steps(4)
+    "\n"
+    p#p19
+      | transition-timing-function: steps(4)
+    "\n"
+    p#p20
+      | transition-timing-function: steps(4, start)
+    "\n"
+    p#p21
+      | transition-timing-function: steps(4)
+    "\n"
+    p#p22
+      | transition-timing-function: steps(4, jump-start)
+    "\n"
+    p#p23
+      | transition-timing-function: steps(4, jump-none)
+    "\n"
+    p#p24
+      | transition-timing-function: steps(4, jump-both)
+    "\n"
+    p#p25
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p26
+      | transition-timing-function: steps(2, jump-none)
+    "\n"
+    p#p27
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p28
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p29
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p30
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p31
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p32
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p33
+      | transition-timing-function: steps(1, start)
+    "\n"
+    p#p34
+      | transition-timing-function: steps(1)
+    "\n"
+    p#p35
+      | transition-timing-function: steps(1, start)
+    "\n"
+    p#p36
+      | transition-timing-function: steps(1)
+    "\n"
+    p#p37
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p38
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p39
+      | transition-timing-function: linear(0 0%, 1 100%)
+    "\n"
+    p#p40
+      | transition-timing-function: linear(0 0%, 0.5 50%, 1 100%)
+    "\n"
+    p#p41
+      | transition-timing-function: linear(0 0%, 1 100%)
+    "\n"
+    p#p42
+      | transition-timing-function: linear(0 0%, 0.25 75%, 1 100%)
+    "\n"
+    p#p43
+      | transition-timing-function: linear(0 0%, 0 50%, 1 100%)
+    "\n"
+    p#p44
+      | transition-timing-function: linear(0 0%, 1 50%, 1 100%)
+    "\n"
+    p#p45
+      | transition-timing-function: linear(0 0%, 2 33.3333%, -1 66.6667%, 1 100%)
+    "\n"
+    p#p46
+      | transition-timing-function: linear(0 20%, 0.5 20%, 1 100%)
+    "\n"
+    p#p47
+      | transition-timing-function: linear(0 0%, 0.5 25%, 0.5 75%, 1 100%)
+    "\n"
+    p#p48
+      | transition-timing-function: linear(0 0%, 1 120%)
+    "\n"
+    p#p49
+      | transition-timing-function: linear(0 -10%, 1 100%)
+    "\n"
+    p#p50
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p51
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p52
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p53
+      | transition-timing-function: linear(1 0%, 0 100%)
+    "\n"
+    p#p54
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p55
+      | transition-timing-function: linear(0 0%, 0.2 20%, 0.4 40%, 0.6 60%, 0.8 80%, 1 100%)
+    "\n"
+    p#p56
+      | transition-timing-function: ease, linear
+    "\n"
+    p#p57
+      | transition-timing-function: ease-in, steps(2), cubic-bezier(0, 0, 1, 1)
+    "\n"
+    p#p58
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p59
+      | transition-timing-function: steps(7)
+    "\n"
+    p#p60
+      | transition-timing-function: steps(3, jump-none), steps(1)
+    "\n"
+    p#p61
+      | transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1)
+    "\n\n"

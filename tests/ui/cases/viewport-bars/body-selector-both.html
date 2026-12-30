@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Group viewport-bars: the viewport's scrollbars, styled by ::-webkit-scrollbar rules that reach the root scroller as in Chromium (the body's where they style it, else the root element's), with elementsFromPoint over them. body::-webkit-scrollbar styles both bars and the corner of a viewport that html's overflow scrolls. -->
+<html><head>
+<style>
+html { overflow: scroll; }
+body { margin: 0; }
+body::-webkit-scrollbar { width: 18px; height: 11px; }
+.fill { width: 1500px; height: 1500px; background: #888; }
+</style>
+</head><body>
+<div class="fill"></div>
+</body></html>

@@ -1,0 +1,61 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | padding-left: 0px
+  | margin-left: 0px
+  | letter-spacing: normal
+  | border-top-width: 0px
+  | flex-basis: auto
+  head
+    | padding-left: 0px
+    | margin-left: 0px
+    | letter-spacing: normal
+    | border-top-width: 0px
+    | flex-basis: auto
+    "\n"
+    style
+      | padding-left: 0px
+      | margin-left: 0px
+      | letter-spacing: normal
+      | border-top-width: 0px
+      | flex-basis: auto
+      "\n.a { padding-left: 1e9px; margin-left: -1e9px; font-size: 20px; }\n.b { padding-left: 1e30px; letter-spacing: 1e9px; }\n.c { border: 1e9px solid; }\n.d { flex-basis: 1e9px; padding-left: calc(1px * 1e38); }\n"
+    "\n"
+  body
+    | padding-left: 0px
+    | margin-left: 8px
+    | letter-spacing: normal
+    | border-top-width: 0px
+    | flex-basis: auto
+    "\n"
+    div.a
+      | padding-left: 3.35544e+07px
+      | margin-left: -3.35544e+07px
+      | letter-spacing: normal
+      | border-top-width: 0px
+      | flex-basis: auto
+      "a"
+    "\n"
+    div.b
+      | padding-left: 3.35544e+07px
+      | margin-left: 0px
+      | letter-spacing: 3.35544e+07px
+      | border-top-width: 0px
+      | flex-basis: auto
+      "b"
+    "\n"
+    div.c
+      | padding-left: 0px
+      | margin-left: 0px
+      | letter-spacing: normal
+      | border-top-width: 3.35544e+07px
+      | flex-basis: auto
+      "c"
+    "\n"
+    div.d
+      | padding-left: 3.35544e+07px
+      | margin-left: 0px
+      | letter-spacing: normal
+      | border-top-width: 0px
+      | flex-basis: 3.35544e+07px
+      "d"
+    "\n\n"

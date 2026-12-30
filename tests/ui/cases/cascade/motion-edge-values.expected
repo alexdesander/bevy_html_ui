@@ -1,0 +1,442 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-property: all
+  | transition-duration: 0s
+  | transition-timing-function: ease
+  | transition-delay: 0s
+  | animation-name: none
+  | animation-iteration-count: 1
+  | animation-duration: 0s
+  head
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | animation-name: none
+    | animation-iteration-count: 1
+    | animation-duration: 0s
+    "\n"
+    style
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition-property: BOGUS; }\n#p1 { transition-property: --Custom; }\n#p2 { transition-property: -webkit-transform; }\n#p3 { transition-property: Display, OPACITY, Rotate, BOGUS; }\n#p4 { transition-property: all, none; }\n#p5 { transition-property: NONE; }\n#p6 { animation-name: \"none\"; }\n#p7 { animation-name: \"\"; }\n#p8 { animation-name: \"initial\"; }\n#p9 { animation-name: \"default\"; }\n#p10 { animation-name: NONE; }\n#p11 { animation-name: \"1a\"; }\n#p12 { animation-name: \"-\"; }\n#p13 { animation-name: none, \"none\", None; }\n#p14 { transition-delay: -0s; }\n#p15 { transition-delay: +1s; }\n#p16 { transition-duration: 1e-7s; }\n#p17 { transition-duration: 0.5ms; }\n#p18 { transition-duration: 1E3MS; }\n#p19 { transition-duration: 1.000001s; }\n#p20 { transition-duration: 1e39s; }\n#p21 { animation-iteration-count: 1e-7; }\n#p22 { animation-iteration-count: -0; }\n#p23 { animation-iteration-count: 0.333333333; }\n#p24 { animation-duration: AUTO, 0.1ms; }\n#p25 { transition-timing-function: cubic-bezier(0, 0, 0, 0); }\n#p26 { transition-timing-function: cubic-bezier(1, 1, 1, 1); }\n#p27 { transition-timing-function: cubic-bezier(0.1, 1e39, 0.2, -1e39); }\n#p28 { transition-timing-function: steps(2.0); }\n#p29 { transition-timing-function: steps(+2); }\n#p30 { transition-timing-function: steps(1e1); }\n#p31 { transition-timing-function: STEPS(2, JUMP-BOTH); }\n#p32 { transition-timing-function: steps(2, jump-end); }\n#p33 { transition-timing-function: linear(0 0% 100%); }\n#p34 { transition-timing-function: linear(0 50%, 1 50%); }\n#p35 { transition-timing-function: linear(1e39, 1); }\n#p36 { transition-timing-function: linear(0, 1 1e39%); }\n#p37 { transition-timing-function: linear(50% 0, 1); }\n#p38 { transition-timing-function: linear(0 10% 20% 30%, 1); }\n#p39 { transition-timing-function: linear(-0, 1); }\n#p40 { transition-timing-function: linear(0, 0.1, 0.2, 1 10%); }\n#p41 { transition-timing-function: linear(0.333333333, 1 33.333333%); }\n#p42 { transition-timing-function: LINEAR(0, 1); }\n#p43 { transition-timing-function: cubic-bezier(0.1 , 0.2,0.3,0.4); }\n#p44 { transition-timing-function: linear(0, 1 50%, 2, 3 40%, 4); }\n"
+    "\n"
+  body
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | animation-name: none
+    | animation-iteration-count: 1
+    | animation-duration: 0s
+    "\n"
+    p#p0
+      | transition-property: BOGUS
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p1
+      | transition-property: --Custom
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p2
+      | transition-property: -webkit-transform
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p3
+      | transition-property: display, opacity, rotate, BOGUS
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p4
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p5
+      | transition-property: none
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p6
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: "none"
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p7
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p8
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: "initial"
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p9
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: "default"
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p10
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p11
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: \31 a
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p12
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: \-
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p13
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none, "none", none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p14
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p15
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 1s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p16
+      | transition-property: all
+      | transition-duration: 1e-07s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p17
+      | transition-property: all
+      | transition-duration: 0.0005s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p18
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p19
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p20
+      | transition-property: all
+      | transition-duration: 3.40282e+38s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p21
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1e-07
+      | animation-duration: 0s
+    "\n"
+    p#p22
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 0
+      | animation-duration: 0s
+    "\n"
+    p#p23
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 0.333333
+      | animation-duration: 0s
+    "\n"
+    p#p24
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s, 0.0001s
+    "\n"
+    p#p25
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: cubic-bezier(0, 0, 0, 0)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p26
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: cubic-bezier(1, 1, 1, 1)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p27
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: cubic-bezier(0.1, 3.40282e+38, 0.2, -3.40282e+38)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p28
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p29
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: steps(2)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p30
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p31
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: steps(2, jump-both)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p32
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: steps(2)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p33
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p34
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 50%, 1 50%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p35
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(3.40282e+38 0%, 1 100%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p36
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 0%, 1 3.40282e+38%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p37
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 50%, 1 100%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p38
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p39
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 0%, 1 100%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p40
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 0%, 0.1 3.33333%, 0.2 6.66667%, 1 10%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p41
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0.333333 0%, 1 33.3333%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p42
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 0%, 1 100%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p43
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: cubic-bezier(0.1, 0.2, 0.3, 0.4)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n"
+    p#p44
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear(0 0%, 1 50%, 2 50%, 3 50%, 4 100%)
+      | transition-delay: 0s
+      | animation-name: none
+      | animation-iteration-count: 1
+      | animation-duration: 0s
+    "\n\n"

@@ -1,0 +1,211 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | pointer-events: auto
+  | cursor: auto
+  head
+    | pointer-events: auto
+    | cursor: auto
+    "\n"
+    style
+      | pointer-events: auto
+      | cursor: auto
+      "\n.none { pointer-events: none; }\n.auto { pointer-events: AUTO; }\n.pe-inherit { pointer-events: inherit; }\n.pe-initial { pointer-events: initial; }\n.pe-unset { pointer-events: unset; }\n.pe-bad { pointer-events: never; }\n.pe-two { pointer-events: none auto; }\n.pointer { cursor: pointer; }\n.c-inherit { cursor: inherit; }\n.c-initial { cursor: initial; }\n.c-unset { cursor: unset; }\n.c-bad { cursor: hand; }\n.c-url { cursor: url(a.png); }\n.c-two { cursor: pointer text; }\n.k1 { cursor: default; } .k2 { cursor: none; } .k3 { cursor: context-menu; } .k4 { cursor: help; }\n.k5 { cursor: Progress; } .k6 { cursor: wait; } .k7 { cursor: cell; } .k8 { cursor: crosshair; }\n.k9 { cursor: text; } .k10 { cursor: vertical-text; } .k11 { cursor: alias; } .k12 { cursor: copy; }\n.k13 { cursor: move; } .k14 { cursor: no-drop; } .k15 { cursor: not-allowed; } .k16 { cursor: grab; }\n.k17 { cursor: grabbing; } .k18 { cursor: e-resize; } .k19 { cursor: n-resize; } .k20 { cursor: ne-resize; }\n.k21 { cursor: nw-resize; } .k22 { cursor: s-resize; } .k23 { cursor: se-resize; } .k24 { cursor: sw-resize; }\n.k25 { cursor: w-resize; } .k26 { cursor: ew-resize; } .k27 { cursor: ns-resize; } .k28 { cursor: nesw-resize; }\n.k29 { cursor: nwse-resize; } .k30 { cursor: col-resize; } .k31 { cursor: row-resize; } .k32 { cursor: all-scroll; }\n.k33 { cursor: zoom-in; } .k34 { cursor: zoom-out; } .k35 { cursor: auto; }\n"
+    "\n"
+  body
+    | pointer-events: auto
+    | cursor: auto
+    "\n"
+    div.none.pointer
+      | pointer-events: none
+      | cursor: pointer
+      "a\n  "
+      span
+        | pointer-events: none
+        | cursor: pointer
+        "inherits"
+      "\n  "
+      span.auto
+        | pointer-events: auto
+        | cursor: pointer
+        "auto"
+      "\n  "
+      span.pe-inherit.c-inherit
+        | pointer-events: none
+        | cursor: pointer
+        "inherit"
+      "\n  "
+      span.pe-initial.c-initial
+        | pointer-events: auto
+        | cursor: auto
+        "initial"
+      "\n  "
+      span.pe-unset.c-unset
+        | pointer-events: none
+        | cursor: pointer
+        "unset"
+      "\n  "
+      span.pe-bad.c-bad
+        | pointer-events: none
+        | cursor: pointer
+        "bad"
+      "\n  "
+      span.pe-two.c-two
+        | pointer-events: none
+        | cursor: pointer
+        "two"
+      "\n  "
+      span.c-url
+        | pointer-events: none
+        | cursor: pointer
+        "url"
+      "\n"
+    "\n"
+    div.k1
+      | pointer-events: auto
+      | cursor: default
+      "1"
+    div.k2
+      | pointer-events: auto
+      | cursor: none
+      "2"
+    div.k3
+      | pointer-events: auto
+      | cursor: context-menu
+      "3"
+    div.k4
+      | pointer-events: auto
+      | cursor: help
+      "4"
+    "\n"
+    div.k5
+      | pointer-events: auto
+      | cursor: progress
+      "5"
+    div.k6
+      | pointer-events: auto
+      | cursor: wait
+      "6"
+    div.k7
+      | pointer-events: auto
+      | cursor: cell
+      "7"
+    div.k8
+      | pointer-events: auto
+      | cursor: crosshair
+      "8"
+    "\n"
+    div.k9
+      | pointer-events: auto
+      | cursor: text
+      "9"
+    div.k10
+      | pointer-events: auto
+      | cursor: vertical-text
+      "10"
+    div.k11
+      | pointer-events: auto
+      | cursor: alias
+      "11"
+    div.k12
+      | pointer-events: auto
+      | cursor: copy
+      "12"
+    "\n"
+    div.k13
+      | pointer-events: auto
+      | cursor: move
+      "13"
+    div.k14
+      | pointer-events: auto
+      | cursor: no-drop
+      "14"
+    div.k15
+      | pointer-events: auto
+      | cursor: not-allowed
+      "15"
+    div.k16
+      | pointer-events: auto
+      | cursor: grab
+      "16"
+    "\n"
+    div.k17
+      | pointer-events: auto
+      | cursor: grabbing
+      "17"
+    div.k18
+      | pointer-events: auto
+      | cursor: e-resize
+      "18"
+    div.k19
+      | pointer-events: auto
+      | cursor: n-resize
+      "19"
+    div.k20
+      | pointer-events: auto
+      | cursor: ne-resize
+      "20"
+    "\n"
+    div.k21
+      | pointer-events: auto
+      | cursor: nw-resize
+      "21"
+    div.k22
+      | pointer-events: auto
+      | cursor: s-resize
+      "22"
+    div.k23
+      | pointer-events: auto
+      | cursor: se-resize
+      "23"
+    div.k24
+      | pointer-events: auto
+      | cursor: sw-resize
+      "24"
+    "\n"
+    div.k25
+      | pointer-events: auto
+      | cursor: w-resize
+      "25"
+    div.k26
+      | pointer-events: auto
+      | cursor: ew-resize
+      "26"
+    div.k27
+      | pointer-events: auto
+      | cursor: ns-resize
+      "27"
+    div.k28
+      | pointer-events: auto
+      | cursor: nesw-resize
+      "28"
+    "\n"
+    div.k29
+      | pointer-events: auto
+      | cursor: nwse-resize
+      "29"
+    div.k30
+      | pointer-events: auto
+      | cursor: col-resize
+      "30"
+    div.k31
+      | pointer-events: auto
+      | cursor: row-resize
+      "31"
+    div.k32
+      | pointer-events: auto
+      | cursor: all-scroll
+      "32"
+    "\n"
+    div.k33
+      | pointer-events: auto
+      | cursor: zoom-in
+      "33"
+    div.k34
+      | pointer-events: auto
+      | cursor: zoom-out
+      "34"
+    div.k35.pointer
+      | pointer-events: auto
+      | cursor: auto
+      "35"
+    "\n\n"

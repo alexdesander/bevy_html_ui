@@ -1,0 +1,13 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 140
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; background: white; }\nprogress { appearance: none; display: block; margin: 10px; width: 160px; height: 20px; border: 2px solid rgb(0, 0, 0); }\nprogress::-webkit-progress-bar { background-color: rgb(200, 200, 200); padding: 2px; }\nprogress::-webkit-progress-value { background-color: rgb(0, 120, 0); }\n.b::-webkit-progress-value { background-color: rgb(160, 0, 0); border-right: 4px solid rgb(0, 0, 160); }\n.c { height: 30px; }\n"
+    "\n"
+  body @ 0 10 800 120
+    progress [value="0.5"] @ 10 10 160 20
+    progress.b [max="4" value="3"] @ 10 40 160 20
+    progress.c [value="0"] @ 10 70 160 30
+    progress [value="1"] @ 10 110 160 20
+    "\n"

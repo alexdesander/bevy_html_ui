@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A field shows its placeholder while its value is empty: typing hides it, deleting the last character shows it again; a field with display: inline types and scrolls as an inline-block one. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px Ahem; }
+input { font: 20px Ahem; margin: 4px; }
+.inline { display: inline; }
+</style>
+</head><body>
+<div><input id="a" size="6" placeholder="xx yy"><input id="b" size="6" placeholder="zz" value="ab"></div>
+<div>x <input id="c" class="inline" size="3" placeholder="pp"> y</div>
+</body></html>

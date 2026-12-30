@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Shadows of boxes whose transforms keep rectangles along the axes. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; background: #eee; }
+#a { left: 14px; top: 14px; width: 24px; height: 20px; transform: scale(1.5, 1.25); box-shadow: 3px 3px 4px #0008, inset 2px 2px #f80; }
+#b { left: 64px; top: 14px; width: 24px; height: 20px; transform: scale(1.5); box-shadow: 3px 3px 4px #000; }
+#c { left: 16px; top: 66px; width: 20px; height: 12px; transform: scale(1, 2); box-shadow: 3px 3px 8px #000; }
+#e { left: 60px; top: 60px; width: 20px; height: 16px; transform: scale(1.25) rotate(90deg); border: 6px solid #888; box-shadow: 4px 4px #333; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="e"></div>
+</body></html>

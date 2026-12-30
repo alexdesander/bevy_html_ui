@@ -1,0 +1,302 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | transition-property: all
+  | transition-duration: 0s
+  | transition-timing-function: ease
+  | transition-delay: 0s
+  | transition-behavior: normal
+  head
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | transition-behavior: normal
+    "\n"
+    style
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { transition: opacity 1s; }\n#p1 { transition: 1s; }\n#p2 { transition: 1s 2s; }\n#p3 { transition: opacity 1s 2s ease-in; }\n#p4 { transition: ease-in 1s opacity 2s; }\n#p5 { transition: all 0s ease 0s; }\n#p6 { transition: none; }\n#p7 { transition: none 1s; }\n#p8 { transition: opacity; }\n#p9 { transition: linear; }\n#p10 { transition: 2s linear 1s color; }\n#p11 { transition: opacity 1s, color 2s; }\n#p12 { transition: opacity 1s, none; }\n#p13 { transition: none, opacity 1s; }\n#p14 { transition: all, opacity; }\n#p15 { transition: allow-discrete; }\n#p16 { transition: display 1s allow-discrete; }\n#p17 { transition: allow-discrete opacity 1s; }\n#p18 { transition: normal 1s; }\n#p19 { transition: opacity 1s, transform 2s allow-discrete, color; }\n#p20 { transition: 1s 2s 3s; }\n#p21 { transition: opacity color; }\n#p22 { transition: ease ease; }\n#p23 { transition: 1s linear ease; }\n#p24 { transition: opacity 1s,; }\n#p25 { transition: bogus 1s; }\n#p26 { transition: steps(2, start) 100ms margin-left; }\n#p27 { transition: cubic-bezier(0, 1, 1, 0) 1s width; }\n#p28 { transition: initial; }\n#p29 { transition: inherit; }\n#p30 { transition: opacity 1s initial; }\n#p31 { transition: -1s opacity; }\n#p32 { transition: 1s -1s; }\n#p33 { transition: allow-discrete normal; }\n#p34 { transition: opacity 1s allow-discrete, opacity 2s normal; }\n#p35 { transition-duration: 9s; transition: opacity; }\n#p36 { transition: opacity 1s; transition-delay: 3s, 4s; }\n#p37 { transition: opacity 1s; transition-property: color, width; }\n#p38 { transition: opacity 1s 2s; transition: bogus bogus; }\n"
+    "\n"
+  body
+    | transition-property: all
+    | transition-duration: 0s
+    | transition-timing-function: ease
+    | transition-delay: 0s
+    | transition-behavior: normal
+    "\n"
+    p#p0
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p1
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p2
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 2s
+      | transition-behavior: normal
+    "\n"
+    p#p3
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease-in
+      | transition-delay: 2s
+      | transition-behavior: normal
+    "\n"
+    p#p4
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease-in
+      | transition-delay: 2s
+      | transition-behavior: normal
+    "\n"
+    p#p5
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p6
+      | transition-property: none
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p7
+      | transition-property: none
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p8
+      | transition-property: opacity
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p9
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: linear
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p10
+      | transition-property: color
+      | transition-duration: 2s
+      | transition-timing-function: linear
+      | transition-delay: 1s
+      | transition-behavior: normal
+    "\n"
+    p#p11
+      | transition-property: opacity, color
+      | transition-duration: 1s, 2s
+      | transition-timing-function: ease, ease
+      | transition-delay: 0s, 0s
+      | transition-behavior: normal, normal
+    "\n"
+    p#p12
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p13
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p14
+      | transition-property: all, opacity
+      | transition-duration: 0s, 0s
+      | transition-timing-function: ease, ease
+      | transition-delay: 0s, 0s
+      | transition-behavior: normal, normal
+    "\n"
+    p#p15
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p16
+      | transition-property: display
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p17
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p18
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p19
+      | transition-property: opacity, transform, color
+      | transition-duration: 1s, 2s, 0s
+      | transition-timing-function: ease, ease, ease
+      | transition-delay: 0s, 0s, 0s
+      | transition-behavior: normal, allow-discrete, normal
+    "\n"
+    p#p20
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p21
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p22
+      | transition-property: ease
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p23
+      | transition-property: ease
+      | transition-duration: 1s
+      | transition-timing-function: linear
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p24
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p25
+      | transition-property: bogus
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p26
+      | transition-property: margin-left
+      | transition-duration: 0.1s
+      | transition-timing-function: steps(2, start)
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p27
+      | transition-property: width
+      | transition-duration: 1s
+      | transition-timing-function: cubic-bezier(0, 1, 1, 0)
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p28
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p29
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p30
+      | transition-property: all
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p31
+      | transition-property: opacity
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: -1s
+      | transition-behavior: normal
+    "\n"
+    p#p32
+      | transition-property: all
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: -1s
+      | transition-behavior: normal
+    "\n"
+    p#p33
+      | transition-property: normal
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: allow-discrete
+    "\n"
+    p#p34
+      | transition-property: opacity, opacity
+      | transition-duration: 1s, 2s
+      | transition-timing-function: ease, ease
+      | transition-delay: 0s, 0s
+      | transition-behavior: allow-discrete, normal
+    "\n"
+    p#p35
+      | transition-property: opacity
+      | transition-duration: 0s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p36
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 3s, 4s
+      | transition-behavior: normal
+    "\n"
+    p#p37
+      | transition-property: color, width
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 0s
+      | transition-behavior: normal
+    "\n"
+    p#p38
+      | transition-property: opacity
+      | transition-duration: 1s
+      | transition-timing-function: ease
+      | transition-delay: 2s
+      | transition-behavior: normal
+    "\n\n"

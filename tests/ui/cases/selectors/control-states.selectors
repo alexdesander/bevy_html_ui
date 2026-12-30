@@ -1,0 +1,12 @@
+:enabled
+:disabled
+:checked
+:indeterminate
+:read-only
+:read-write
+:placeholder-shown
+:open
+input:not(:enabled)
+option:checked
+progress::-webkit-progress-value:hover
+progress::-webkit-progress-bar

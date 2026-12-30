@@ -1,0 +1,78 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 100px; height: 100px; }\n#a { left: 10px; top: 10px; background: #c00; z-index: 2; }\n#b { left: 60px; top: 60px; background: #0c0; }\n#c { left: 110px; top: 110px; background: #00c; z-index: 1; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 100 100
+    div#b @ 60 60 100 100
+    div#c @ 110 110 100 100
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 20 20
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- move 80 80
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0/1/2 0
+- move 130 70
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1/2
+  event pointerenter 0/1/2
+  event pointermove 0/1/2
+  :hover 0 0/1 0/1/2
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/2 0
+- move 130 130
+  event pointerout 0/1/2
+  event pointerleave 0/1/2
+  event pointerover 0/1/3
+  event pointerenter 0/1/3
+  event pointermove 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/3 0/1/2 0
+- move 200 200
+  event pointermove 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/3 0

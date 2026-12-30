@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Background values inherited, with the color and font size they follow, and from custom properties. -->
+<html><head>
+<style>
+body { color: red; font-size: 10px; background-image: linear-gradient(currentcolor 1em, blue), radial-gradient(2em at 1em, currentcolor); background-size: 1em, 2em 3em; background-position: right 1em top 2em; }
+div { color: green; font-size: 20px; background-image: inherit; background-size: inherit; background-position: inherit; }
+section { background: inherit; color: blue; }
+#a { --g: linear-gradient(red, blue); background-image: var(--g), var(--g); background-size: var(--s, 5px) var(--t, 6px); }
+#b { --g: ; background-image: var(--g); }
+#c { --p: left 10px top; background: linear-gradient(red) var(--p); }
+#d { --p: left 10px; background: red linear-gradient(red) 1px 2px; background-position: var(--p) var(--p); }
+#e { --c: 1em; font-size: 30px; background-image: linear-gradient(red var(--c), blue calc(var(--c) * 2)); }
+#f { background: red linear-gradient(red); background: var(--none); }
+</style>
+</head><body>
+<div><section></section></div>
+<p id="a"></p><p id="b"></p><p id="c"></p><p id="d"></p><p id="e"></p><p id="f"></p>
+</body></html>

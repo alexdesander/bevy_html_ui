@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Layers over each other and over a color, with lists shorter and longer than the images. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 80px; height: 80px; }
+#a { left: 10px; top: 10px; background: linear-gradient(90deg, rgb(255 0 0 / 50%) 50%, transparent 50%), linear-gradient(rgb(0 0 255 / 50%) 50%, transparent 50%), #ff8; }
+#b { left: 110px; top: 10px; background-color: #444; background-image: linear-gradient(#f00, #f00), linear-gradient(#0f0, #0f0), linear-gradient(#00f, #00f); background-size: 40px 40px; background-position: 0 0, 20px 20px, 40px 40px; background-repeat: no-repeat; }
+#c { left: 10px; top: 110px; background-image: none, linear-gradient(35deg, #f80 45%, transparent 45%), none; background-size: 5px, 20px 20px, 80px; background-color: #048; }
+#d { left: 110px; top: 110px; background-image: radial-gradient(circle closest-side, #fff 80%, transparent 80%), linear-gradient(#f0f, #0ff); background-size: 10px 10px, 20px 20px, 30px 30px; background-repeat: no-repeat, repeat-x, repeat; background-position: 15px 15px, 0 40px, 1px 1px; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+</body></html>

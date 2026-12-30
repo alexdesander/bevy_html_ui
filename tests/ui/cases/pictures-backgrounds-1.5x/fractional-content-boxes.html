@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- Content boxes between the pixels of boxes between the pixels: origins and clips, tiles, gaps and colors. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 20px; height: 15px; }
+#d0 { left: 5.3px; top: 5.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d1 { left: 5.3px; top: 32.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d2 { left: 5.3px; top: 59.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d3 { left: 5.3px; top: 86.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d4 { left: 5.3px; top: 113.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d5 { left: 5.3px; top: 140.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: #0a0 content-box; }
+#d6 { left: 5.3px; top: 167.3px; padding: 3.25px 3.55px 3.25px 3.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+#d7 { left: 37.4px; top: 5.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d8 { left: 37.4px; top: 32.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d9 { left: 37.4px; top: 59.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d10 { left: 37.4px; top: 86.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d11 { left: 37.4px; top: 113.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d12 { left: 37.4px; top: 140.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: #0a0 content-box; }
+#d13 { left: 37.4px; top: 167.4px; padding: 3.4px 3.7px 3.4px 3.4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+#d14 { left: 69.6px; top: 5.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d15 { left: 69.6px; top: 32.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d16 { left: 69.6px; top: 59.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d17 { left: 69.6px; top: 86.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d18 { left: 69.6px; top: 113.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d19 { left: 69.6px; top: 140.6px; padding: 3.7px 4px 3.7px 3.7px; background: #0a0 content-box; }
+#d20 { left: 69.6px; top: 167.6px; padding: 3.7px 4px 3.7px 3.7px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+#d21 { left: 101.5px; top: 5.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d22 { left: 101.5px; top: 32.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d23 { left: 101.5px; top: 59.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d24 { left: 101.5px; top: 86.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d25 { left: 101.5px; top: 113.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d26 { left: 101.5px; top: 140.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: #0a0 content-box; }
+#d27 { left: 101.5px; top: 167.5px; padding: 0.5px 0.8px 0.5px 0.5px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+#d28 { left: 133.25px; top: 5.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d29 { left: 133.25px; top: 32.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d30 { left: 133.25px; top: 59.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d31 { left: 133.25px; top: 86.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d32 { left: 133.25px; top: 113.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d33 { left: 133.25px; top: 140.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: #0a0 content-box; }
+#d34 { left: 133.25px; top: 167.25px; padding: 2.25px 2.55px 2.25px 2.25px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+#d35 { left: 165.7px; top: 5.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box, #ccc; }
+#d36 { left: 165.7px; top: 32.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box, #ccc; }
+#d37 { left: 165.7px; top: 59.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px content-box border-box, #ccc; }
+#d38 { left: 165.7px; top: 86.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 7px 7px border-box content-box, #ccc; }
+#d39 { left: 165.7px; top: 113.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) content-box no-repeat, #ccc; }
+#d40 { left: 165.7px; top: 140.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: #0a0 content-box; }
+#d41 { left: 165.7px; top: 167.7px; padding: 0.9px 1.2px 0.9px 0.9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 5px 7px padding-box content-box round, #ccc; }
+</style>
+</head><body>
+<div id="d0"></div>
+<div id="d1"></div>
+<div id="d2"></div>
+<div id="d3"></div>
+<div id="d4"></div>
+<div id="d5"></div>
+<div id="d6"></div>
+<div id="d7"></div>
+<div id="d8"></div>
+<div id="d9"></div>
+<div id="d10"></div>
+<div id="d11"></div>
+<div id="d12"></div>
+<div id="d13"></div>
+<div id="d14"></div>
+<div id="d15"></div>
+<div id="d16"></div>
+<div id="d17"></div>
+<div id="d18"></div>
+<div id="d19"></div>
+<div id="d20"></div>
+<div id="d21"></div>
+<div id="d22"></div>
+<div id="d23"></div>
+<div id="d24"></div>
+<div id="d25"></div>
+<div id="d26"></div>
+<div id="d27"></div>
+<div id="d28"></div>
+<div id="d29"></div>
+<div id="d30"></div>
+<div id="d31"></div>
+<div id="d32"></div>
+<div id="d33"></div>
+<div id="d34"></div>
+<div id="d35"></div>
+<div id="d36"></div>
+<div id="d37"></div>
+<div id="d38"></div>
+<div id="d39"></div>
+<div id="d40"></div>
+<div id="d41"></div>
+</body></html>

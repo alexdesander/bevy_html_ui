@@ -1,0 +1,76 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 785 1200
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\nhtml { overflow: auto; }\ndiv { height: 300px; }\n#a { background: #c00; } #b { background: #0c0; } #c { background: #00c; }\n"
+    "\n"
+  body @ 0 0 785 1200
+    "\n"
+    div#a @ 0 0 785 300
+    div#b @ 0 300 785 300
+    div#c @ 0 600 785 300
+    div#d @ 0 900 785 300
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 100 250
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0/1 0
+- wheel 100 250 0 100
+  event wheel 0/1/2
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1/2
+  event pointerenter 0/1/2
+  event scroll document
+  :hover 0 0/1 0/1/2
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 100
+  at 0/1/2 0/1 0
+- wheel 100 250 0 2000
+  event wheel 0/1/3
+  event pointerout 0/1/2
+  event pointerleave 0/1/2
+  event pointerover 0/1/3
+  event pointerenter 0/1/3
+  event scroll document
+  :hover 0 0/1 0/1/3
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 600
+  at 0/1/3 0/1 0
+- wheel 100 250 0 -40
+  event wheel 0/1/3
+  event scroll document
+  :hover 0 0/1 0/1/3
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 560
+  at 0/1/3 0/1 0

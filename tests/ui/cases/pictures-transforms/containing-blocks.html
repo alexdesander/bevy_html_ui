@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Absolute and fixed boxes of turned and moved ones. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 40px; top: 30px; width: 100px; height: 100px; background: #ddd; transform: rotate(10deg); }
+#b { position: fixed; right: 5px; bottom: 5px; width: 40px; height: 20px; background: #c33; }
+#c { left: -10px; top: 50%; width: 30px; height: 20px; background: #3c3; }
+#d { left: 20px; top: 150px; width: 100px; height: 40px; overflow: hidden; background: #eec; transform: translate(10px, 5px); }
+#e { position: fixed; left: 80px; top: 10px; width: 60px; height: 10px; background: #33c; }
+</style>
+</head><body>
+<div id="a"><p><b><i id="b"></i></b></p><div id="c"></div></div>
+<div id="d"><p><i id="e"></i></p></div>
+</body></html>

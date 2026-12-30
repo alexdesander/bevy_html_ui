@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { display: flex; gap: 4px; width: 180px; margin: 10px; background: #eee } .a::before { content: ""; width: 20px; background: red } .a::after { content: ""; flex: 1; background: blue } .o::before { content: "o"; order: 1; background: lime } .o::after { content: ""; width: 12.5px; order: -1; background: #f0f } .c { flex-direction: column } .c::before { content: ""; height: 8px; background: orange }
+</style>
+</head>
+<body>
+<div class="a"><span>b</span></div>
+<div class="o"><span>b</span></div>
+<div class="c"><span>c</span></div>
+</body>
+</html>

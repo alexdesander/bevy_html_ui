@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Edge values of the transition and animation longhands: case, strings, signs, exponents, limits of f32 and positions of linear(). -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { transition-property: BOGUS; }
+#p1 { transition-property: --Custom; }
+#p2 { transition-property: -webkit-transform; }
+#p3 { transition-property: Display, OPACITY, Rotate, BOGUS; }
+#p4 { transition-property: all, none; }
+#p5 { transition-property: NONE; }
+#p6 { animation-name: "none"; }
+#p7 { animation-name: ""; }
+#p8 { animation-name: "initial"; }
+#p9 { animation-name: "default"; }
+#p10 { animation-name: NONE; }
+#p11 { animation-name: "1a"; }
+#p12 { animation-name: "-"; }
+#p13 { animation-name: none, "none", None; }
+#p14 { transition-delay: -0s; }
+#p15 { transition-delay: +1s; }
+#p16 { transition-duration: 1e-7s; }
+#p17 { transition-duration: 0.5ms; }
+#p18 { transition-duration: 1E3MS; }
+#p19 { transition-duration: 1.000001s; }
+#p20 { transition-duration: 1e39s; }
+#p21 { animation-iteration-count: 1e-7; }
+#p22 { animation-iteration-count: -0; }
+#p23 { animation-iteration-count: 0.333333333; }
+#p24 { animation-duration: AUTO, 0.1ms; }
+#p25 { transition-timing-function: cubic-bezier(0, 0, 0, 0); }
+#p26 { transition-timing-function: cubic-bezier(1, 1, 1, 1); }
+#p27 { transition-timing-function: cubic-bezier(0.1, 1e39, 0.2, -1e39); }
+#p28 { transition-timing-function: steps(2.0); }
+#p29 { transition-timing-function: steps(+2); }
+#p30 { transition-timing-function: steps(1e1); }
+#p31 { transition-timing-function: STEPS(2, JUMP-BOTH); }
+#p32 { transition-timing-function: steps(2, jump-end); }
+#p33 { transition-timing-function: linear(0 0% 100%); }
+#p34 { transition-timing-function: linear(0 50%, 1 50%); }
+#p35 { transition-timing-function: linear(1e39, 1); }
+#p36 { transition-timing-function: linear(0, 1 1e39%); }
+#p37 { transition-timing-function: linear(50% 0, 1); }
+#p38 { transition-timing-function: linear(0 10% 20% 30%, 1); }
+#p39 { transition-timing-function: linear(-0, 1); }
+#p40 { transition-timing-function: linear(0, 0.1, 0.2, 1 10%); }
+#p41 { transition-timing-function: linear(0.333333333, 1 33.333333%); }
+#p42 { transition-timing-function: LINEAR(0, 1); }
+#p43 { transition-timing-function: cubic-bezier(0.1 , 0.2,0.3,0.4); }
+#p44 { transition-timing-function: linear(0, 1 50%, 2, 3 40%, 4); }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+</body></html>

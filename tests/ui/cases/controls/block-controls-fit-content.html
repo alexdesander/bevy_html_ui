@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Block-level buttons, text fields, selects and checkboxes fit their content instead of stretching, within a narrow container, with margins, percentages and centering. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+body { margin: 0; }
+input, button, select { font-family: Ahem; display: block; }
+.narrow { width: 60px; }
+.auto { margin: 2px auto; }
+.pct { width: 50%; }
+.pos { position: relative; left: 3px; }
+</style>
+</head><body>
+<div><button>ab</button><button class="auto">ab</button><button class="pct">ab</button><button class="pos">abc</button><input type="checkbox" style="appearance: none"><select class="auto"><option>xx</option></select></div>
+<div class="narrow"><button>ab cd ef</button><button>abcdefgh</button><input size="10"><button style="height: 40px">ab</button></div>
+<label style="display: block; border: 1px solid">lab</label>
+</body></html>

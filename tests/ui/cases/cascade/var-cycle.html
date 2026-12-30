@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+body { color: rgb(1, 1, 1); padding-left: 2px; }
+.a { --a: var(--b); --b: var(--a); color: var(--a, rgb(3, 3, 3)); padding-left: var(--b); }
+.b { --self: var(--self); color: var(--self); }
+.c { --x: var(--y, 4px); --y: var(--z); --z: var(--x); --out: var(--x, 5px); padding-left: var(--out); }
+.d { --ok: 6px; --uses-ok: var(--ok); padding-left: var(--uses-ok); }
+</style>
+</head><body>
+<p class="a">a</p>
+<p class="b">b</p>
+<p class="c">c</p>
+<p class="d">d</p>
+</body></html>

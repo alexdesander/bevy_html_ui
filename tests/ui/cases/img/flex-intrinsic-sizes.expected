@@ -1,0 +1,51 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 487.75
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: inline-flex; vertical-align: top; margin: 0 5px 5px 0; border: 1px solid; }\n.w { width: 50px; }\n"
+    "\n"
+  body @ 0 0 400 487.75
+    "\n"
+    div @ 0 0 400 67
+      div.f @ 0 0 90 50
+        img [src="picture.png"] @ 1 1 64 48
+        img [src="wide.png"] @ 65 1 24 48
+      div.f [style="height: 60px"] @ 95 0 182 62
+        img [src="wide.png"] @ 96 1 180 60
+    "\n"
+    div @ 0 67 400 55
+      div.f @ 0 67 66 50
+        img [src="picture.png" style="width: 100%"] @ 1 68 64 48
+      div.f @ 71 67 66 50
+        img [src="picture.png" style="max-width: 100%"] @ 72 68 64 48
+    "\n"
+    div.w @ 0 122 50 110
+      div.f @ 0 122 66 50
+        img [src="picture.png"] @ 1 123 64 48
+      div.f @ 0 177 66 50
+        img [src="picture.png" style="min-width: 0"] @ 1 178 64 48
+    "\n"
+    div.w @ 0 232 50 78.5
+      div.f @ 0 232 45 34.25
+        img [src="picture.png" style="max-width: 100%"] @ 1 233 43 32.25
+      div.f @ 0 271.25 45 34.25
+        img [src="picture.png" style="width: 100%"] @ 1 272.25 43 32.25
+    "\n"
+    div.w @ 0 310.5 50 39.25
+      div.f [style="align-items: flex-start"] @ 0 310.5 45 34.25
+        img [src="picture.png" style="max-width: 100%; height: auto"] @ 1 311.5 43 32.25
+    "\n"
+    div @ 0 349.75 400 31
+      div.f [style="align-items: flex-start"] @ 0 349.75 34 26
+        img [src="picture.png" style="max-height: 24px"] @ 1 350.75 32 24
+      div.f @ 39 349.75 34 26
+        img [src="picture.png" style="height: 24px"] @ 40 350.75 32 24
+    "\n"
+    div @ 0 380.75 400 107
+      div.f [style="flex-direction: column"] @ 0 380.75 66 71.328125
+        img [src="picture.png"] @ 1 381.75 64 48
+        img [src="wide.png"] @ 1 429.75 64 21.328125
+      div.f [style="flex-direction: column; height: 100px"] @ 71 380.75 66 102
+        img [src="picture.png" style="flex: 1"] @ 72 381.75 64 100
+    "\n\n"

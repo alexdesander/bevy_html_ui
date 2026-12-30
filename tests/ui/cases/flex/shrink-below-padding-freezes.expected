@@ -1,0 +1,18 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 12
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; width: 100px; }\n#f > div { height: 10px; min-width: 0; }\n#a { width: 100px; padding: 0 30px; }\n#b { width: 100px; }\n#c { flex-basis: 0; padding: 0 5px; border: 1px solid; }\n"
+    "\n"
+  body @ 0 0 800 12
+    "\n"
+    div#f @ 0 0 100 12
+      "\n  "
+      div#a @ 0 0 74 10
+      "\n  "
+      div#b @ 74 0 14 10
+      "\n  "
+      div#c @ 88 0 12 12
+      "\n"
+    "\n\n"

@@ -1,0 +1,21 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 106
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#cb { position: relative; width: 200px; padding: 10px 20px; border: 3px solid; }\n#flow { height: 80px; }\n#a { position: absolute; top: 10%; left: 10%; width: 50%; height: 50%; }\n#b { position: absolute; bottom: 25%; right: 25%; width: 10%; height: 10%; padding: 5%; margin: 5%; }\n#c { position: absolute; top: 0; height: 100%; min-height: 150%; width: 5px; }\n#in { height: 50%; width: 50%; }\n"
+    "\n"
+  body @ 0 0 800 106
+    "\n"
+    div#cb @ 0 0 246 106
+      "\n  "
+      div#flow @ 23 13 200 80
+      "\n  "
+      div#a @ 27 13 120 50
+        div#in @ 27 13 60 25
+      "\n  "
+      div#b @ 123 32 48 34
+      "\n  "
+      div#c @ 23 3 5 150
+      "\n"
+    "\n\n"

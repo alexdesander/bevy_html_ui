@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fleet</title>
+<link rel="stylesheet" href="hud.css">
+</head>
+<body>
+<div class="plate" data-for="ship : hud.ships" data-style-left="ship.left + 'px'" data-style-top="ship.top + 'px'">{{ship.name}}</div>
+<div class="panel stats">
+<div class="row">Health <span>{{hud.health | round}} / 100</span></div>
+<div class="track"><div class="health" data-style-width="hud.health + '%'"></div></div>
+<div class="row">Mana <span>{{hud.mana | round}} / 100</span></div>
+<div class="track"><div class="mana" data-style-width="hud.mana + '%'"></div></div>
+</div>
+<img class="map" src="texture:map" alt="Fleet positions">
+<div class="panel scores">
+<h2>Fleet scores</h2>
+<div class="row" data-for="ship : hud.ships">{{ship.name}}<span>{{ship.score}}</span></div>
+</div>
+<div class="abilities">
+<div class="panel spell" data-for="ability : hud.abilities">
+<div class="charge" data-style-height="ability.charge + '%'"></div>
+<div>{{ability.name}}</div>
+<span>{{ability.seconds | format(1)}} s</span>
+</div>
+</div>
+</body>
+</html>

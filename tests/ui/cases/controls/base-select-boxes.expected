@@ -1,0 +1,1557 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 551.75
+  | appearance: none
+  | display: block
+  | box-sizing: content-box
+  | font-size: 16px
+  | font-family: Ahem
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | border-top-color: rgb(0, 0, 0)
+  | border-top-style: none
+  | border-top-width: 0px
+  | border-top-left-radius: 0px
+  | padding-top: 0px
+  | padding-right: 0px
+  | padding-bottom: 0px
+  | padding-left: 0px
+  | column-gap: normal
+  | row-gap: normal
+  | align-items: normal
+  | white-space: normal
+  | cursor: auto
+  | ::picker-icon display: inline
+  | ::picker-icon width: auto
+  | ::picker-icon color: rgb(0, 0, 0)
+  head
+    | appearance: none
+    | display: none
+    | box-sizing: content-box
+    | font-size: 16px
+    | font-family: Ahem
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | border-top-color: rgb(0, 0, 0)
+    | border-top-style: none
+    | border-top-width: 0px
+    | border-top-left-radius: 0px
+    | padding-top: 0px
+    | padding-right: 0px
+    | padding-bottom: 0px
+    | padding-left: 0px
+    | column-gap: normal
+    | row-gap: normal
+    | align-items: normal
+    | white-space: normal
+    | cursor: auto
+    | ::picker-icon display: inline
+    | ::picker-icon width: auto
+    | ::picker-icon color: rgb(0, 0, 0)
+    "\n"
+    style
+      | appearance: none
+      | display: none
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 0)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 0)
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\nbody { margin: 0; color: rgb(0, 0, 200); }\n.red { color: rgb(200, 0, 0); }\ndiv { margin: 4px 0; }\nselect, ::picker(select) { appearance: base-select; }\n.f7 { font-size: 7px; } .f10 { font-size: 10px; } .f12 { font-size: 12px; } .f13 { font-size: 13px; } .f20 { font-size: 20px; } .f24 { font-size: 24px; } .f28 { font-size: 28px; } .f32 { font-size: 32px; } .f40 { font-size: 40px; }\n.block > select { display: block; }\n.flex { display: flex; align-items: flex-start; }\n.bare { padding: 0; border: 0; min-height: 0; }\n.icon::picker-icon { width: 20px; margin-left: 3px; }\n"
+    "\n"
+  body @ 0 4 800 543.75
+    | appearance: none
+    | display: block
+    | box-sizing: content-box
+    | font-size: 16px
+    | font-family: Ahem
+    | color: rgb(0, 0, 200)
+    | background-color: rgba(0, 0, 0, 0)
+    | border-top-color: rgb(0, 0, 200)
+    | border-top-style: none
+    | border-top-width: 0px
+    | border-top-left-radius: 0px
+    | padding-top: 0px
+    | padding-right: 0px
+    | padding-bottom: 0px
+    | padding-left: 0px
+    | column-gap: normal
+    | row-gap: normal
+    | align-items: normal
+    | white-space: normal
+    | cursor: auto
+    | ::picker-icon display: inline
+    | ::picker-icon width: auto
+    | ::picker-icon color: rgb(0, 0, 200)
+    "\n"
+    div @ 0 4 800 28.25
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f7 @ 0 8.25 31.109375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 7px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 3.5px
+        | padding-top: 1.75px
+        | padding-right: 3.5px
+        | padding-bottom: 1.75px
+        | padding-left: 3.5px
+        | column-gap: 3.5px
+        | row-gap: 3.5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 4.60938px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 7px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 3.5px
+          | padding-bottom: 0px
+          | padding-left: 3.5px
+          | column-gap: 3.5px
+          | row-gap: 3.5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 36.25 800 25.5
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f10 @ 0 37.75 43.59375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 65.75 800 24
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f12 @ 0 65.75 51.921875 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 12px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 6px
+        | padding-top: 3px
+        | padding-right: 6px
+        | padding-bottom: 3px
+        | padding-left: 6px
+        | column-gap: 6px
+        | row-gap: 6px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 7.90625px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 12px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 6px
+          | padding-bottom: 0px
+          | padding-left: 6px
+          | column-gap: 6px
+          | row-gap: 6px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 93.75 800 24
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f13 @ 0 93.75 56.09375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 13px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 6.5px
+        | padding-top: 3.25px
+        | padding-right: 6.5px
+        | padding-bottom: 3.25px
+        | padding-left: 6.5px
+        | column-gap: 6.5px
+        | row-gap: 6.5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 8.57812px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 13px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 6.5px
+          | padding-bottom: 0px
+          | padding-left: 6.5px
+          | column-gap: 6.5px
+          | row-gap: 6.5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 121.75 800 26
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select @ 0 121.75 68.5625 26
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 16px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 8px
+        | padding-top: 4px
+        | padding-right: 8px
+        | padding-bottom: 4px
+        | padding-left: 8px
+        | column-gap: 8px
+        | row-gap: 8px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 10.5469px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 16px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 8px
+          | padding-bottom: 0px
+          | padding-left: 8px
+          | column-gap: 8px
+          | row-gap: 8px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 151.75 800 32
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f20 @ 0 151.75 85.1875 32
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 20px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 10px
+        | padding-top: 5px
+        | padding-right: 10px
+        | padding-bottom: 5px
+        | padding-left: 10px
+        | column-gap: 10px
+        | row-gap: 10px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 13.1875px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 20px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 10px
+          | padding-bottom: 0px
+          | padding-left: 10px
+          | column-gap: 10px
+          | row-gap: 10px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 187.75 800 38
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f24 @ 0 187.75 101.828125 38
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 24px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 12px
+        | padding-top: 6px
+        | padding-right: 12px
+        | padding-bottom: 6px
+        | padding-left: 12px
+        | column-gap: 12px
+        | row-gap: 12px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 15.8281px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 24px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 12px
+          | padding-bottom: 0px
+          | padding-left: 12px
+          | column-gap: 12px
+          | row-gap: 12px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 229.75 800 44
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f28 @ 0 229.75 118.484375 44
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 28px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 14px
+        | padding-top: 7px
+        | padding-right: 14px
+        | padding-bottom: 7px
+        | padding-left: 14px
+        | column-gap: 14px
+        | row-gap: 14px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 18.4688px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 28px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 14px
+          | padding-bottom: 0px
+          | padding-left: 14px
+          | column-gap: 14px
+          | row-gap: 14px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 277.75 800 50
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f32 @ 0 277.75 135.125 50
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 32px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 16px
+        | padding-top: 8px
+        | padding-right: 16px
+        | padding-bottom: 8px
+        | padding-left: 16px
+        | column-gap: 16px
+        | row-gap: 16px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 21.1094px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 32px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 16px
+          | padding-bottom: 0px
+          | padding-left: 16px
+          | column-gap: 16px
+          | row-gap: 16px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div @ 0 331.75 800 62
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 16px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.f40 @ 0 331.75 168.390625 62
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 40px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 20px
+        | padding-top: 10px
+        | padding-right: 20px
+        | padding-bottom: 10px
+        | padding-left: 20px
+        | column-gap: 20px
+        | row-gap: 20px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 26.3906px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 40px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 20px
+          | padding-bottom: 0px
+          | padding-left: 20px
+          | column-gap: 20px
+          | row-gap: 20px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div.f10 @ 0 397.75 800 34.5
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 10px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      "ab " @ 0 411.75 30 10
+      select @ 30 408.25 33.59375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xxxx"
+        option [selected=""]
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "x"
+      " cd " @ 63.59375 411.75 40 10
+      select.f20 @ 103.59375 397.75 85.1875 32
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 20px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 10px
+        | padding-top: 5px
+        | padding-right: 10px
+        | padding-bottom: 5px
+        | padding-left: 10px
+        | column-gap: 10px
+        | row-gap: 10px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 13.1875px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 20px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 10px
+          | padding-bottom: 0px
+          | padding-left: 10px
+          | column-gap: 10px
+          | row-gap: 10px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      " ef" @ 188.78125 411.75 30 10
+    "\n"
+    div.block.f10 @ 0 436.25 800 54
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 10px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select @ 0 436.25 800 27
+        | appearance: base-select
+        | display: block
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 788px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select [style="width: 100px"] @ 0 463.25 100 27
+        | appearance: base-select
+        | display: block
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 88px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div.flex.f10 @ 0 494.25 800 24
+      | appearance: none
+      | display: flex
+      | box-sizing: content-box
+      | font-size: 10px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: flow-start
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: block
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select @ 0 494.25 43.59375 24
+        | appearance: base-select
+        | display: flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select [style="flex: 1"] @ 43.59375 494.25 724.8125 24
+        | appearance: base-select
+        | display: flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xxx"
+      select.bare @ 768.40625 494.25 31.59375 10
+        | appearance: base-select
+        | display: flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: none
+        | border-top-width: 0px
+        | border-top-left-radius: 5px
+        | padding-top: 0px
+        | padding-right: 0px
+        | padding-bottom: 0px
+        | padding-left: 0px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+    "\n"
+    div.f10 @ 0 522.25 800 25.5
+      | appearance: none
+      | display: block
+      | box-sizing: content-box
+      | font-size: 10px
+      | font-family: Ahem
+      | color: rgb(0, 0, 200)
+      | background-color: rgba(0, 0, 0, 0)
+      | border-top-color: rgb(0, 0, 200)
+      | border-top-style: none
+      | border-top-width: 0px
+      | border-top-left-radius: 0px
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      | column-gap: normal
+      | row-gap: normal
+      | align-items: normal
+      | white-space: normal
+      | cursor: auto
+      | ::picker-icon display: inline
+      | ::picker-icon width: auto
+      | ::picker-icon color: rgb(0, 0, 200)
+      select.bare @ 0 527.25 31.59375 10
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: none
+        | border-top-width: 0px
+        | border-top-left-radius: 5px
+        | padding-top: 0px
+        | padding-right: 0px
+        | padding-bottom: 0px
+        | padding-left: 0px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select [style="padding: 3px 7px; border: 2px solid"] @ 31.59375 522.25 49.59375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 2px
+        | border-top-left-radius: 5px
+        | padding-top: 3px
+        | padding-right: 7px
+        | padding-bottom: 3px
+        | padding-left: 7px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select [style="width: 100px"] @ 81.1875 523.75 100 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select.icon @ 181.1875 523.75 60 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(0, 0, 200)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(0, 0, 200)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 20px
+        | ::picker-icon color: rgb(0, 0, 200)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "xx"
+      select.red @ 241.1875 523.75 33.59375 24
+        | appearance: base-select
+        | display: inline-flex
+        | box-sizing: border-box
+        | font-size: 10px
+        | font-family: Ahem
+        | color: rgb(200, 0, 0)
+        | background-color: rgba(0, 0, 0, 0)
+        | border-top-color: rgb(200, 0, 0)
+        | border-top-style: solid
+        | border-top-width: 1px
+        | border-top-left-radius: 5px
+        | padding-top: 2.5px
+        | padding-right: 5px
+        | padding-bottom: 2.5px
+        | padding-left: 5px
+        | column-gap: 5px
+        | row-gap: 5px
+        | align-items: normal
+        | white-space: normal
+        | cursor: auto
+        | ::picker-icon display: block
+        | ::picker-icon width: 6.59375px
+        | ::picker-icon color: rgb(200, 0, 0)
+        option
+          | appearance: none
+          | display: flex
+          | box-sizing: content-box
+          | font-size: 10px
+          | font-family: Ahem
+          | color: rgb(0, 0, 0)
+          | background-color: rgba(0, 0, 0, 0)
+          | border-top-color: rgb(0, 0, 0)
+          | border-top-style: none
+          | border-top-width: 0px
+          | border-top-left-radius: 0px
+          | padding-top: 0px
+          | padding-right: 5px
+          | padding-bottom: 0px
+          | padding-left: 5px
+          | column-gap: 5px
+          | row-gap: 5px
+          | align-items: center
+          | white-space: nowrap
+          | cursor: auto
+          | ::picker-icon display: block
+          | ::picker-icon width: auto
+          | ::picker-icon color: rgb(0, 0, 0)
+          "x"
+    "\n\n"

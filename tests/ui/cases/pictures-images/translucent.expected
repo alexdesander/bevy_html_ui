@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 44px; height: 44px; background-color: #ddd }\n#b0 { left: 4px; top: 4px; background: #fff url(leaf.png) center / 40px no-repeat }\n#b1 { left: 52px; top: 4px; background: #000 url(leaf.png) center / 40px no-repeat }\n#b2 { left: 100px; top: 4px; background: #00f url(leaf.png) center / 10px no-repeat }\n#b3 { left: 148px; top: 4px; background: transparent url(leaf.png) center / cover }\n#b4 { left: 4px; top: 52px; background: url(leaf.png) 0 0 / 9px }\n#b5 { left: 52px; top: 52px; background: #ff0 url(leaf.png) }\n#b6 { left: 100px; top: 52px; background: url(leaf.png) center no-repeat, url(tile.png) }\n#b7 { left: 148px; top: 52px; background: #fff url(leaf.png) 4px 4px / 35px no-repeat; image-rendering: pixelated }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 4 4 44 44
+    "\n"
+    div#b1 @ 52 4 44 44
+    "\n"
+    div#b2 @ 100 4 44 44
+    "\n"
+    div#b3 @ 148 4 44 44
+    "\n"
+    div#b4 @ 4 52 44 44
+    "\n"
+    div#b5 @ 52 52 44 44
+    "\n"
+    div#b6 @ 100 52 44 44
+    "\n"
+    div#b7 @ 148 52 44 44
+    "\n\n\n"

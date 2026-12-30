@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- A transformed box makes a context, painted with the positioned ones; its z-index counts only where it is positioned or a flex item. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { width: 40px; height: 40px; }
+#a { transform: translate(0); background: red; z-index: 5; }
+#b { margin-top: -20px; background: lime; }
+#c { margin-top: -20px; position: relative; background: blue; }
+#d { transform: translate(0); background: gray; margin-top: -20px; }
+#e { position: absolute; z-index: -1; left: 10px; top: -10px; width: 60px; height: 20px; background: aqua; }
+#f { display: flex; width: 100px; margin-top: 20px; }
+#f > div { flex: none; }
+#g { transform: translate(5px, 0); z-index: 1; background: red; }
+#h { transform: translate(-15px, 0); background: green; }
+#i { position: relative; z-index: 0; margin-left: -20px; background: blue; }
+#j { display: inline-block; transform: translate(10px, 5px); background: teal; }
+#k { display: inline-block; background: navy; margin-left: -20px; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"><div id="e"></div></div>
+<div id="f"><div id="g"></div><div id="h"></div><div id="i"></div></div>
+<p><i id="j">x</i><i id="k">y</i></p>
+</body></html>

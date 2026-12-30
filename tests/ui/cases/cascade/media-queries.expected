@@ -1,0 +1,45 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      "\np { color: rgb(0, 0, 0); }\n@media (min-width: 700px) { .a { color: rgb(1, 0, 0); } }\n@media (max-width: 700px) { .b { color: rgb(2, 0, 0); } }\n@media screen and (min-height: 600px) { .c { color: rgb(3, 0, 0); } }\n@media print { .d { color: rgb(4, 0, 0); } }\n@media (width >= 800px) and (height < 601px) { .e { color: rgb(5, 0, 0); } }\n@media not (min-width: 1000px) { .f { color: rgb(6, 0, 0); } }\n@media (min-width: 50em) { .g { color: rgb(7, 0, 0); } }\n@media (min-width: 51em) { .h { color: rgb(8, 0, 0); } }\n@media (min-width: 100px) { @media (max-width: 200px) { .i { color: rgb(9, 0, 0); } } }\n@media (unknown-feature) { .j { color: rgb(10, 0, 0); } }\n"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    "\n"
+    p.a
+      | color: rgb(1, 0, 0)
+      "a"
+    p.b
+      | color: rgb(0, 0, 0)
+      "b"
+    p.c
+      | color: rgb(3, 0, 0)
+      "c"
+    p.d
+      | color: rgb(0, 0, 0)
+      "d"
+    p.e
+      | color: rgb(5, 0, 0)
+      "e"
+    "\n"
+    p.f
+      | color: rgb(6, 0, 0)
+      "f"
+    p.g
+      | color: rgb(7, 0, 0)
+      "g"
+    p.h
+      | color: rgb(0, 0, 0)
+      "h"
+    p.i
+      | color: rgb(0, 0, 0)
+      "i"
+    p.j
+      | color: rgb(0, 0, 0)
+      "j"
+    "\n\n"

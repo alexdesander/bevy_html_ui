@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Pseudo-elements that fade, and that fade with their element. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 60px; height: 60px; background: #cde; }
+div::before, div::after { content: ""; position: absolute; width: 40px; height: 40px; }
+div::before { left: 10px; top: 10px; background: #c33; }
+div::after { left: 30px; top: 30px; background: #282; }
+#a { left: 20px; top: 20px; }
+#a::before { opacity: 0.5; }
+#b { left: 110px; top: 20px; opacity: 0.5; }
+#c { left: 20px; top: 110px; opacity: 0.8; }
+#c::after { opacity: 0.3; z-index: -1; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+</body></html>

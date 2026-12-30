@@ -1,0 +1,7 @@
+# Into the outer box, then the middle one, the inner one, and back out.
+move 20 20
+move 70 70
+move 100 100
+move 70 70
+move 300 300
+leave

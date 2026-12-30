@@ -1,0 +1,9 @@
+focus #t
+type a
+key Enter
+type b
+key Enter
+type c
+key Enter
+type d
+focus #b

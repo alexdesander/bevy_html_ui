@@ -1,0 +1,8 @@
+show #a
+show #b
+show #c
+show #d
+class #p -hidden
+show #g
+wait 100
+wait 300

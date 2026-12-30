@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Overlapping children fade as one; a single box fades by itself; nested groups and a percentage. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 10px; top: 10px; width: 80px; height: 80px; opacity: 0.5; background: #ddd; }
+#a div { width: 40px; height: 40px; }
+#a1 { left: 10px; top: 10px; background: #c33; }
+#a2 { left: 30px; top: 25px; background: #33c; }
+#b { left: 110px; top: 10px; width: 70px; height: 70px; background: #282; opacity: 30%; }
+#c { left: 10px; top: 110px; width: 80px; height: 70px; opacity: 0.8; background: #fc8; }
+#c1 { left: 10.5px; top: 10.25px; width: 60px; height: 50px; opacity: 0.6; background: #068; }
+#c2 { left: 20px; top: 20px; width: 60px; height: 20px; background: #a0a; }
+#d { left: 110px; top: 110px; width: 70px; height: 70px; opacity: 0.5; }
+#d1 { width: 30px; height: 70px; background: #333; opacity: 0.5; }
+#d2 { left: 20px; top: 20px; width: 50px; height: 30px; background: #e80; opacity: 0.9; }
+</style>
+</head><body>
+<div id="a"><div id="a1"></div><div id="a2"></div></div>
+<div id="b"></div>
+<div id="c"><div id="c1"><div id="c2"></div></div></div>
+<div id="d"><div id="d1"></div><div id="d2"></div></div>
+</body></html>

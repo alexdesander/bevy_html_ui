@@ -1,0 +1,5 @@
+focus #f1
+focus #f2
+key Tab
+key Shift+Tab
+focus #f1

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Radial gradients around centers on, beside and outside their boxes. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 55px; height: 40px; }
+#d0 { left: 5px; top: 5px; background-image: radial-gradient(at center, #fff, #06c 60%, #000); }
+#d1 { left: 68px; top: 5px; background-image: radial-gradient(at left, #fff, #06c 60%, #000); }
+#d2 { left: 131px; top: 5px; background-image: radial-gradient(at top right, #fff, #06c 60%, #000); }
+#d3 { left: 5px; top: 53px; background-image: radial-gradient(at 10px, #fff, #06c 60%, #000); }
+#d4 { left: 68px; top: 53px; background-image: radial-gradient(at 25% 75%, #fff, #06c 60%, #000); }
+#d5 { left: 131px; top: 53px; background-image: radial-gradient(at right 10px bottom 5px, #fff, #06c 60%, #000); }
+#d6 { left: 5px; top: 101px; background-image: radial-gradient(circle at -20px 20px, #fff, #06c 60%, #000); }
+#d7 { left: 68px; top: 101px; background-image: radial-gradient(closest-side at 50px 60px, #fff, #06c 60%, #000); }
+#d8 { left: 131px; top: 101px; background-image: radial-gradient(at calc(50% + 5px) 2em, #fff, #06c 60%, #000); }
+#d9 { left: 5px; top: 149px; background-image: radial-gradient(circle 30px at bottom, #fff, #06c 60%, #000); }
+#d10 { left: 68px; top: 149px; background-image: radial-gradient(farthest-side at 100% 0, #fff, #06c 60%, #000); }
+#d11 { left: 131px; top: 149px; background-image: radial-gradient(circle closest-corner at 5px 5px, #fff, #06c 60%, #000); }
+</style>
+</head><body>
+<div id="d0"></div>
+<div id="d1"></div>
+<div id="d2"></div>
+<div id="d3"></div>
+<div id="d4"></div>
+<div id="d5"></div>
+<div id="d6"></div>
+<div id="d7"></div>
+<div id="d8"></div>
+<div id="d9"></div>
+<div id="d10"></div>
+<div id="d11"></div>
+</body></html>

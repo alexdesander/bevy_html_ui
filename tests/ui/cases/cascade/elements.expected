@@ -1,0 +1,553 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | display: block
+  | margin-top: 0px
+  | margin-right: 0px
+  | margin-bottom: 0px
+  | margin-left: 0px
+  | font-size: 16px
+  | font-weight: 400
+  | font-style: normal
+  | text-decoration-line: none
+  head
+    | display: none
+    | margin-top: 0px
+    | margin-right: 0px
+    | margin-bottom: 0px
+    | margin-left: 0px
+    | font-size: 16px
+    | font-weight: 400
+    | font-style: normal
+    | text-decoration-line: none
+    "\n"
+    title
+      | display: none
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "every element"
+    "\n"
+    meta [charset="utf-8"]
+      | display: none
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+    "\n"
+    link [href="elements.css" rel="stylesheet"]
+      | display: none
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+    "\n"
+    style
+      | display: none
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "/* nothing */"
+    "\n"
+  body
+    | display: block
+    | margin-top: 8px
+    | margin-right: 8px
+    | margin-bottom: 8px
+    | margin-left: 8px
+    | font-size: 16px
+    | font-weight: 400
+    | font-style: normal
+    | text-decoration-line: none
+    "\n"
+    div
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "div"
+    "\n"
+    span
+      | display: inline
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "span"
+    "\n"
+    p
+      | display: block
+      | margin-top: 16px
+      | margin-right: 0px
+      | margin-bottom: 16px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "p"
+    "\n"
+    h1
+      | display: block
+      | margin-top: 21.44px
+      | margin-right: 0px
+      | margin-bottom: 21.44px
+      | margin-left: 0px
+      | font-size: 32px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h1 "
+      strong
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 32px
+        | font-weight: 900
+        | font-style: normal
+        | text-decoration-line: none
+        "strong"
+    "\n"
+    h2
+      | display: block
+      | margin-top: 19.92px
+      | margin-right: 0px
+      | margin-bottom: 19.92px
+      | margin-left: 0px
+      | font-size: 24px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h2"
+    "\n"
+    h3
+      | display: block
+      | margin-top: 18.72px
+      | margin-right: 0px
+      | margin-bottom: 18.72px
+      | margin-left: 0px
+      | font-size: 18.72px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h3"
+    "\n"
+    h4
+      | display: block
+      | margin-top: 21.28px
+      | margin-right: 0px
+      | margin-bottom: 21.28px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h4 "
+      b
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 900
+        | font-style: normal
+        | text-decoration-line: none
+        "b"
+    "\n"
+    h5
+      | display: block
+      | margin-top: 22.1776px
+      | margin-right: 0px
+      | margin-bottom: 22.1776px
+      | margin-left: 0px
+      | font-size: 13.28px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h5"
+    "\n"
+    h6
+      | display: block
+      | margin-top: 24.9776px
+      | margin-right: 0px
+      | margin-bottom: 24.9776px
+      | margin-left: 0px
+      | font-size: 10.72px
+      | font-weight: 700
+      | font-style: normal
+      | text-decoration-line: none
+      "h6"
+    "\n"
+    p
+      | display: block
+      | margin-top: 16px
+      | margin-right: 0px
+      | margin-bottom: 16px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      a [href="#"]
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: underline
+        "link"
+      " "
+      a
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: none
+        "anchor"
+      " "
+      strong
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 700
+        | font-style: normal
+        | text-decoration-line: none
+        "strong"
+      " "
+      em
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: italic
+        | text-decoration-line: none
+        "em"
+      " "
+      b
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 700
+        | font-style: normal
+        | text-decoration-line: none
+        "b"
+      " "
+      i
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: italic
+        | text-decoration-line: none
+        "i"
+      " "
+      u
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: underline
+        "u"
+      " "
+      s
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: line-through
+        "s"
+      " "
+      small
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 13.3333px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: none
+        "small "
+        small
+          | display: inline
+          | margin-top: 0px
+          | margin-right: 0px
+          | margin-bottom: 0px
+          | margin-left: 0px
+          | font-size: 11.1111px
+          | font-weight: 400
+          | font-style: normal
+          | text-decoration-line: none
+          "smaller"
+      br
+        | display: inline
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: none
+    "\n"
+    hr
+      | display: block
+      | margin-top: 8px
+      | margin-right: 0px
+      | margin-bottom: 8px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+    "\n"
+    ul
+      | display: block
+      | margin-top: 16px
+      | margin-right: 0px
+      | margin-bottom: 16px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      li
+        | display: list-item
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: none
+        "item"
+        ul
+          | display: block
+          | margin-top: 0px
+          | margin-right: 0px
+          | margin-bottom: 0px
+          | margin-left: 0px
+          | font-size: 16px
+          | font-weight: 400
+          | font-style: normal
+          | text-decoration-line: none
+          li
+            | display: list-item
+            | margin-top: 0px
+            | margin-right: 0px
+            | margin-bottom: 0px
+            | margin-left: 0px
+            | font-size: 16px
+            | font-weight: 400
+            | font-style: normal
+            | text-decoration-line: none
+            "nested"
+        ol
+          | display: block
+          | margin-top: 0px
+          | margin-right: 0px
+          | margin-bottom: 0px
+          | margin-left: 0px
+          | font-size: 16px
+          | font-weight: 400
+          | font-style: normal
+          | text-decoration-line: none
+          li
+            | display: list-item
+            | margin-top: 0px
+            | margin-right: 0px
+            | margin-bottom: 0px
+            | margin-left: 0px
+            | font-size: 16px
+            | font-weight: 400
+            | font-style: normal
+            | text-decoration-line: none
+            "nested"
+    "\n"
+    ol
+      | display: block
+      | margin-top: 16px
+      | margin-right: 0px
+      | margin-bottom: 16px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      li
+        | display: list-item
+        | margin-top: 0px
+        | margin-right: 0px
+        | margin-bottom: 0px
+        | margin-left: 0px
+        | font-size: 16px
+        | font-weight: 400
+        | font-style: normal
+        | text-decoration-line: none
+        "item"
+    "\n"
+    section
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "section"
+    "\n"
+    header
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "header"
+    "\n"
+    footer
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "footer"
+    "\n"
+    nav
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "nav"
+    "\n"
+    main
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "main"
+    "\n"
+    article
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "article"
+    "\n"
+    aside
+      | display: block
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "aside"
+    "\n"
+    custom-element
+      | display: inline
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "custom"
+    "\n"
+    div [hidden=""]
+      | display: none
+      | margin-top: 0px
+      | margin-right: 0px
+      | margin-bottom: 0px
+      | margin-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      | font-style: normal
+      | text-decoration-line: none
+      "hidden"
+    "\n\n"

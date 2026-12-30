@@ -1,0 +1,560 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 72
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ninput, textarea { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 72
+    "\n"
+    textarea#t [cols="4"] @ 0 0 101 46
+    "\n"
+    input#i [size="4"] @ 0 46 88 26
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value ""
+  control 0/1/3 scrollLeft 0 value ""
+- focus #t
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value ""
+  control 0/1/3 scrollLeft 0 value ""
+- type ab cd ef gh
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "a"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "b"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data " "
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "c"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "d"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data " "
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "e"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "f"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data " "
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "g"
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "h"
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 38
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- style #t white-space nowrap
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- key ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 104 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 104 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- style #t white-space pre-wrap
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 10 10 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- key ArrowRight
+  event keydown 0/1/1
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 38
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- compose kl
+  event compositionstart 0/1/1 data ""
+  event compositionupdate 0/1/1 data "kl"
+  event input 0/1/1 isComposing true data "kl"
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 38
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "ab cd ef ghkl"
+  control 0/1/3 scrollLeft 0 value ""
+- style #t white-space pre
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 13 13 forward scrollLeft 0 value "ab cd ef ghkl"
+  control 0/1/3 scrollLeft 0 value ""
+- compose klm
+  event compositionupdate 0/1/1 data "klm"
+  event input 0/1/1 isComposing true data "klm"
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 183 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 14 14 forward scrollLeft 183 value "ab cd ef ghklm"
+  control 0/1/3 scrollLeft 0 value ""
+- style #t white-space pre-line
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 14 14 forward scrollLeft 0 value "ab cd ef ghklm"
+  control 0/1/3 scrollLeft 0 value ""
+- compose klmn
+  event compositionupdate 0/1/1 data "klmn"
+  event input 0/1/1 isComposing true data "klmn"
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 58
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 15 15 forward scrollLeft 0 value "ab cd ef ghklmn"
+  control 0/1/3 scrollLeft 0 value ""
+- compose-cancel
+  event compositionupdate 0/1/1 data ""
+  event input 0/1/1 isComposing true data null
+  event compositionend 0/1/1 data ""
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 0 40
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- style #t white-space nowrap
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 11 11 forward scrollLeft 0 value "ab cd ef gh"
+  control 0/1/3 scrollLeft 0 value ""
+- type x
+  event keydown 0/1/1
+  event input 0/1/1 isComposing false data "x"
+  event keyup 0/1/1
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  offset 0/1/1 143 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 12 12 forward scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 scrollLeft 0 value ""
+- focus #i
+  event change 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value ""
+- type ab cd ef gh
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "a"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "b"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data " "
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "c"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "d"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data " "
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "e"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "f"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data " "
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "g"
+  event keyup 0/1/3
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "h"
+  event keyup 0/1/3
+  event scroll 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 140 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 11 11 forward scrollLeft 140 value "ab cd ef gh"
+- style #i white-space nowrap
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 140 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 11 11 forward scrollLeft 140 value "ab cd ef gh"
+- key ArrowLeft
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 140 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 10 10 forward scrollLeft 140 value "ab cd ef gh"
+- compose kl
+  event compositionstart 0/1/3 data ""
+  event compositionupdate 0/1/3 data "kl"
+  event input 0/1/3 isComposing true data "kl"
+  event scroll 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 161 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 12 12 forward scrollLeft 161 value "ab cd ef gklh"
+- style #i white-space pre-wrap
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 161 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 12 12 forward scrollLeft 161 value "ab cd ef gklh"
+- compose klm
+  event compositionupdate 0/1/3 data "klm"
+  event input 0/1/3 isComposing true data "klm"
+  event scroll 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 181 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 13 13 forward scrollLeft 181 value "ab cd ef gklmh"
+- commit klm
+  event compositionupdate 0/1/3 data "klm"
+  event input 0/1/3 isComposing true data "klm"
+  event compositionend 0/1/3 data "klm"
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 181 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 13 13 forward scrollLeft 181 value "ab cd ef gklmh"
+- style #i white-space pre
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 181 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 13 13 forward scrollLeft 181 value "ab cd ef gklmh"
+- type z
+  event keydown 0/1/3
+  event input 0/1/3 isComposing false data "z"
+  event keyup 0/1/3
+  event scroll 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  offset 0/1/1 143 0
+  offset 0/1/3 201 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 143 value "ab cd ef ghx"
+  control 0/1/3 selection 14 14 forward scrollLeft 201 value "ab cd ef gklmzh"

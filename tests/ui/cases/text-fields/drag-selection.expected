@@ -1,0 +1,251 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 34
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ninput { font: 20px Ahem; display: block; margin: 4px; }\n"
+    "\n"
+  body @ 0 4 800 26
+    "\n"
+    input#t [size="10" value="one two three four five"] @ 4 4 208 26
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "one two three four five"
+- down 50 15 left
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "one two three four five"
+- move 90 15
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 4 forward scrollLeft 0 value "one two three four five"
+- move 130 15
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 6 forward scrollLeft 0 value "one two three four five"
+- move 30 15
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 2 backward scrollLeft 0 value "one two three four five"
+- up 30 15 left
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 2 backward scrollLeft 0 value "one two three four five"
+- down 70 15 left
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 3 3 forward scrollLeft 0 value "one two three four five"
+- move 400 15
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1
+  event pointermove 0/1
+  :hover 0 0/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 3 20 forward scrollLeft 0 value "one two three four five"
+- up 400 15 left
+  event pointerup 0/1
+  event click 0/1
+  :hover 0 0/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 3 20 forward scrollLeft 0 value "one two three four five"
+- click 150 15 1
+  event pointerout 0/1
+  event pointerover 0/1/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 7 7 forward scrollLeft 0 value "one two three four five"
+- down 110 15 left
+  event pointerdown 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 5 5 forward scrollLeft 0 value "one two three four five"
+- move 1 15
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerover 0/1
+  event pointermove 0/1
+  :hover 0 0/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 5 backward scrollLeft 0 value "one two three four five"
+- up 1 15 left
+  event pointerup 0/1
+  event click 0/1
+  :hover 0 0/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 5 backward scrollLeft 0 value "one two three four five"

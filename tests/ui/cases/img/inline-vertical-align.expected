@@ -1,0 +1,56 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 314
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\np { margin: 0 0 10px; line-height: 30px; }\n.t { vertical-align: top; } .m { vertical-align: middle; } .b { vertical-align: bottom; }\n.p { padding: 4px; margin: 3px; border: 1px solid; }\n"
+    "\n"
+  body @ 0 0 400 304
+    "\n"
+    p @ 0 0 400 48
+      "x" @ 0 5 20 20
+      img.t [src="picture.png"] @ 20 0 64 48
+      "y" @ 84 5 20 20
+      img.b [src="wide.png"] @ 104 40 24 8
+      "z" @ 128 5 20 20
+    "\n"
+    p @ 0 58 400 48
+      "x" @ 0 74 20 20
+      img.m [src="picture.png"] @ 20 58 64 48
+      "y" @ 84 74 20 20
+      img.m [src="wide.png"] @ 104 78 24 8
+      "z" @ 128 74 20 20
+    "\n"
+    p @ 0 116 400 48
+      "x" @ 0 139 20 20
+      img.b [src="picture.png"] @ 20 116 64 48
+      "y" @ 84 139 20 20
+      img.t [src="wide.png"] @ 104 116 24 8
+      "z" @ 128 139 20 20
+    "\n"
+    p @ 0 174 400 32
+      "x" @ 0 179 20 20
+      img.m.p [src="wide.png"] @ 23 178 34 18
+      "y" @ 60 179 20 20
+      img.t.p [src="leaf.png"] @ 83 177 26 26
+      "z" @ 112 179 20 20
+      img.b.p [src="leaf.png"] @ 135 177 26 26
+    "\n"
+    p @ 0 216 400 32
+      "x" @ 0 223 20 20
+      span [style="vertical-align: middle"] @ 20 221 56 20
+        "a" @ 20 221 20 20
+        img [src="leaf.png"] @ 40 221 16 16
+        "b" @ 56 221 20 20
+      "z" @ 76 223 20 20
+    "\n"
+    p [style="line-height: 0"] @ 0 258 400 16
+      "x" @ 0 258 20 20
+      img.m [src="leaf.png"] @ 20 258 16 16
+      "y" @ 36 258 20 20
+    "\n"
+    p [style="line-height: normal"] @ 0 284 400 20
+      "x" @ 0 284 20 20
+      img [src="leaf.png"] @ 20 284 16 16
+      "y" @ 36 284 20 20
+    "\n\n"

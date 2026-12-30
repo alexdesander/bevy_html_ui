@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Group block: block layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#a { height: 10px; margin-bottom: 5px; }
+#e1 { margin: 12px 0; }
+#e2 { margin: 20px 0; min-height: 0; }
+#e3 { margin: 7px 0 30px; }
+#e4 { margin: 40px 0 3px; min-height: 5px; }
+#b { height: 10px; margin-top: 8px; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="e1"><div id="e2"></div></div>
+<div id="e3"><div id="e4"></div></div>
+<div id="b"></div>
+</body></html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="image-urls.css">
+<style>
+#quoted { background-image: url("tile.png") }
+#single { background-image: url('tile.png') }
+#bare { background-image: url(tile.png) }
+#spaced { background-image: url(  tile.png  ) }
+#escaped { background-image: url(t\69le.png) }
+#escaped-quoted { background-image: url("t\000069 le.png") }
+#upper { background-image: URL(tile.png) }
+#list { background-image: url(tile.png), none, linear-gradient(red, blue), url("wide.png") }
+#shorthand { background: no-repeat url(tile.png) 5px / 10px, url(wide.png) red }
+#missing { background-image: url(missing.png) }
+#sheet { background-image: none }
+#kept { background-image: url(tile.png); background-image: url(tile .png) }
+#kept-two { background-image: url(tile.png); background-image: url("a.png" b) }
+#variable { --image: url(tile.png); background-image: var(--image) }
+#in-variable { --image: url("wide.png"), none; background: var(--image) 5px red }
+#reset { background-image: url(tile.png); background: red }
+#parent { background-image: url(tile.png) }
+#inherits { background: inherit }
+#initial { background-image: initial }
+</style>
+</head>
+<body>
+<p id="quoted"></p><p id="single"></p><p id="bare"></p><p id="spaced"></p><p id="escaped"></p><p id="escaped-quoted"></p>
+<p id="upper"></p><p id="list"></p><p id="shorthand"></p><p id="missing"></p><p id="sheet"></p><p id="linked"></p>
+<p id="kept"></p><p id="kept-two"></p><p id="variable"></p><p id="in-variable"></p><p id="reset"></p>
+<div id="parent"><p id="inherits"></p><p id="initial"></p></div>
+<p id="attribute" style="background: url('wide.png') round"></p>
+</body>
+</html>

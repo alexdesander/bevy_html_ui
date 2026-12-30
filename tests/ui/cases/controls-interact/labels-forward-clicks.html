@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- A click on a label clicks its control: the element its `for` names, else its first labelable descendant; a click on the control inside a label is not forwarded again. The label passes :hover and :active to its control. -->
+<html><head>
+<style>
+body { margin: 0; }
+input { position: absolute; margin: 0; width: 20px; height: 20px; }
+label { position: absolute; display: block; width: 100px; height: 30px; background: #ccc; }
+#l1 { left: 10px; top: 10px; } #l2 { left: 10px; top: 60px; } #l3 { left: 10px; top: 110px; }
+#a { left: 300px; top: 10px; } #b { left: 70px; top: 5px; } #c { left: 300px; top: 110px; }
+#d { left: 70px; top: 5px; } #e { left: 40px; top: 5px; }
+</style>
+</head><body>
+<label id="l1" for="a">A</label><input type="checkbox" id="a">
+<label id="l2"><span>B</span><input type="checkbox" id="b"></label>
+<label id="l3" for="c"><input type="checkbox" id="d"><input type="checkbox" id="e"></label><input type="radio" id="c">
+</body></html>

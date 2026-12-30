@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Computed opacity is a number from 0 to 1 and is not inherited. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+#a { opacity: 0.3; } #b { opacity: 50%; } #c { opacity: 2; } #d { opacity: -1; } #e { opacity: inherit; }
+#f { opacity: 0.12345; } #g { --o: 25%; opacity: var(--o); } #h { opacity: 33%; } #i::before { content: "x"; opacity: 0.4; }
+</style>
+</head><body>
+<div id="a"><p id="p"></p><p id="e"></p></div><div id="b"></div><div id="c"></div><div id="d"></div><div id="f"></div><div id="g"></div><div id="h"></div><div id="i"></div>
+</body></html>

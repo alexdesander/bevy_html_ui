@@ -1,0 +1,260 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ninput { position: absolute; margin: 0; width: 20px; height: 20px; }\ndiv { position: absolute; left: 0; top: 50px; width: 300px; height: 40px; }\n#a1 { left: 10px; top: 10px; } #a2 { left: 50px; top: 10px; } #a3 { left: 90px; top: 10px; }\n#b1 { left: 130px; top: 10px; } #b2 { left: 170px; top: 10px; }\n#c { left: 210px; top: 10px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    input#a1 [checked="" name="a" type="radio"] @ 10 10 20 20
+    input#a2 [name="a" type="radio"] @ 50 10 20 20
+    input#b1 [name="b" type="radio"] @ 130 10 20 20
+    input#c [type="radio"] @ 210 10 20 20
+    "\n"
+    div @ 0 50 300 40
+      span @ 0 50 0 0
+        input#a3 [name="a" type="radio"] @ 90 60 20 20
+      input#b2 [checked="" name="b" type="radio"] @ 170 60 20 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1 0/1/6/1
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate 0/1/4
+  :read-write
+  :open
+  control 0/1/1 checked true value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked false value "on"
+  control 0/1/4 checked false value "on"
+  control 0/1/6/0/0 checked false value "on"
+  control 0/1/6/1 checked true value "on"
+- click 60 20 1
+  event pointerover 0/1/2
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/2
+  event pointerdown 0/1/2
+  event focus 0/1/2
+  event focusin 0/1/2
+  event pointerup 0/1/2
+  event click 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  :hover 0 0/1 0/1/2
+  :active
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0/1/2 0
+  :checked 0/1/2 0/1/6/1
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate 0/1/4
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked true value "on"
+  control 0/1/3 checked false value "on"
+  control 0/1/4 checked false value "on"
+  control 0/1/6/0/0 checked false value "on"
+  control 0/1/6/1 checked true value "on"
+- click 100 70 1
+  event pointerout 0/1/2
+  event pointerleave 0/1/2
+  event pointerover 0/1/6/0/0
+  event pointerenter 0/1/6
+  event pointerenter 0/1/6/0
+  event pointerenter 0/1/6/0/0
+  event pointerdown 0/1/6/0/0
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/6/0/0
+  event focusin 0/1/6/0/0
+  event pointerup 0/1/6/0/0
+  event click 0/1/6/0/0
+  event input 0/1/6/0/0
+  event change 0/1/6/0/0
+  :hover 0 0/1 0/1/6 0/1/6/0 0/1/6/0/0
+  :active
+  :focus 0/1/6/0/0
+  :focus-visible
+  :focus-within 0 0/1 0/1/6 0/1/6/0 0/1/6/0/0
+  activeElement 0/1/6/0/0
+  at 0/1/6/0/0 0/1/6 0
+  :checked 0/1/6/0/0 0/1/6/1
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate 0/1/4
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked false value "on"
+  control 0/1/4 checked false value "on"
+  control 0/1/6/0/0 checked true value "on"
+  control 0/1/6/1 checked true value "on"
+- click 100 70 1
+  event pointerdown 0/1/6/0/0
+  event pointerup 0/1/6/0/0
+  event click 0/1/6/0/0
+  :hover 0 0/1 0/1/6 0/1/6/0 0/1/6/0/0
+  :active
+  :focus 0/1/6/0/0
+  :focus-visible
+  :focus-within 0 0/1 0/1/6 0/1/6/0 0/1/6/0/0
+  activeElement 0/1/6/0/0
+  at 0/1/6/0/0 0/1/6 0
+  :checked 0/1/6/0/0 0/1/6/1
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate 0/1/4
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked false value "on"
+  control 0/1/4 checked false value "on"
+  control 0/1/6/0/0 checked true value "on"
+  control 0/1/6/1 checked true value "on"
+- click 140 20 1
+  event pointerout 0/1/6/0/0
+  event pointerleave 0/1/6/0/0
+  event pointerleave 0/1/6/0
+  event pointerleave 0/1/6
+  event pointerover 0/1/3
+  event pointerenter 0/1/3
+  event pointerdown 0/1/3
+  event blur 0/1/6/0/0
+  event focusout 0/1/6/0/0
+  event focus 0/1/3
+  event focusin 0/1/3
+  event pointerup 0/1/3
+  event click 0/1/3
+  event input 0/1/3
+  event change 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked 0/1/3 0/1/6/0/0
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate 0/1/4
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+  control 0/1/4 checked false value "on"
+  control 0/1/6/0/0 checked true value "on"
+  control 0/1/6/1 checked false value "on"
+- click 220 20 1
+  event pointerout 0/1/3
+  event pointerleave 0/1/3
+  event pointerover 0/1/4
+  event pointerenter 0/1/4
+  event pointerdown 0/1/4
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/4
+  event focusin 0/1/4
+  event pointerup 0/1/4
+  event click 0/1/4
+  event input 0/1/4
+  event change 0/1/4
+  :hover 0 0/1 0/1/4
+  :active
+  :focus 0/1/4
+  :focus-visible
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  at 0/1/4 0
+  :checked 0/1/3 0/1/4 0/1/6/0/0
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+  control 0/1/4 checked true value "on"
+  control 0/1/6/0/0 checked true value "on"
+  control 0/1/6/1 checked false value "on"
+- click 220 20 1
+  event pointerdown 0/1/4
+  event pointerup 0/1/4
+  event click 0/1/4
+  :hover 0 0/1 0/1/4
+  :active
+  :focus 0/1/4
+  :focus-visible
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  at 0/1/4 0
+  :checked 0/1/3 0/1/4 0/1/6/0/0
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+  control 0/1/4 checked true value "on"
+  control 0/1/6/0/0 checked true value "on"
+  control 0/1/6/1 checked false value "on"
+- click 20 20 1
+  event pointerout 0/1/4
+  event pointerleave 0/1/4
+  event pointerover 0/1/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event blur 0/1/4
+  event focusout 0/1/4
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked 0/1/1 0/1/3 0/1/4
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4 0/1/6/0/0 0/1/6/1
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked true value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+  control 0/1/4 checked true value "on"
+  control 0/1/6/0/0 checked false value "on"
+  control 0/1/6/1 checked false value "on"

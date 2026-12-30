@@ -1,0 +1,13 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 60
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; background: white; }\ninput { appearance: none; margin: 10px; width: 40px; height: 40px; border: 4px solid rgb(0, 0, 160); background: rgb(220, 220, 255); vertical-align: top; }\ninput[type=radio] { border-radius: 50%; }\ninput:checked { background: rgb(0, 160, 0); }\ninput::before { content: \"\"; display: block; width: 16px; height: 16px; margin: 4px; background: rgb(200, 0, 0); }\ninput[type=radio]::after { content: \"\"; display: block; width: 8px; height: 8px; background: rgb(0, 0, 0); }\n"
+    "\n"
+  body @ 0 0 800 60
+    input [type="checkbox"] @ 10 10 40 40
+    input [checked="" type="checkbox"] @ 70 10 40 40
+    input [type="radio"] @ 130 10 40 40
+    input [checked="" type="radio"] @ 190 10 40 40
+    "\n"

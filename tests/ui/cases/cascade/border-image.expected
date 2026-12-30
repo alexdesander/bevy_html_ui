@@ -1,0 +1,197 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | border-image-source: none
+  | border-image-slice: 100%
+  | border-image-width: 1
+  | border-image-outset: 0
+  | border-image-repeat: stretch
+  head
+    | border-image-source: none
+    | border-image-slice: 100%
+    | border-image-width: 1
+    | border-image-outset: 0
+    | border-image-repeat: stretch
+    "\n"
+    style
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { border-image-source: url(tile.png); border-image-slice: 1 2 3 4 fill }\n#p1 { border-image-slice: fill 10%; border-image-width: auto 1 2px 3% }\n#p2 { border-image-slice: 10% 5 10% 5; border-image-width: 1em 2em 1em 2em; border-image-outset: 1em 2 }\n#p3 { border-image: url(tile.png) 30 round }\n#p4 { border-image: round 5 / 1px / 2 linear-gradient(currentcolor, red 1em) }\n#p5 { border-image: 5 / / 2px url(tile.png) }\n#p6 { border-image: 5 fill / 1 2 / 3px 4 space stretch }\n#p7 { border-image: url(tile.png) 5 / 5px; border: 1px solid red }\n#p8 { border-image: url(tile.png) 5 / 5px; border-top: 1px solid red; border-width: 2px }\n#p9 { border-image: none }\n#p10 { border-image: url(tile.png) 5; border-image: initial }\n#p11 { border-image: url(tile.png) 5; border-image: 5 / url(tile.png) }\n#p12 { border-image-slice: -1; border-image-width: -1px; border-image-outset: 5%; border-image-repeat: no-repeat }\n#p13 { border-image-slice: 1px; border-image-width: 1px 2px 3px 4px 5px; border-image-outset: auto; border-image-repeat: round round round }\n#p14 { border-image-slice: 1 fill 2; border-image-repeat: stretch stretch; border-image-width: 0 0px 0% 0 }\n#p15 { border-image-slice: 5 5 5 6; border-image-width: 1.5 2.25 1.5; border-image-outset: 0 1 0 2; border-image-repeat: repeat space }\n#p16 { border-image-slice: fill; border-image-source: url(tile.png), none }\n#p17 { border-image-slice: 1 2 3 fill fill; border-image: fill }\n#p18 { border-image-width: calc(1em + 2px) calc(5% + 1px); border-image-outset: calc(1em - 20px) 1vw; border-image-slice: 200% 1e9 }\n#p19 { border-image: 5 / 1px 2px / 3 4 url(tile.png) stretch repeat }\n#p20 { border-image: url(tile.png) 5 / 1px / }\n#p21 { border-image: stretch 5 stretch }\n#p22 { border-image-slice: calc(10% + 5%) 1 calc(10% - 20%) calc(1% - 1%) }\n#p23 { border-image: url(tile.png) calc(5% * 2) fill / calc(1em + 1%) }\n"
+    "\n"
+  body
+    | border-image-source: none
+    | border-image-slice: 100%
+    | border-image-width: 1
+    | border-image-outset: 0
+    | border-image-repeat: stretch
+    "\n"
+    p#p0
+      | border-image-source: url("tile.png")
+      | border-image-slice: 1 2 3 4 fill
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p1
+      | border-image-source: none
+      | border-image-slice: 10% fill
+      | border-image-width: auto 1 2px 3%
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p2
+      | border-image-source: none
+      | border-image-slice: 10% 5
+      | border-image-width: 10px 20px
+      | border-image-outset: 10px 2
+      | border-image-repeat: stretch
+    "\n"
+    p#p3
+      | border-image-source: url("tile.png")
+      | border-image-slice: 30
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: round
+    "\n"
+    p#p4
+      | border-image-source: linear-gradient(rgb(1, 2, 3), rgb(255, 0, 0) 10px)
+      | border-image-slice: 5
+      | border-image-width: 1px
+      | border-image-outset: 2
+      | border-image-repeat: round
+    "\n"
+    p#p5
+      | border-image-source: url("tile.png")
+      | border-image-slice: 5
+      | border-image-width: 1
+      | border-image-outset: 2px
+      | border-image-repeat: stretch
+    "\n"
+    p#p6
+      | border-image-source: none
+      | border-image-slice: 5 fill
+      | border-image-width: 1 2
+      | border-image-outset: 3px 4
+      | border-image-repeat: space stretch
+    "\n"
+    p#p7
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p8
+      | border-image-source: url("tile.png")
+      | border-image-slice: 5
+      | border-image-width: 5px
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p9
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p10
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p11
+      | border-image-source: url("tile.png")
+      | border-image-slice: 5
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p12
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p13
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p14
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 0 0px 0% 0
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p15
+      | border-image-source: none
+      | border-image-slice: 5 5 5 6
+      | border-image-width: 1.5 2.25
+      | border-image-outset: 0 1 0 2
+      | border-image-repeat: repeat space
+    "\n"
+    p#p16
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p17
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p18
+      | border-image-source: none
+      | border-image-slice: 200% 1e+09
+      | border-image-width: 12px calc(5% + 1px)
+      | border-image-outset: 0px 8px
+      | border-image-repeat: stretch
+    "\n"
+    p#p19
+      | border-image-source: url("tile.png")
+      | border-image-slice: 5
+      | border-image-width: 1px 2px
+      | border-image-outset: 3 4
+      | border-image-repeat: stretch repeat
+    "\n"
+    p#p20
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p21
+      | border-image-source: none
+      | border-image-slice: 100%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p22
+      | border-image-source: none
+      | border-image-slice: 15% 1 0% 0%
+      | border-image-width: 1
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n"
+    p#p23
+      | border-image-source: url("tile.png")
+      | border-image-slice: 10% fill
+      | border-image-width: calc(1% + 10px)
+      | border-image-outset: 0
+      | border-image-repeat: stretch
+    "\n\n"

@@ -1,0 +1,87 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | padding-left: 0px
+  | display: block
+  | font-size: 16px
+  | margin-top: 0px
+  | border-top-width: 0px
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    | display: none
+    | font-size: 16px
+    | margin-top: 0px
+    | border-top-width: 0px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | display: none
+      | font-size: 16px
+      | margin-top: 0px
+      | border-top-width: 0px
+      "\nbody { color: rgb(1, 2, 3); background-color: rgb(4, 5, 6); padding-left: 7px; display: flex; font-size: 20px; }\n.inherit { background-color: inherit; padding-left: inherit; display: inherit; }\n.initial { color: initial; font-size: initial; display: initial; padding-left: initial; }\n.unset { color: unset; background-color: unset; display: unset; font-size: unset; }\n.all { margin: inherit; border: initial; }\n"
+    "\n"
+  body
+    | color: rgb(1, 2, 3)
+    | background-color: rgb(4, 5, 6)
+    | padding-left: 7px
+    | display: flex
+    | font-size: 20px
+    | margin-top: 8px
+    | border-top-width: 0px
+    "\n"
+    div.inherit
+      | color: rgb(1, 2, 3)
+      | background-color: rgb(4, 5, 6)
+      | padding-left: 7px
+      | display: flex
+      | font-size: 20px
+      | margin-top: 0px
+      | border-top-width: 0px
+      "inherit"
+    "\n"
+    div.initial
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | display: block
+      | font-size: 16px
+      | margin-top: 0px
+      | border-top-width: 0px
+      "initial"
+    "\n"
+    div.unset
+      | color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | display: block
+      | font-size: 20px
+      | margin-top: 0px
+      | border-top-width: 0px
+      "unset"
+    "\n"
+    div.all
+      | color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | display: block
+      | font-size: 20px
+      | margin-top: 8px
+      | border-top-width: 0px
+      "all"
+    "\n"
+    p.unset
+      | color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | display: block
+      | font-size: 20px
+      | margin-top: 20px
+      | border-top-width: 0px
+      "p"
+    "\n\n"

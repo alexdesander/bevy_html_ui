@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Points through nested transforms: turned, scaled, skewed and moved boxes, with clips and rounded corners. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 100px; top: 100px; width: 100px; height: 60px; background: red; transform: rotate(45deg); }
+#b { left: 10px; top: 10px; width: 40px; height: 40px; background: lime; transform: scale(0.5) rotate(45deg); }
+#c { left: 300px; top: 100px; width: 50px; height: 50px; overflow: hidden; background: gray; transform: scale(2); transform-origin: left top; }
+#d { left: 30px; top: 30px; width: 50px; height: 50px; background: blue; border-radius: 20px; }
+#e { left: 500px; top: 100px; width: 60px; height: 60px; background: teal; transform: skewX(30deg); }
+#f { left: 500px; top: 300px; width: 60px; height: 60px; background: navy; transform: scale(0, 1); }
+#g { left: 10px; top: 300px; width: 60px; height: 60px; overflow: hidden; transform: translate(50px, 20px); background: olive; }
+#h { left: 10px; top: 10px; width: 100px; height: 100px; background: aqua; transform: rotate(10deg); }
+#i { left: 200px; top: 300px; width: 80px; height: 30px; background: red; transform: matrix(0, 1, -1, 0, 0, 0); }
+#j { position: fixed; left: 5px; top: 5px; width: 10px; height: 10px; background: blue; }
+</style>
+</head><body>
+<div id="a"><div id="b"></div></div>
+<div id="c"><div id="d"></div></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"><div id="h"></div></div>
+<div id="i"><div id="j"></div></div>
+</body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Iteration counts (fractional with fill forwards, infinite), directions (reverse, alternate, alternate-reverse), fill modes (backwards with a delay, none, both), and a negative delay that starts part way, on 400ms linear width animations sampled at uneven steps, with their events. -->
+<html><head>
+<style>
+@keyframes grow { from { width: 0px; } to { width: 100px; } }
+html, body { width: 800px; }
+body { margin: 0; }
+div { width: 50px; height: 5px; animation: grow 400ms linear; }
+#a { animation-iteration-count: 1.5; animation-fill-mode: forwards; }
+#b { animation-iteration-count: infinite; }
+#c { animation-direction: reverse; animation-iteration-count: 2; }
+#d { animation-direction: alternate; animation-iteration-count: 3; }
+#e { animation-direction: alternate-reverse; animation-iteration-count: 2; animation-fill-mode: both; }
+#f { animation-delay: 200ms; animation-fill-mode: backwards; }
+#g { animation-delay: 200ms; }
+#h { animation-delay: -300ms; animation-iteration-count: 2; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+<div id="h"></div>
+</body></html>

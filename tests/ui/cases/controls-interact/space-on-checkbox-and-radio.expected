@@ -1,0 +1,190 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ninput { position: absolute; margin: 0; width: 20px; height: 20px; }\n#a { left: 10px; top: 10px; } #b { left: 50px; top: 10px; } #c { left: 90px; top: 10px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    input#a [type="checkbox"] @ 10 10 20 20
+    input#b [name="g" type="radio"] @ 50 10 20 20
+    input#c [checked="" name="g" type="radio"] @ 90 10 20 20
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- focus #a
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- keydown Space
+  event keydown 0/1/1
+  :hover
+  :active 0/1/1
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- keyup Space
+  event keyup 0/1/1
+  event click 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/1 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked true indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- key Space
+  event keydown 0/1/1
+  event keyup 0/1/1
+  event click 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- focus #b
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- keydown Space
+  event keydown 0/1/2
+  :hover
+  :active 0/1/2
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked 0/1/3
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked false value "on"
+  control 0/1/3 checked true value "on"
+- keyup Space
+  event keyup 0/1/2
+  event click 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked 0/1/2
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked true value "on"
+  control 0/1/3 checked false value "on"
+- key Space
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked 0/1/2
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 checked false indeterminate false value "on"
+  control 0/1/2 checked true value "on"
+  control 0/1/3 checked false value "on"

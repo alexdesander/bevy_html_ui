@@ -1,0 +1,78 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | font-style: normal
+  | font-weight: 400
+  | font-stretch: 100%
+  | font-size: 16px
+  | line-height: normal
+  | font-family: serif
+  head
+    | font-style: normal
+    | font-weight: 400
+    | font-stretch: 100%
+    | font-size: 16px
+    | line-height: normal
+    | font-family: serif
+    "\n"
+    style
+      | font-style: normal
+      | font-weight: 400
+      | font-stretch: 100%
+      | font-size: 16px
+      | line-height: normal
+      | font-family: serif
+      "\nhtml { font-family: serif; }\nbody { font-family: Ahem, monospace; line-height: 30px; font-weight: 700; font-style: italic; }\n.a { font: 12px serif; }\n.b { font: italic bold condensed 20px/1.5 \"My Font\", sans-serif; }\n.c { font: 300 oblique 2em/150% cursive; }\n.d { font: 14px/normal fantasy; }\n.e { font-stretch: expanded; font-family: \"A B\", C D, system-ui; }\n"
+    "\n"
+  body
+    | font-style: italic
+    | font-weight: 700
+    | font-stretch: 100%
+    | font-size: 16px
+    | line-height: 30px
+    | font-family: Ahem, monospace
+    "\n"
+    div.a
+      | font-style: normal
+      | font-weight: 400
+      | font-stretch: 100%
+      | font-size: 12px
+      | line-height: normal
+      | font-family: serif
+      "a"
+    "\n"
+    div.b
+      | font-style: italic
+      | font-weight: 700
+      | font-stretch: 75%
+      | font-size: 20px
+      | line-height: 30px
+      | font-family: "My Font", sans-serif
+      "b"
+    "\n"
+    div.c
+      | font-style: oblique
+      | font-weight: 300
+      | font-stretch: 100%
+      | font-size: 32px
+      | line-height: 48px
+      | font-family: cursive
+      "c"
+    "\n"
+    div.d
+      | font-style: normal
+      | font-weight: 400
+      | font-stretch: 100%
+      | font-size: 14px
+      | line-height: normal
+      | font-family: fantasy
+      "d"
+    "\n"
+    div.e
+      | font-style: italic
+      | font-weight: 700
+      | font-stretch: 125%
+      | font-size: 16px
+      | line-height: 30px
+      | font-family: "A B", "C D", system-ui
+      "e"
+    "\n\n"

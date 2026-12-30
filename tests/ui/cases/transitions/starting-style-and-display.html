@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- Entry and exit: an element shown with show transitions from its @starting-style opacity, and hidden with hide keeps display block during its allow-discrete display transition. -->
+<html><head>
+<style>
+body { margin: 0; }
+#a { width: 10px; height: 10px; opacity: 1; transition: opacity 400ms linear, display 400ms allow-discrete; }
+@starting-style { #a { opacity: 0; } }
+</style>
+</head><body>
+<div id="a" style="display: none"></div>
+</body></html>

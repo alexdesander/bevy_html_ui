@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- ArrowRight and ArrowLeft on a focused radio focus and check the next or previous radio of its group in tree order, skipping disabled ones and wrapping around, with `click`, `input` and `change`. -->
+<html><head>
+<style>
+body { margin: 0; }
+input { position: absolute; margin: 0; width: 20px; height: 20px; }
+#a { left: 10px; top: 10px; } #b { left: 50px; top: 10px; } #c { left: 90px; top: 10px; } #d { left: 130px; top: 10px; } #e { left: 170px; top: 10px; }
+</style>
+</head><body>
+<input type="radio" name="g" id="a"><input type="radio" name="h" id="e"><input type="radio" name="g" id="b" disabled><input type="radio" name="g" id="c"><div><input type="radio" name="g" id="d"></div>
+</body></html>

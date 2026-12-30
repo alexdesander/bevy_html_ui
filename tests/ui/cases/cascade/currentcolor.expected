@@ -1,0 +1,58 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | border-top-color: rgb(0, 0, 0)
+  | border-left-color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    | border-top-color: rgb(0, 0, 0)
+    | border-left-color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | border-top-color: rgb(0, 0, 0)
+      | border-left-color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      "\nbody { color: rgb(1, 2, 3); }\n.a { color: rgb(4, 5, 6); border: 1px solid; }\n.b { border: 1px solid currentcolor; background-color: currentcolor; }\n.c { color: rgb(7, 8, 9); border-color: inherit; border-style: solid; }\n.d { color: currentcolor; }\n.e { border-top-color: initial; color: rgb(10, 11, 12); border-style: solid; }\n"
+    "\n"
+  body
+    | color: rgb(1, 2, 3)
+    | border-top-color: rgb(1, 2, 3)
+    | border-left-color: rgb(1, 2, 3)
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    div.a
+      | color: rgb(4, 5, 6)
+      | border-top-color: rgb(4, 5, 6)
+      | border-left-color: rgb(4, 5, 6)
+      | background-color: rgba(0, 0, 0, 0)
+      "a "
+      div.b
+        | color: rgb(4, 5, 6)
+        | border-top-color: rgb(4, 5, 6)
+        | border-left-color: rgb(4, 5, 6)
+        | background-color: rgb(4, 5, 6)
+        "b"
+      div.c
+        | color: rgb(7, 8, 9)
+        | border-top-color: rgb(7, 8, 9)
+        | border-left-color: rgb(7, 8, 9)
+        | background-color: rgba(0, 0, 0, 0)
+        "c"
+    "\n"
+    div.d
+      | color: rgb(1, 2, 3)
+      | border-top-color: rgb(1, 2, 3)
+      | border-left-color: rgb(1, 2, 3)
+      | background-color: rgba(0, 0, 0, 0)
+      "d"
+    "\n"
+    div.e
+      | color: rgb(10, 11, 12)
+      | border-top-color: rgb(10, 11, 12)
+      | border-left-color: rgb(10, 11, 12)
+      | background-color: rgba(0, 0, 0, 0)
+      "e"
+    "\n\n"

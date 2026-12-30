@@ -1,0 +1,33 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 574
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n.s { width: 120px; height: 80px; border: 2px solid #000; padding: 4px; margin: 6px; }\n#a { overflow: scroll; }\n#b { overflow: auto; }\n#c { overflow: auto; }\n#d { overflow-x: scroll; }\n#e { overflow-x: auto; overflow-y: hidden; }\n#f { overflow: auto; height: auto; max-height: 60px; }\n.tall { height: 200px; background: #888; }\n.wide { width: 300px; height: 20px; background: #888; }\n.pct { width: 50%; height: 50%; background: #888; }\n.n { width: 80px; height: 50px; overflow: auto; border: 1px solid #000; }\n"
+    "\n"
+  body @ 0 6 800 562
+    "\n"
+    div#a.s @ 6 6 132 92
+      div.pct @ 12 12 52.5 32.5
+    "\n"
+    div#b.s @ 6 104 132 92
+      div.pct @ 12 110 60 40
+    "\n"
+    div#c.s @ 6 202 132 92
+      div.tall @ 12 208 105 200
+        div.pct @ 12 208 52.5 100
+    "\n"
+    div#d.s @ 6 300 132 92
+      div.wide @ 12 306 300 20
+      div.pct @ 12 326 60 32.5
+    "\n"
+    div#e.s @ 6 398 132 92
+      div.wide @ 12 404 300 20
+      div.tall @ 12 424 120 200
+    "\n"
+    div#f.s @ 6 496 132 72
+      div.n @ 12 502 82 52
+        div.tall @ 13 503 65 200
+      div.pct @ 12 554 52.5 0
+      div.wide @ 12 554 300 20
+    "\n\n"

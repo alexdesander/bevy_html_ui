@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Grandchildren with transitions under an element without one whose parent's inherited color changes: #p (a 1s transition) > #n > #h with transition: color 500ms; #q (a 1s keyframes animation of color) > #m > #g with transition: all 500ms; #k (a 1s transition of color) > #j with transition: color 500ms and an animation of its own font-size. -->
+<html><head>
+<style>
+@keyframes tint { to { color: rgb(200, 200, 200); } }
+@keyframes grow { to { font-size: 20px; } }
+body { margin: 0; }
+div { width: 10px; height: 10px; font-size: 10px; }
+#p { color: rgb(0, 0, 0); transition: color 1s linear; }
+#p.on { color: rgb(200, 200, 200); }
+#h { transition: color 500ms linear; }
+#q { color: rgb(0, 0, 0); }
+#q.on { animation: tint 1s linear; }
+#g { transition: all 500ms linear; }
+#k { color: rgb(0, 0, 0); transition: color 1s linear; }
+#k.on { color: rgb(200, 200, 200); }
+#j { transition: color 500ms linear; animation: grow 4s linear; }
+</style>
+</head><body>
+<div id="p"><div id="n"><div id="h"></div></div></div><div id="q"><div id="m"><div id="g"></div></div></div><div id="k"><div id="j"></div></div>
+</body></html>

@@ -1,0 +1,30 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ndiv { width: 60px; height: 40px; }\n.abs, .abs div { position: absolute; }\n#a { left: 10px; top: 10px; opacity: 0.7; background: #fc8; }\n#a1 { left: 20px; top: 10px; z-index: -1; background: #c33; }\n#a2 { left: 30px; top: 20px; z-index: 5; background: #33c; }\n#b { left: 40px; top: 30px; z-index: 1; background: #282; width: 20px; height: 70px; }\n#c { margin: 110px 0 0 10px; background: #a5a; opacity: 0.6; }\n#d { margin: -20px 0 0 30px; background: #5aa; }\n#e { margin: -30px 0 0 110px; opacity: 0.5; background: #060; position: relative; z-index: -1; }\n#f { margin: -30px 0 0 130px; background: #e42; }\n#g { left: 110px; top: 10px; opacity: 0; background: #000; }\n#h { left: 110px; top: 20px; background: #48c; opacity: 0.999; }\n#i { display: flex; position: absolute; left: 110px; top: 70px; height: 30px; width: 80px; background: #ccc; }\n#i > div { width: 40px; height: 30px; }\n#i1 { background: #a00; opacity: 0.5; margin-right: -20px; }\n#i2 { background: #00a; }\n"
+    "\n"
+  body
+    "\n"
+    div#a.abs
+      div#a1
+      div#a2
+    "\n"
+    div#b.abs
+    "\n"
+    div#c
+    div#d
+    "\n"
+    div#e
+    div#f
+    "\n"
+    div#g.abs
+      div#a1
+    "\n"
+    div#h.abs
+    "\n"
+    div#i
+      div#i1
+      div#i2
+    "\n\n"

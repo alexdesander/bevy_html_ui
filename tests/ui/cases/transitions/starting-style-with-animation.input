@@ -1,0 +1,6 @@
+show #a
+show #b
+show #c
+class #d +far
+wait 100
+wait 100

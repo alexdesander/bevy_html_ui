@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- The computed `appearance`, its alias `-webkit-appearance` and the keywords Chromium accepts, and `accent-color`, which inherits. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+input, button, select { font-family: Ahem; }
+.a1 { appearance: none; } .a2 { -webkit-appearance: none; } .a3 { appearance: base-select; } .a4 { appearance: menulist-button; }
+.a5 { appearance: textfield; } .a6 { appearance: button; } .a7 { appearance: checkbox; } .a8 { appearance: push-button; }
+.c1 { accent-color: red; } .c2 { accent-color: auto; } .c3 { accent-color: rgb(1 2 3 / 50%); }
+</style>
+</head><body>
+<div class="a1"></div><div class="a2"></div><div class="a3"></div><div class="a4"></div><div class="a5"></div><div class="a6"></div><div class="a7"></div><div class="a8"></div>
+<div class="c1"><input type="checkbox"><span class="c2"></span></div><div class="c3"></div>
+<input class="a1"><button class="a2">b</button><select class="a4"><option>o</option></select>
+</body></html>

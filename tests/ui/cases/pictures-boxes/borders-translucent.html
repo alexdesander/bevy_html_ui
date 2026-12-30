@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Translucent borders over their own background, of one color and of one color per side. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+body { background: #fff; }
+#a { left: 10px; top: 10px; width: 60px; height: 60px; border: 10px solid rgb(0 0 0 / 50%); background: #fc0; }
+#b { left: 110px; top: 10px; width: 60px; height: 60px; border: solid; border-width: 5px 10px 15px 8px; border-color: rgb(255 0 0 / 50%) rgb(0 255 0 / 50%) rgb(0 0 255 / 50%) rgb(0 0 0 / 50%); background: #ddd; }
+#c { left: 10px; top: 110px; width: 60px; height: 60px; border: 10px solid rgb(0 128 255 / 40%); border-radius: 20px; background: #eee; }
+#d { left: 110px; top: 110px; width: 60px; height: 60px; border: 10px solid transparent; background: #808; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+</body></html>

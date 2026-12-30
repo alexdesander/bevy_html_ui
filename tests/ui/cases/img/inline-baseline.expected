@@ -1,0 +1,49 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 328
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\np { margin: 0 0 10px; }\n.p { padding: 3px 5px 7px 2px; }\n.b { border: 2px solid; border-bottom-width: 6px; }\n.m { margin: 4px 6px 9px 1px; }\n.n { margin-bottom: -6px; }\n"
+    "\n"
+  body @ 0 0 400 318
+    "\n"
+    p @ 0 0 400 52
+      "x" @ 0 32 20 20
+      img [src="picture.png"] @ 20 0 64 48
+      "y" @ 84 32 20 20
+    "\n"
+    p @ 0 62 400 20
+      "x" @ 0 62 20 20
+      img [src="wide.png"] @ 20 70 24 8
+      "y " @ 44 62 40 20
+      img [src="leaf.png"] @ 84 62 16 16
+      " z" @ 100 62 40 20
+    "\n"
+    p @ 0 92 400 22
+      "x" @ 0 94 20 20
+      img.p [src="wide.png"] @ 20 92 31 18
+      "y" @ 51 94 20 20
+    "\n"
+    p @ 0 124 400 20
+      "x" @ 0 124 20 20
+      img.b [src="wide.png"] @ 20 124 28 16
+      "y" @ 48 124 20 20
+    "\n"
+    p @ 0 154 400 25
+      "x" @ 0 159 20 20
+      img.m [src="wide.png"] @ 21 158 24 8
+      "y" @ 51 159 20 20
+    "\n"
+    p @ 0 189 400 46
+      "x" @ 0 215 20 20
+      img.n [src="picture.png"] @ 20 189 64 48
+      "y" @ 84 215 20 20
+    "\n"
+    p @ 0 245 400 43
+      "x" @ 0 268 20 20
+      img.p.b.m [src="wide.png"] @ 21 249 35 26
+      "y" @ 62 268 20 20
+    "\n"
+    p @ 0 298 400 20
+      img [src="wide.png"] @ 0 306 24 8
+    "\n\n"

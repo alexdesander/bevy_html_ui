@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- Group viewport-bars: the viewport's scrollbars, styled by ::-webkit-scrollbar rules that reach the root scroller as in Chromium (the body's where they style it, else the root element's), with elementsFromPoint over them. A fixed box that reaches under the viewport's bars is not hit there. -->
+<html><head>
+<style>
+html { overflow: scroll; }
+body { margin: 0; }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+.fill { width: 1200px; height: 1200px; background: #888; }
+.fix { position: fixed; right: -30px; bottom: -30px; width: 100px; height: 100px; background: #36c; }
+</style>
+</head><body>
+<div class="fill"></div>
+<div class="fix"></div>
+</body></html>

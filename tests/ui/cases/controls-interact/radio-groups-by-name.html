@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- A click checks a radio and unchecks the others of its group, the radios with the same name in the document, also in other subtrees; a click on a checked radio changes nothing and fires no `input` or `change`; a radio without a name is a group of its own. -->
+<html><head>
+<style>
+body { margin: 0; }
+input { position: absolute; margin: 0; width: 20px; height: 20px; }
+div { position: absolute; left: 0; top: 50px; width: 300px; height: 40px; }
+#a1 { left: 10px; top: 10px; } #a2 { left: 50px; top: 10px; } #a3 { left: 90px; top: 10px; }
+#b1 { left: 130px; top: 10px; } #b2 { left: 170px; top: 10px; }
+#c { left: 210px; top: 10px; }
+</style>
+</head><body>
+<input type="radio" name="a" id="a1" checked><input type="radio" name="a" id="a2"><input type="radio" name="b" id="b1"><input type="radio" id="c">
+<div><span><input type="radio" name="a" id="a3"></span><input type="radio" name="b" id="b2" checked></div>
+</body></html>

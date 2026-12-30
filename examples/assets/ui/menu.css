@@ -1,0 +1,84 @@
+@font-face { font-family: Adwaita; src: url(AdwaitaSans-Regular.ttf) }
+
+body {
+    margin: 0;
+    background: #1c162f url(landscape.png) center / cover no-repeat;
+    color: #fff4d8;
+    font: 18px / 1.4 Adwaita;
+}
+
+.sea {
+    position: relative;
+    height: 100vh;
+    min-height: 430px;
+    background: linear-gradient(90deg, #19122bf5, #19122b99 35%, transparent 75%);
+}
+
+.sea.night {
+    background: linear-gradient(90deg, #0d1026, #141849aa);
+}
+
+.page {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    width: 310px;
+    transform: translateY(-50%);
+    transition: opacity 220ms, transform 220ms ease-out, display 220ms allow-discrete;
+}
+
+@starting-style {
+    .page { opacity: 0; transform: translate(32px, -50%); }
+}
+
+.page.gone {
+    opacity: 0;
+    transform: translate(-32px, -50%);
+    pointer-events: none;
+}
+
+.dialog {
+    padding: 28px;
+    background: #231b38ed;
+    border: 1px solid #ffc68066;
+    border-radius: 16px;
+    box-shadow: 0 16px 48px #10092080;
+}
+
+.kicker { color: #ffc680; font-size: 15px; letter-spacing: 3px; }
+h1 { margin: 0 0 32px; font-size: 60px; }
+h2 { margin: 0 0 16px; font-size: 32px; }
+p { margin: 0 0 24px; }
+
+button, label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px 20px;
+    border: 1px solid #ffebcf55;
+    border-radius: 8px;
+    background: #241a3fcc;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    accent-color: #ffbf78;
+    transition: background-color 140ms, color 140ms;
+}
+
+button:focus, button:hover, label:focus-within, label:hover {
+    background: #ffc680;
+    color: #201734;
+    accent-color: #201734;
+}
+
+input { width: 18px; height: 18px; margin: 0; }
+
+.hints {
+    position: absolute;
+    bottom: 6%;
+    left: 10%;
+    font-size: 15px;
+}

@@ -1,0 +1,10 @@
+wait 300
+class #a +off
+class #b +off
+class #c +off
+class #d +off
+class #e +off
+class #f +off
+class #g +gone
+class #h +off
+wait 10

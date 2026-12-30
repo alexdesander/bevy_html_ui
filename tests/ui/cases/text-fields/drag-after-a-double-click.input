@@ -1,0 +1,8 @@
+click 110 15 1
+down 110 15 left 2
+move 150 15
+move 210 15
+move 330 15
+move 30 15
+move 130 15
+up 130 15

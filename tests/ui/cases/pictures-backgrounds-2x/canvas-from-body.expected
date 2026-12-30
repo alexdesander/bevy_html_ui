@@ -1,0 +1,9 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 3 3 794 39
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\nhtml { margin: 3px; }\nbody { height: 30px; margin: 4.5px; background: linear-gradient(40deg, #f00 45%, #00f 45%) 1.5px 2px / 12px 9px; }\n"
+    "\n"
+  body @ 7.5 7.5 785 30
+    "\n\n\n"

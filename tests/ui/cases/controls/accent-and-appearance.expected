@@ -1,0 +1,70 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 55
+  | appearance: none
+  | accent-color: auto
+  head
+    | appearance: none
+    | accent-color: auto
+    "\n"
+    style
+      | appearance: none
+      | accent-color: auto
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\ninput, button, select { font-family: Ahem; }\n.a1 { appearance: none; } .a2 { -webkit-appearance: none; } .a3 { appearance: base-select; } .a4 { appearance: menulist-button; }\n.a5 { appearance: textfield; } .a6 { appearance: button; } .a7 { appearance: checkbox; } .a8 { appearance: push-button; }\n.c1 { accent-color: red; } .c2 { accent-color: auto; } .c3 { accent-color: rgb(1 2 3 / 50%); }\n"
+    "\n"
+  body @ 8 8 784 39
+    | appearance: none
+    | accent-color: auto
+    "\n"
+    div.a1 @ 8 8 784 0
+      | appearance: none
+      | accent-color: auto
+    div.a2 @ 8 8 784 0
+      | appearance: none
+      | accent-color: auto
+    div.a3 @ 8 8 784 0
+      | appearance: base-select
+      | accent-color: auto
+    div.a4 @ 8 8 784 0
+      | appearance: menulist-button
+      | accent-color: auto
+    div.a5 @ 8 8 784 0
+      | appearance: textfield
+      | accent-color: auto
+    div.a6 @ 8 8 784 0
+      | appearance: button
+      | accent-color: auto
+    div.a7 @ 8 8 784 0
+      | appearance: checkbox
+      | accent-color: auto
+    div.a8 @ 8 8 784 0
+      | appearance: none
+      | accent-color: auto
+    "\n"
+    div.c1 @ 8 8 784 19
+      | appearance: none
+      | accent-color: rgb(255, 0, 0)
+      input [type="checkbox"] @ 12 11 13 13
+        | appearance: auto
+        | accent-color: rgb(255, 0, 0)
+      span.c2 @ 28 11 0 16
+        | appearance: none
+        | accent-color: auto
+    div.c3 @ 8 27 784 0
+      | appearance: none
+      | accent-color: rgba(1, 2, 3, 0.5)
+    "\n"
+    input.a1 @ 8 27 270 20
+      | appearance: none
+      | accent-color: auto
+    button.a2 @ 278 27 29.328125 20
+      | appearance: none
+      | accent-color: auto
+      "b" @ 286 30 13.328125 14
+    select.a4 @ 307.328125 28 36 18
+      | appearance: menulist-button
+      | accent-color: auto
+      option
+        | appearance: none
+        | accent-color: auto
+        "o"
+    "\n\n"

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#continued { background-image: url("ti\
+le.png") }
+#nothing-escaped { background-image: url("\tile.png") }
+#case { background-image: url("\54 ILE.PNG") }
+#six { background-image: url("\000074ile.png") }
+#bare-six { background-image: url(\000074ile.png) }
+#blanks { background-image: url(	tile.png
+) }
+#bare-parenthesis { background-image: url(a\)b.png) }
+#quoted-parenthesis { background-image: url("a)b.png") }
+#other-quote { background-image: url("a'b.png") }
+#comment { background-image: url(/**/"tile.png"/**/) }
+#comment-between { background-image: url(tile.png)/**/,/**/none }
+#two-strings { background-image: url("tile.png" "wide.png") }
+#opening { background-image: url(a(b.png) }
+#after-opening { background-image: url(tile.png) }
+#space-before { background-image: url ("tile.png") }
+#identifier { background-image: url; }
+#escaped-function { background-image: u\72l("tile.png") }
+#escaped-bare-function { background-image: \75rl(tile.png) }
+#in-function { --x: "tile.png"; background-image: url(var(--x)) }
+#unclosed { background-image: url(tile.png
+</style>
+</head>
+<body>
+<p id="continued"></p><p id="nothing-escaped"></p><p id="case"></p><p id="six"></p><p id="bare-six"></p><p id="blanks"></p>
+<p id="bare-parenthesis"></p><p id="quoted-parenthesis"></p><p id="other-quote"></p>
+<p id="comment"></p><p id="comment-between"></p><p id="two-strings"></p>
+<p id="opening"></p><p id="after-opening"></p><p id="space-before"></p><p id="identifier"></p><p id="escaped-function"></p>
+<p id="escaped-bare-function"></p><p id="in-function"></p><p id="unclosed"></p>
+</body>
+</html>

@@ -1,0 +1,315 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 94
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; }\ninput { font: 20px Ahem; display: block; margin: 4px; }\n"
+    "\n"
+  body @ 0 4 800 86
+    "\n"
+    input#m [maxlength="3" size="6"] @ 4 4 128 26
+    input#r [readonly="" size="6" value="abc"] @ 4 34 128 26
+    input#z [maxlength="0" size="6"] @ 4 64 128 26
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value ""
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- focus #m
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value ""
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- type abcd
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 3 3 forward scrollLeft 0 value "abc"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key Backspace
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "ab"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- type xy
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 3 3 forward scrollLeft 0 value "abx"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key Home
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abx"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- type q
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "abx"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- focus #r
+  event change 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 0 0 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key End
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 3 3 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- type z
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 3 3 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key Backspace
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 3 3 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key ArrowLeft
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 2 2 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- key Delete
+  event keydown 0/1/2
+  event keyup 0/1/2
+  :hover
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 selection 2 2 forward scrollLeft 0 value "abc"
+  control 0/1/3 scrollLeft 0 value ""
+- focus #z
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value ""
+- type a
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1 0/1/3
+  :open
+  control 0/1/1 scrollLeft 0 value "abx"
+  control 0/1/2 scrollLeft 0 value "abc"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value ""

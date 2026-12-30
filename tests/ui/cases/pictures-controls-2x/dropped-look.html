@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- A button, text field and select whose author styles set a background or a border paint their CSS instead of the default look; so do those with appearance: none. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+input, button, select { font: 10px Ahem; display: block; margin: 6px; color: rgb(0, 0, 0); }
+.bg { background-color: rgb(255, 220, 160); }
+.bd { border: 3px solid rgb(0, 0, 200); }
+.none { appearance: none; background-color: rgb(220, 255, 220); }
+</style>
+</head><body>
+<button class="bg">ab</button><button class="bd">ab</button><input class="bg" size="6"><input class="bd" size="6" value="xx"><input class="none" size="4">
+<select class="none"><option>xxx</option></select><button class="none">ab</button>
+</body></html>

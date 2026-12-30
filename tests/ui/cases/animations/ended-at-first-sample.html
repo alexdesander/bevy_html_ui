@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Animations already ended or part way at their first sample, through negative delays: at load the ended ones send their animationstart and animationend first; started by a step, in tree order. -->
+<html><head>
+<style>
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+body { margin: 0; }
+div { width: 10px; height: 5px; }
+#c { animation: fade 100ms linear -50ms; }
+#a { animation: fade 100ms linear -200ms; }
+#b { animation: fade 100ms linear -200ms forwards; }
+#d { animation: fade 100ms linear 2 -150ms; }
+#e { animation: fade 100ms linear 3 -250ms reverse; }
+.late { animation: fade 100ms linear -1s; }
+.late2 { animation: fade 100ms linear 2 -150ms; }
+</style>
+</head><body>
+<div id="c"></div>
+<div id="a"></div>
+<div id="b"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+</body></html>

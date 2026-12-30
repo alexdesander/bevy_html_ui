@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Custom properties in keyframes flip halfway (no @property) and reach the var() users of the element and its children; a keyframe without the property takes the element's value. -->
+<html><head>
+<style>
+@keyframes swap { from { --c: rgb(255, 0, 0); --w: 10px; } to { --c: rgb(0, 0, 255); --w: 30px; } }
+@keyframes late { 50% { --c: rgb(0, 128, 0); } }
+html, body { width: 800px; }
+body { margin: 0; }
+div { height: 5px; }
+#a { --c: rgb(0, 0, 0); --w: 1px; color: var(--c); width: var(--w); animation: swap 1s linear; }
+#a > div { background-color: var(--c); width: calc(var(--w) * 2); }
+#b { --c: rgb(9, 9, 9); color: var(--c); width: 10px; animation: late 1s linear; }
+</style>
+</head><body>
+<div id="a"><div></div></div>
+<div id="b"></div>
+</body></html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Backgrounds under border images that are partly transparent, gradients, missing or thinner than the border, which is of an opaque color. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; width: 36px; height: 24px; border: 6px solid #c99a48; border-image: url(leaf.png) 6 repeat; }
+#b0 { left: 5px; top: 4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) }
+#b1 { left: 71.4px; top: 4px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px, #fd0 }
+#b2 { left: 138.6px; top: 4px; background: linear-gradient(90deg, #f00, #00f) border-box no-repeat, #0c0 }
+#b3 { left: 5px; top: 50.3px; border-color: #c99a48 transparent; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }
+#b4 { left: 71.4px; top: 50.3px; border-image: linear-gradient(rgb(0 0 0 / 40%), transparent) 6; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }
+#b5 { left: 138.6px; top: 50.3px; border-image: url(missing.png) 6; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }
+#b6 { left: 5px; top: 97px; border-image-width: 3px; background: linear-gradient(#f00, #00f), #fd0; box-shadow: 4px 3px 0 #088 }
+#b7 { left: 71.4px; top: 97px; border-style: none; border-image-width: 6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 7px no-repeat border-box }
+#b8 { left: 138.6px; top: 97px; border-image: linear-gradient(transparent, transparent) 6; background: linear-gradient(#f00, #00f) }
+#b9 { left: 5px; top: 143.7px; border-radius: 9px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px }
+#b10 { left: 71.4px; top: 143.7px; background: url(tile.png) -3px 2px; image-rendering: pixelated }
+#b11 { left: 138.6px; top: 143.7px; border-width: 0 6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 9px 7px space border-box }
+</style>
+</head><body>
+<div id="b0"></div>
+<div id="b1"></div>
+<div id="b2"></div>
+<div id="b3"></div>
+<div id="b4"></div>
+<div id="b5"></div>
+<div id="b6"></div>
+<div id="b7"></div>
+<div id="b8"></div>
+<div id="b9"></div>
+<div id="b10"></div>
+<div id="b11"></div>
+</body></html>

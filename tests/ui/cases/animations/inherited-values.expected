@@ -1,0 +1,272 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 5
+  | color: rgb(0, 0, 0)
+  | font-size: 16px
+  | width: 800px
+  | ::before width: auto
+  | ::after opacity: 1
+  head
+    | color: rgb(0, 0, 0)
+    | font-size: 16px
+    | width: auto
+    | ::before width: auto
+    | ::after opacity: 1
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | font-size: 16px
+      | width: auto
+      | ::before width: auto
+      | ::after opacity: 1
+      "\n@keyframes parent { from { color: rgb(0, 0, 0); font-size: 10px; } to { color: rgb(0, 200, 0); font-size: 30px; } }\n@keyframes before { from { width: 0px; } to { width: 40px; } }\n@keyframes after { from { opacity: 0; } to { opacity: 1; } }\nhtml, body { width: 800px; }\nbody { margin: 0; }\n#p { width: 800px; animation: parent 1s linear; }\n#c { width: 2em; height: 5px; }\n#c::before { content: \"\"; display: block; width: 5px; height: 2px; animation: before 1s linear; }\n#c::after { content: \"\"; display: block; height: 2px; animation: after 500ms linear 2; }\n"
+    "\n"
+  body @ 0 0 800 5
+    | color: rgb(0, 0, 0)
+    | font-size: 16px
+    | width: 800px
+    | ::before width: auto
+    | ::after opacity: 1
+    "\n"
+    div#p @ 0 0 800 5
+      | color: rgb(0, 0, 0)
+      | font-size: 10px
+      | width: 800px
+      | ::before width: auto
+      | ::after opacity: 1
+      div#c @ 0 0 20 5
+        | color: rgb(0, 0, 0)
+        | font-size: 10px
+        | width: 20px
+        | ::before width: 0px
+        | ::after opacity: 0
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 parent 0
+  event animationstart 0/1/1/0 before 0 ::before
+  event animationstart 0/1/1/0 after 0 ::after
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 10px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0 width: 20px
+  | 0/1/1/0 ::before width: 0px
+  | 0/1/1/0 ::after opacity: 0
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 50, 0)
+  | 0/1/1 font-size: 15px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 50, 0)
+  | 0/1/1/0 font-size: 15px
+  | 0/1/1/0 width: 30px
+  | 0/1/1/0 ::before width: 10px
+  | 0/1/1/0 ::after opacity: 0.5
+- wait 250
+  event animationiteration 0/1/1/0 after 0.5 ::after
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 100, 0)
+  | 0/1/1 font-size: 20px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 100, 0)
+  | 0/1/1/0 font-size: 20px
+  | 0/1/1/0 width: 40px
+  | 0/1/1/0 ::before width: 20px
+  | 0/1/1/0 ::after opacity: 0
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 150, 0)
+  | 0/1/1 font-size: 25px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 150, 0)
+  | 0/1/1/0 font-size: 25px
+  | 0/1/1/0 width: 50px
+  | 0/1/1/0 ::before width: 30px
+  | 0/1/1/0 ::after opacity: 0.5
+- wait 250
+  event animationend 0/1/1 parent 1
+  event animationend 0/1/1/0 before 1 ::before
+  event animationend 0/1/1/0 after 1 ::after
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 16px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 16px
+  | 0/1/1/0 width: 32px
+  | 0/1/1/0 ::before width: 5px
+  | 0/1/1/0 ::after opacity: 1
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0 width: 800px
+  | 0 ::before width: auto
+  | 0 ::after opacity: 1
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0 width: auto
+  | 0/0 ::before width: auto
+  | 0/0 ::after opacity: 1
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/0/1 width: auto
+  | 0/0/1 ::before width: auto
+  | 0/0/1 ::after opacity: 1
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1 width: 800px
+  | 0/1 ::before width: auto
+  | 0/1 ::after opacity: 1
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 16px
+  | 0/1/1 width: 800px
+  | 0/1/1 ::before width: auto
+  | 0/1/1 ::after opacity: 1
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 16px
+  | 0/1/1/0 width: 32px
+  | 0/1/1/0 ::before width: 5px
+  | 0/1/1/0 ::after opacity: 1

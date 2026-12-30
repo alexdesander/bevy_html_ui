@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navigation</title>
+<link rel="stylesheet" href="world.css">
+</head>
+<body>
+<div class="panel">
+<div class="kicker">ORBITAL TRANSIT &nbsp; / &nbsp; 01</div>
+<h1>Plot a course</h1>
+<label for="pilot">Call sign</label>
+<input id="pilot" maxlength="14" placeholder="Enter your call sign" data-value="route.call_sign">
+<div class="caption">Destination</div>
+<button data-class-chosen="route.destination == 'Europa'" data-on-click="plot('Europa')">Europa</button>
+<button data-class-chosen="route.destination == 'Titan'" data-on-click="plot('Titan')">Titan</button>
+<button data-class-chosen="route.destination == 'Io'" data-on-click="plot('Io')">Io</button>
+</div>
+</body>
+</html>

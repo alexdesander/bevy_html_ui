@@ -1,0 +1,41 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | position: static
+  | z-index: auto
+  head
+    | position: static
+    | z-index: auto
+    "\n"
+    style
+      | position: static
+      | z-index: auto
+      "\n.r { position: relative; z-index: 2; }\n.a { position: absolute; z-index: -1; }\n.f { position: fixed; z-index: auto; }\n.s { position: static; z-index: 5; top: 10px; left: 2em; font-size: 10px; }\n.i { z-index: inherit; }\n"
+    "\n"
+  body
+    | position: static
+    | z-index: auto
+    "\n"
+    div.r
+      | position: relative
+      | z-index: 2
+      "r "
+      div.i
+        | position: static
+        | z-index: 2
+        "inherit"
+    "\n"
+    div.a
+      | position: absolute
+      | z-index: -1
+      "a"
+    "\n"
+    div.f
+      | position: fixed
+      | z-index: auto
+      "f"
+    "\n"
+    div.s
+      | position: static
+      | z-index: 5
+      "s"
+    "\n\n"

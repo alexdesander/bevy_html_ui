@@ -1,0 +1,56 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 419.328125
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\nimg { margin: 2px; }\n"
+    "\n"
+  body @ 0 20 400 379.328125
+    "\n"
+    p @ 0 20 400 20
+      "a" @ 0 20 20 20
+      img [src="wide.png" style="display: inline-block"] @ 22 26 24 8
+      "b" @ 48 20 20 20
+      img [src="wide.png" style="display: inline-flex"] @ 70 26 24 8
+      "c" @ 96 20 20 20
+      img [src="wide.png" style="display: inline"] @ 118 26 24 8
+      "d" @ 144 20 20 20
+    "\n"
+    p @ 0 60 400 84
+      "a" @ 0 60 20 20
+      img [src="wide.png" style="display: flex"] @ 2 82 24 8
+      "b" @ 0 92 20 20
+      img [src="wide.png" style="display: block"] @ 2 114 24 8
+      "c" @ 0 124 20 20
+      img [src="wide.png" style="display: none"]
+      "d" @ 20 124 20 20
+    "\n"
+    div [style="display: flex"] @ 0 164 400 20
+      "a" @ 0 164 20 20
+      img [src="wide.png" style="display: inline-flex"] @ 22 166 24 16
+      "b" @ 48 164 20 20
+      img [src="wide.png" style="display: flex"] @ 70 166 24 16
+      "c" @ 96 164 20 20
+      img [src="wide.png" style="display: none"]
+      "d" @ 116 164 20 20
+    "\n"
+    p @ 0 204 400 33.328125
+      img [src="wide.png" style="display: flex; width: 100px; justify-content: center; align-items: center"] @ 2 204 100 33.328125
+    "\n"
+    p @ 0 257.328125 400 54
+      img [src="wide.png" style="display: inline-flex; flex-direction: column; height: 50px; vertical-align: middle"] @ 2 259.328125 150 50
+      "a" @ 154 276.328125 20 20
+    "\n"
+    p @ 0 331.328125 400 20
+      "a" @ 0 331.328125 20 20
+      img [src="wide.png" style="overflow: visible"] @ 22 337.328125 24 8
+      "b" @ 48 331.328125 20 20
+      img [src="wide.png" style="overflow: hidden"] @ 70 337.328125 24 8
+      "c" @ 96 331.328125 20 20
+      img [src="wide.png" style="visibility: hidden"] @ 118 337.328125 24 8
+      "d" @ 144 331.328125 20 20
+    "\n"
+    p @ 0 371.328125 400 28
+      img [src="picture.png" style="object-fit: contain; width: 100px; height: 20px"] @ 2 373.328125 100 20
+      img [src="picture.png" style="object-fit: none; height: 20px"] @ 106 373.328125 26.65625 20
+    "\n\n"

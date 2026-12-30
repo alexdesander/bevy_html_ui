@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- An animated element under a display: none ancestor shows its animation at its start (with its negative delay) and runs none; its ::before shows no animated value. Showing the ancestor starts the animation, hiding it cancels it (with animationcancel), showing it again starts it anew. -->
+<html><head>
+<style>
+@keyframes grow { from { width: 0px; } to { width: 100px; } }
+html, body, #p, #q { width: 800px; }
+body { margin: 0; }
+div { height: 5px; }
+.hidden { display: none; }
+#c { width: 50px; animation: grow 1s linear -200ms; }
+#c::before { content: ""; display: block; height: 2px; width: 50px; animation: grow 1s linear -200ms; }
+#d { width: 50px; animation: grow 1s linear 2; }
+</style>
+</head><body>
+<div id="p" class="hidden"><div id="c"></div></div>
+<div id="q"><div id="d"></div></div>
+</body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Group interact: input steps (.input) recorded with the events, states, focus and scroll offsets after each. Classic scrollbars take 15 px of layout space: overflow: scroll always, overflow: auto only when the content overflows, and the corner where both meet. -->
+<html><head>
+<style>
+body { margin: 0; }
+div.s { position: absolute; width: 100px; height: 100px; border: 2px solid #000; padding: 3px; }
+#a { left: 10px; top: 10px; overflow: scroll; }
+#b { left: 150px; top: 10px; overflow: auto; }
+#c { left: 290px; top: 10px; overflow: auto; }
+#d { left: 430px; top: 10px; overflow-y: scroll; overflow-x: hidden; }
+.fill { height: 50px; background: #888; }
+.big { width: 300px; height: 300px; background: #888; }
+</style>
+</head><body>
+<div class="s" id="a"><div class="fill"></div></div>
+<div class="s" id="b"><div class="fill"></div></div>
+<div class="s" id="c"><div class="big"></div></div>
+<div class="s" id="d"><div class="fill"></div></div>
+</body></html>

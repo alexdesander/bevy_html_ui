@@ -1,0 +1,16 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 153
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; background: white; }\ninput { font: 20px Ahem; display: block; margin: 5px; width: 100px; height: 10px; color: rgb(0, 0, 0); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 160); padding: 3px; }\ninput::placeholder { color: rgb(200, 0, 0); }\n.line { font-size: 10px; line-height: 30px; }\n.border-box { box-sizing: border-box; height: 24px; }\n.bare { padding: 0; }\n"
+    "\n"
+  body @ 0 5 800 143
+    "\n"
+    input [value="Ép"] @ 5 5 110 20
+    input.line [value="Ép"] @ 5 30 110 20
+    input.border-box [value="Ép"] @ 5 55 100 24
+    input.bare [value="Ép"] @ 5 84 104 14
+    input [placeholder="Ép"] @ 5 103 110 20
+    input [type="password" value="xx"] @ 5 128 110 20
+    "\n\n"

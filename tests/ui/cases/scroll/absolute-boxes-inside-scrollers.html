@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Group scroll: scroll containers laid out with classic scrollbars. Absolutely positioned boxes inside scroll containers: placed against the padding box less the scrollbars where the scroll container is their containing block, and against the viewport where it is not. -->
+<html><head>
+<style>
+body { margin: 0; }
+.s { overflow: scroll; width: 150px; height: 100px; border: 3px solid #000; margin: 10px; }
+.rel { position: relative; }
+.abs { position: absolute; right: 0; bottom: 0; width: 20px; height: 20px; background: #c00; }
+.lt { position: absolute; left: 5px; top: 5px; width: 50%; height: 50%; background: #0c0; }
+.tall { height: 300px; }
+</style>
+</head><body>
+<div class="s rel" id="a"><div class="tall"></div><div class="abs"></div><div class="lt"></div></div>
+<div class="s" id="b"><div class="abs" style="right: 30px"></div></div>
+</body></html>

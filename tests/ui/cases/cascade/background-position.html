@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- Positions as computed, along both axes; invalid ones are dropped. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { background-position: 0 0; }
+#p1 { background-position: left; }
+#p2 { background-position: right; }
+#p3 { background-position: top; }
+#p4 { background-position: bottom; }
+#p5 { background-position: center; }
+#p6 { background-position: left top; }
+#p7 { background-position: top left; }
+#p8 { background-position: 10px; }
+#p9 { background-position: 10px 2em; }
+#p10 { background-position: 10% bottom; }
+#p11 { background-position: right 10px bottom 20%; }
+#p12 { background-position: right 10px top; }
+#p13 { background-position: left 10px bottom; }
+#p14 { background-position: right 1em center; }
+#p15 { background-position: center right 10px; }
+#p16 { background-position: bottom 5px left; }
+#p17 { background-position: left 10px; }
+#p18 { background-position: 10px top; }
+#p19 { background-position: top left 5px; }
+#p20 { background-position: center 10px; }
+#p21 { background-position: center left 10px; }
+#p22 { background-position: calc(50% - 10px) 1em; }
+#p23 { background-position: calc(10px); }
+#p24 { background-position: right calc(10px + 5%) top 0; }
+#p25 { background-position: right -10px bottom -5%; }
+#p26 { background-position: right 100% top 100%; }
+#p27 { background-position: right calc(10% + 10px) bottom calc(5px - 10%); }
+#p28 { background-position: top 5px left 10px; }
+#p29 { background-position: 1e30px 1e39px; }
+#p30 { background-position: right 0 bottom 0%; }
+#p31 { background-position: 10vw 10vh; }
+#p32 { background-position: 1px 2px; background-position: top 10px; }
+#p33 { background-position: 1px 2px; background-position: 10px left; }
+#p34 { background-position: 1px 2px; background-position: 1px 2px 3px; }
+#p35 { background-position: 1px 2px; background-position: left left; }
+#p36 { background-position: 1px 2px; background-position: left 10px 5px; }
+#p37 { background-position: 1px 2px; background-position: 5px left 10px; }
+#p38 { background-position: 1px 2px; background-position: left 10px right 5px; }
+#p39 { background-position: 1px 2px; background-position: center 10px left; }
+#p40 { background-position: 1px 2px; background-position: 1; }
+#p41 { background-position: 1px 2px; background-position: 10px auto; }
+#p42 { background-position: 1px 2px; background-position: center center center; }
+#p43 { background-position-x: left; }
+#p44 { background-position-x: right; }
+#p45 { background-position-x: center; }
+#p46 { background-position-x: right 10px; }
+#p47 { background-position-x: left 10px; }
+#p48 { background-position-x: right 10%; }
+#p49 { background-position-x: right calc(1px + 10%); }
+#p50 { background-position-x: 1em; }
+#p51 { background-position-y: top; }
+#p52 { background-position-y: bottom; }
+#p53 { background-position-y: center; }
+#p54 { background-position-y: bottom 1em; }
+#p55 { background-position-y: top -5%; }
+#p56 { background-position-y: calc(1px + 10%); }
+#p57 { background-position-x: 3px; background-position-x: top; }
+#p58 { background-position-x: 3px; background-position-x: 10% 20%; }
+#p59 { background-position-x: 3px; background-position-x: center 10px; }
+#p60 { background-position-y: 3px; background-position-y: left; }
+#p61 { background-position-y: 3px; background-position-y: 10px top; }
+#p62 { background-position: 1px 2px; background-position-x: 5px; }
+#p63 { background-position-y: 5px; background-position: left; }
+#p64 { background-position: inherit; }
+#p65 { background-position: 1px; background-position: unset; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+<p id="p45"></p>
+<p id="p46"></p>
+<p id="p47"></p>
+<p id="p48"></p>
+<p id="p49"></p>
+<p id="p50"></p>
+<p id="p51"></p>
+<p id="p52"></p>
+<p id="p53"></p>
+<p id="p54"></p>
+<p id="p55"></p>
+<p id="p56"></p>
+<p id="p57"></p>
+<p id="p58"></p>
+<p id="p59"></p>
+<p id="p60"></p>
+<p id="p61"></p>
+<p id="p62"></p>
+<p id="p63"></p>
+<p id="p64"></p>
+<p id="p65"></p>
+</body></html>

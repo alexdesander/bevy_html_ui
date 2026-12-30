@@ -1,0 +1,61 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgb(0, 1, 0)
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgb(0, 1, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgb(0, 1, 0)
+      "\n#x { color: rgb(1, 0, 0); }\n.y.y { color: rgb(2, 0, 0); }\ndiv.y { color: rgb(3, 0, 0); }\ndiv { color: rgb(4, 0, 0); }\n:where(#w) { color: rgb(5, 0, 0); }\ndiv div { color: rgb(6, 0, 0); }\n:is(#i, p) { color: rgb(7, 0, 0); }\n:not(#n) span { color: rgb(8, 0, 0); }\nspan { color: rgb(9, 0, 0); }\n* { background-color: rgb(0, 1, 0); }\nbody > * { background-color: rgb(0, 2, 0); }\n[data-k] { background-color: rgb(0, 3, 0); }\nsection [data-k=\"v\"] { background-color: rgb(0, 4, 0); }\n"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | background-color: rgb(0, 1, 0)
+    "\n"
+    div#x.y
+      | color: rgb(1, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "x"
+    "\n"
+    div.y.y2
+      | color: rgb(2, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "y"
+    "\n"
+    div#w
+      | color: rgb(4, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      div
+        | color: rgb(6, 0, 0)
+        | background-color: rgb(0, 1, 0)
+        "w"
+    "\n"
+    div#i
+      | color: rgb(7, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "i"
+    "\n"
+    p
+      | color: rgb(7, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      "p"
+    "\n"
+    section
+      | color: rgb(0, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      span [data-k="v"]
+        | color: rgb(8, 0, 0)
+        | background-color: rgb(0, 4, 0)
+        "span"
+    "\n"
+    section
+      | color: rgb(0, 0, 0)
+      | background-color: rgb(0, 2, 0)
+      span [data-k="u"]
+        | color: rgb(8, 0, 0)
+        | background-color: rgb(0, 3, 0)
+        "span"
+    "\n\n"

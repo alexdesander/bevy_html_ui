@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.f { display: flex; align-items: baseline; margin-bottom: 5px; }
+</style>
+</head><body>
+<div class="f"><span>a</span><img src="picture.png"><img src="wide.png"></div>
+<div class="f"><span style="font-size: 40px">a</span><img src="wide.png" style="padding: 5px; margin-bottom: 7px"><img src="picture.png" style="height: 30px"></div>
+<div>a<span style="display: inline-flex"><img src="picture.png">b</span>c</div>
+<div>a<span style="display: inline-block"><img src="picture.png"></span>c<span style="display: inline-block"><img src="picture.png" style="display: block"></span></div>
+<div>a<span style="display: inline-flex"><img src="wide.png"></span><span style="display: inline-flex; align-items: center; height: 40px"><img src="wide.png"></span></div>
+<div>a<span style="display: inline-block">b<img src="picture.png" style="display: block"></span><span style="display: inline-block; width: 50px"><img src="picture.png" style="display: block">b</span></div>
+</body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Animation events in Chromium's order: several elements and pseudo-elements starting together, one step crossing several iterations (one animationiteration), an animation that starts and ends within one step, a zero duration animation, and animationcancel when the name is removed mid run and when display: none hides an ancestor. -->
+<html><head>
+<style>
+@keyframes a { from { opacity: 0; } to { opacity: 1; } }
+@keyframes b { from { width: 0px; } to { width: 10px; } }
+body { margin: 0; }
+div { width: 10px; height: 5px; }
+#x { animation: a 100ms linear infinite; }
+#x::after { content: ""; display: block; animation: b 300ms linear 2; }
+#x::before { content: ""; display: block; animation: a 200ms linear 50ms; }
+#y { animation: b 1s linear 250ms, a 300ms linear 3; }
+#z { animation: a 0s linear; }
+#w { animation: b 10s linear; }
+#v > div { animation: a 10s linear; }
+.off { animation: none !important; }
+.hidden { display: none; }
+</style>
+</head><body>
+<div id="x"></div>
+<div id="y"></div>
+<div id="z"></div>
+<div id="w"></div>
+<div id="v"><div></div></div>
+</body></html>

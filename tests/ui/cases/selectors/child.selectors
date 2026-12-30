@@ -1,0 +1,7 @@
+div > span
+div > p > span
+body > div
+html > body > div > section > span
+p>span
+div > em
+body > span

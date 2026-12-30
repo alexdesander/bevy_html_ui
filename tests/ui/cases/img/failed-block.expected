@@ -1,0 +1,21 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 64
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { width: 200px; margin-bottom: 4px; }\nimg { display: block; border: 1px solid; }\n"
+    "\n"
+  body @ 0 0 800 60
+    "\n"
+    div @ 0 0 200 2
+      img [alt="" src="missing.png"] @ 0 0 200 2
+    "\n"
+    div @ 0 6 200 22
+      img [alt="" src="missing.png" style="height: 20px"] @ 0 6 200 22
+    "\n"
+    div @ 0 32 200 2
+      img [alt="" src="missing.png" style="width: 50px"] @ 0 32 52 2
+    "\n"
+    div @ 0 38 200 22
+      img [alt="" src="missing.png" style="width: 50px; height: 20px"] @ 0 38 52 22
+    "\n\n"

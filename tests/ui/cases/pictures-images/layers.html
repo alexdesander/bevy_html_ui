@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; position: relative }
+div { position: absolute; width: 44px; height: 44px; background-color: #ddd }
+#b0 { left: 4px; top: 4px; background: url(leaf.png) center no-repeat, linear-gradient(red, blue) }
+#b1 { left: 52px; top: 4px; background: linear-gradient(90deg, rgba(255,255,255,0.8), transparent), url(picture.png) 0 0 / cover }
+#b2 { left: 100px; top: 4px; background: url(tile.png) 0 0 no-repeat, url(wide.png) right bottom no-repeat, radial-gradient(yellow, green) }
+#b3 { left: 148px; top: 4px; background: url(leaf.png) space, #123 }
+#b4 { left: 4px; top: 52px; background: none, url(tile.png) 0 0 / 22px, url(wide.png) }
+#b5 { left: 52px; top: 52px; background: url(leaf.png) 0 0 / 22px round, url(checker.png) 0 0 / 22px; image-rendering: pixelated }
+#b6 { left: 100px; top: 52px; background: url(missing.png), url(tile.png), red }
+#b7 { left: 148px; top: 52px; background: url(leaf.png), url(leaf.png) 8px 8px, url(leaf.png) 4px 4px, #fff }
+</style>
+</head>
+<body>
+<div id="b0"></div>
+<div id="b1"></div>
+<div id="b2"></div>
+<div id="b3"></div>
+<div id="b4"></div>
+<div id="b5"></div>
+<div id="b6"></div>
+<div id="b7"></div>
+</body>
+</html>

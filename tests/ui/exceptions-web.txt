@@ -1,0 +1,9 @@
+# SwiftShader's bilinear filtering of enlarged and repeating images rounds
+# differently from RADV by at most one byte per channel. This moves a few
+# more pixels past the 8/255 comparison threshold on both web backends.
+picture pictures-images/enlarged-tiles.html 4.12/25 — SwiftShader filtering of enlarged tiles
+picture pictures-images/fractional.html 1.27/25 — SwiftShader filtering at fractional offsets
+picture pictures-images-1.5x/fractional.html 1.43/29 — SwiftShader filtering at fractional offsets
+picture pictures-images-1.5x/repeats.html 1.96/24 — SwiftShader filtering across tile edges
+picture pictures-images-2x/fractional.html 1.57/25 — SwiftShader filtering at fractional offsets
+picture pictures-images-2x/repeats.html 2.11/25 — SwiftShader filtering across tile edges

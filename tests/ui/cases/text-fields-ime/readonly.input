@@ -1,0 +1,4 @@
+focus #t
+compose test
+compose-cancel
+commit y

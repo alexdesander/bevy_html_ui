@@ -1,0 +1,6 @@
+:empty
+div:empty
+span:empty
+br:empty
+body > :empty
+:not(:empty)

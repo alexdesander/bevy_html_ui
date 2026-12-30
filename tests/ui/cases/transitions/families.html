@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Start values and midpoints per family of properties under transition: all 1s linear, started by a class on the body: colors (premultiplied, from transparent), lengths, a length radius to a percentage, numbers, an ease curve, integers, font-weight, transform lists matched and from none, shadows padded from none, an inset mismatch that does not transition, radii, and flex-basis from auto, which changes at once. -->
+<html><head>
+<style>
+html, body { width: 800px; }
+body { margin: 0; }
+div { width: 10px; height: 10px; transition: all 1s linear; }
+#a { color: rgb(0, 0, 0); background-color: rgba(255, 0, 0, 0); }
+.on #a { color: rgb(255, 255, 255); background-color: rgb(0, 0, 255); }
+#b { width: 10px; margin-left: 0px; border-top-right-radius: 0px; }
+.on #b { width: 50px; margin-left: 20px; border-top-right-radius: 10%; }
+#c { opacity: 1; z-index: 0; position: relative; font-weight: 400; }
+.on #c { opacity: 0.2; z-index: 5; font-weight: 700; }
+#d { transform: translateX(0px) rotate(0deg); }
+.on #d { transform: translateX(100px) rotate(90deg); }
+#e { transform: none; }
+.on #e { transform: scale(2); }
+#f { box-shadow: none; }
+.on #f { box-shadow: 2px 4px 6px rgb(255, 0, 0); }
+#g { box-shadow: 2px 2px 2px rgb(0, 0, 0); }
+.on #g { box-shadow: inset 4px 4px 4px rgb(0, 0, 0); }
+#h { border-top-left-radius: 0px; }
+.on #h { border-top-left-radius: 10px; }
+#i { flex-basis: auto; }
+.on #i { flex-basis: 100px; }
+#j { opacity: 1; transition: opacity 1s ease; }
+.on #j { opacity: 0; }
+</style>
+</head><body>
+<div id="a"></div><div id="b"></div><div id="c"></div><div id="d"></div><div id="e"></div><div id="f"></div><div id="g"></div><div id="h"></div><div id="i"></div><div id="j"></div>
+</body></html>

@@ -1,0 +1,7 @@
+.a p + p
+.a > p ~ p
+div span ~ p
+div.a span ~ p + p
+div ~ div > p:last-child
+.a ~ div p
+div + div + div span ~ p ~ p

@@ -1,0 +1,17 @@
+focus #t
+select #t 0 0
+key Home
+select #t 0 0
+key End
+select #t 2 2
+key Home
+select #t 2 2
+key End
+select #t 14 14
+key Home
+select #t 14 14
+key End
+select #t 19 19
+key Home
+select #t 19 19
+key End

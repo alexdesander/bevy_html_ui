@@ -1,0 +1,90 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | ::before display: inline
+  | ::before position: static
+  | ::before content: none
+  | ::after display: inline
+  | ::after position: static
+  | ::after content: none
+  head
+    | ::before display: inline
+    | ::before position: static
+    | ::before content: none
+    | ::after display: inline
+    | ::after position: static
+    | ::after content: none
+    "\n"
+    style
+      | ::before display: inline
+      | ::before position: static
+      | ::before content: none
+      | ::after display: inline
+      | ::after position: static
+      | ::after content: none
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\n.b::before { content: \"a\"; display: block } .i::before { content: \"a\" } .ib::before { content: \"a\"; display: inline-block } .fl { display: flex } .fl::before { content: \"a\" } .fl::after { content: \"a\"; display: inline-flex } .abs::before { content: \"a\"; position: absolute } .abs::after { content: \"b\"; position: fixed; display: inline-block } .n::before { content: \"a\"; display: none } .fx::after { content: \"\"; display: flex }\n"
+    "\n"
+  "\n"
+  body
+    | ::before display: inline
+    | ::before position: static
+    | ::before content: none
+    | ::after display: inline
+    | ::after position: static
+    | ::after content: none
+    "\n"
+    p.b
+      | ::before display: block
+      | ::before position: static
+      | ::before content: "a"
+      | ::after display: inline
+      | ::after position: static
+      | ::after content: none
+    "\n"
+    p.i
+      | ::before display: inline
+      | ::before position: static
+      | ::before content: "a"
+      | ::after display: inline
+      | ::after position: static
+      | ::after content: none
+    "\n"
+    p.ib
+      | ::before display: inline-block
+      | ::before position: static
+      | ::before content: "a"
+      | ::after display: inline
+      | ::after position: static
+      | ::after content: none
+    "\n"
+    p.fl
+      | ::before display: block
+      | ::before position: static
+      | ::before content: "a"
+      | ::after display: flex
+      | ::after position: static
+      | ::after content: "a"
+    "\n"
+    p.abs
+      | ::before display: block
+      | ::before position: absolute
+      | ::before content: "a"
+      | ::after display: block
+      | ::after position: fixed
+      | ::after content: "b"
+    "\n"
+    p.n
+      | ::before display: none
+      | ::before position: static
+      | ::before content: "a"
+      | ::after display: inline
+      | ::after position: static
+      | ::after content: none
+    "\n"
+    p.fx
+      | ::before display: inline
+      | ::before position: static
+      | ::before content: none
+      | ::after display: flex
+      | ::after position: static
+      | ::after content: ""
+    "\n\n\n"

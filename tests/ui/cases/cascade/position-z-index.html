@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+.r { position: relative; z-index: 2; }
+.a { position: absolute; z-index: -1; }
+.f { position: fixed; z-index: auto; }
+.s { position: static; z-index: 5; top: 10px; left: 2em; font-size: 10px; }
+.i { z-index: inherit; }
+</style>
+</head><body>
+<div class="r">r <div class="i">inherit</div></div>
+<div class="a">a</div>
+<div class="f">f</div>
+<div class="s">s</div>
+</body></html>

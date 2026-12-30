@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { position: relative; width: 100px; height: 50px; margin: 10px } .a::before { content: ""; position: absolute; inset: 0; } .a::after { content: "x"; position: absolute; right: -10px; bottom: -5px } p { margin: 0 } .s::before { content: "st"; position: absolute }
+</style>
+</head>
+<body>
+<div class="a">t</div>
+<p class="s">static</p>
+<p>a <span class="s">b</span></p>
+</body>
+</html>

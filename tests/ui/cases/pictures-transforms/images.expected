@@ -1,0 +1,19 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\nimg { position: absolute; }\n#a { left: 20px; top: 20px; width: 64px; height: 48px; background: url(picture.png) 0 0 / 100% 100%; transform: rotate(20deg); }\n#b { left: 115px; top: 20px; width: 60px; height: 50px; transform: rotate(-15deg); border: 2px solid #000; }\n#c { left: 20px; top: 110px; width: 60px; height: 60px; background: url(tile.png); transform: rotate(30deg); }\n#d { left: 110px; top: 110px; width: 160px; height: 120px; transform: scale(0.4); transform-origin: 0 0; }\n#e { left: 115px; top: 165px; width: 60px; height: 25px; background: url(picture.png) 5px 5px / 30px 15px no-repeat #ddd; transform: rotate(5deg); }\n"
+    "\n"
+  body
+    "\n"
+    div#a
+    "\n"
+    img#b [alt="" src="picture.png"]
+    "\n"
+    div#c
+    "\n"
+    img#d [alt="" src="picture.png"]
+    "\n"
+    div#e
+    "\n\n"

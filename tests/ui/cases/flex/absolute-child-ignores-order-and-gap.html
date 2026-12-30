@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; position: relative; gap: 10px; justify-content: flex-end; width: 200px; height: 50px; }
+#f > div { width: 20px; height: 20px; }
+#x { order: 2; }
+#y { order: -1; }
+#abs { position: absolute; order: -5; }
+</style>
+</head><body>
+<div id="f"><div id="x"></div><div id="abs"></div><div id="y"></div></div>
+</body></html>

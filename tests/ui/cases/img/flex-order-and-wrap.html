@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.f { display: flex; flex-wrap: wrap; width: 100px; gap: 5px; margin-bottom: 5px; position: relative; }
+</style>
+</head><body>
+<div class="f"><img src="picture.png"><img src="picture.png" style="order: -1; width: 50px"><img src="wide.png"></div>
+<div class="f"><img src="picture.png" style="max-width: 100%; flex: 1 1 60px"><img src="wide.png" style="flex: 1 1 60px"></div>
+<div class="f" style="height: 120px"><img src="picture.png"><img src="picture.png" style="align-self: flex-start"><img src="wide.png"></div>
+<div class="f">a<img src="wide.png">b<img src="leaf.png" style="position: absolute">c</div>
+<div class="f" style="flex-direction: column; height: 100px; width: 200px"><img src="picture.png"><img src="picture.png"><img src="wide.png"></div>
+</body></html>

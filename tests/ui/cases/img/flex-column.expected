@@ -1,0 +1,58 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 1307.65625
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; flex-direction: column; width: 100px; margin-bottom: 5px; }\n"
+    "\n"
+  body @ 0 0 400 1307.65625
+    "\n"
+    div.f @ 0 0 100 108.328125
+      img [src="picture.png"] @ 0 0 100 75
+      img [src="wide.png"] @ 0 75 100 33.328125
+    "\n"
+    div.f [style="align-items: flex-start"] @ 0 113.328125 100 56
+      img [src="picture.png"] @ 0 113.328125 64 48
+      img [src="wide.png"] @ 0 161.328125 24 8
+    "\n"
+    div.f [style="align-items: center"] @ 0 174.328125 100 57.5
+      img [src="picture.png" style="width: 50%"] @ 25 174.328125 50 37.5
+      img [src="wide.png" style="height: 20px"] @ 20 211.828125 60 20
+    "\n"
+    div.f [style="height: 60px"] @ 0 236.828125 100 60
+      img [src="picture.png"] @ 0 236.828125 100 75
+      img [src="wide.png"] @ 0 311.828125 100 33.328125
+    "\n"
+    div.f [style="height: 60px"] @ 0 301.828125 100 60
+      img [src="picture.png" style="min-height: 0"] @ 0 301.828125 100 26.671875
+      img [src="wide.png" style="flex-shrink: 0"] @ 0 328.5 100 33.328125
+    "\n"
+    div.f [style="height: 60px; align-items: flex-start"] @ 0 366.828125 100 60
+      img [src="picture.png"] @ 0 366.828125 64 48
+      img [src="picture.png" style="min-height: 0"] @ 0 414.828125 16 12
+    "\n"
+    div.f [style="height: 200px; align-items: flex-start"] @ 0 431.828125 100 200
+      img [src="picture.png" style="flex: 1"] @ 0 431.828125 128 96
+      img [src="wide.png" style="flex-grow: 1"] @ 0 527.828125 312 104
+    "\n"
+    div.f [style="height: 200px"] @ 0 636.828125 100 200
+      img [src="picture.png" style="flex: 1"] @ 0 636.828125 100 100
+      img [src="wide.png" style="flex: 1; min-height: 0"] @ 0 736.828125 100 100
+    "\n"
+    div.f @ 0 841.828125 100 141
+      img [src="picture.png" style="padding: 5px 3px; border: 1px solid"] @ 0 841.828125 100 81
+      img [src="picture.png" style="margin: 0 10px"] @ 10 922.828125 80 60
+    "\n"
+    div.f @ 0 987.828125 100 117.5
+      img [src="picture.png" style="max-width: 50px"] @ 0 987.828125 50 37.5
+      img [src="picture.png" style="max-height: 20px"] @ 0 1025.328125 100 20
+      img [src="wide.png" style="min-height: 60px"] @ 0 1045.328125 100 60
+    "\n"
+    div.f @ 0 1110.328125 100 123
+      img [src="picture.png" style="height: 50%"] @ 0 1110.328125 100 75
+      img [src="picture.png" style="margin: 0 auto"] @ 18 1185.328125 64 48
+    "\n"
+    div [style="display: inline-flex; flex-direction: column"] @ 0 1238.328125 64 69.328125
+      img [src="picture.png"] @ 0 1238.328125 64 48
+      img [src="wide.png"] @ 0 1286.328125 64 21.328125
+    "\n\n"

@@ -1,0 +1,25 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 66
+  head
+    "\n"
+    style
+      "\nheader, nav, main, aside, footer { height: 10px; }\nsection { padding: 5px; }\narticle { margin: 3px; height: 7px; }\n"
+    "\n"
+  body @ 8 8 784 50
+    "\n"
+    header#h @ 8 8 784 10
+    "\n"
+    nav#n @ 8 18 784 10
+    "\n"
+    main#m @ 8 28 784 10
+      "\n  "
+      section#s @ 8 28 784 23
+        "\n    "
+        article#a @ 16 36 768 7
+        "\n  "
+      "\n"
+    "\n"
+    aside#as @ 8 38 784 10
+    "\n"
+    footer#f @ 8 48 784 10
+    "\n\n"

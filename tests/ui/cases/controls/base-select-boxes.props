@@ -1,0 +1,23 @@
+appearance
+display
+box-sizing
+font-size
+font-family
+color
+background-color
+border-top-color
+border-top-style
+border-top-width
+border-top-left-radius
+padding-top
+padding-right
+padding-bottom
+padding-left
+column-gap
+row-gap
+align-items
+white-space
+cursor
+::picker-icon display
+::picker-icon width
+::picker-icon color

@@ -1,0 +1,92 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | ::before content: none
+  | ::before color: rgb(0, 0, 0)
+  | ::before background-color: rgba(0, 0, 0, 0)
+  | ::before background-image: none
+  | ::before border-top-width: 0px
+  | ::before white-space: normal
+  | ::before text-decoration-line: none
+  | ::before z-index: auto
+  | ::after content: none
+  | ::after color: rgb(0, 0, 0)
+  | ::after background-color: rgba(0, 0, 0, 0)
+  | ::after background-image: none
+  | ::after border-top-width: 0px
+  | ::after white-space: normal
+  | ::after text-decoration-line: none
+  | ::after z-index: auto
+  head
+    | ::before content: none
+    | ::before color: rgb(0, 0, 0)
+    | ::before background-color: rgba(0, 0, 0, 0)
+    | ::before background-image: none
+    | ::before border-top-width: 0px
+    | ::before white-space: normal
+    | ::before text-decoration-line: none
+    | ::before z-index: auto
+    | ::after content: none
+    | ::after color: rgb(0, 0, 0)
+    | ::after background-color: rgba(0, 0, 0, 0)
+    | ::after background-image: none
+    | ::after border-top-width: 0px
+    | ::after white-space: normal
+    | ::after text-decoration-line: none
+    | ::after z-index: auto
+    "\n"
+    style
+      | ::before content: none
+      | ::before color: rgb(0, 0, 0)
+      | ::before background-color: rgba(0, 0, 0, 0)
+      | ::before background-image: none
+      | ::before border-top-width: 0px
+      | ::before white-space: normal
+      | ::before text-decoration-line: none
+      | ::before z-index: auto
+      | ::after content: none
+      | ::after color: rgb(0, 0, 0)
+      | ::after background-color: rgba(0, 0, 0, 0)
+      | ::after background-image: none
+      | ::after border-top-width: 0px
+      | ::after white-space: normal
+      | ::after text-decoration-line: none
+      | ::after z-index: auto
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np::before { content: \"x\"; background: red; opacity: 1; border: 2px solid blue; white-space: pre; text-decoration: underline; z-index: 3; background-image: linear-gradient(red, blue) } p::after { content: \"y\" !important; color: red !important } #a::after { content: \"z\"; color: blue }\n"
+    "\n"
+  "\n"
+  body
+    | ::before content: none
+    | ::before color: rgb(0, 0, 0)
+    | ::before background-color: rgba(0, 0, 0, 0)
+    | ::before background-image: none
+    | ::before border-top-width: 0px
+    | ::before white-space: normal
+    | ::before text-decoration-line: none
+    | ::before z-index: auto
+    | ::after content: none
+    | ::after color: rgb(0, 0, 0)
+    | ::after background-color: rgba(0, 0, 0, 0)
+    | ::after background-image: none
+    | ::after border-top-width: 0px
+    | ::after white-space: normal
+    | ::after text-decoration-line: none
+    | ::after z-index: auto
+    "\n"
+    p#a
+      | ::before content: "x"
+      | ::before color: rgb(0, 0, 0)
+      | ::before background-color: rgb(255, 0, 0)
+      | ::before background-image: linear-gradient(rgb(255, 0, 0), rgb(0, 0, 255))
+      | ::before border-top-width: 2px
+      | ::before white-space: pre
+      | ::before text-decoration-line: underline
+      | ::before z-index: 3
+      | ::after content: "y"
+      | ::after color: rgb(255, 0, 0)
+      | ::after background-color: rgba(0, 0, 0, 0)
+      | ::after background-image: none
+      | ::after border-top-width: 0px
+      | ::after white-space: normal
+      | ::after text-decoration-line: none
+      | ::after z-index: auto
+    "\n\n\n"

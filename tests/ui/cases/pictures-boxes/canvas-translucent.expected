@@ -1,0 +1,10 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 8
+  head
+    "\n"
+    style
+      "\nhtml { background: rgb(0 64 128 / 40%); }\ndiv { position: absolute; left: 50px; top: 50px; width: 100px; height: 100px; background: rgb(255 128 0 / 50%); }\n"
+    "\n"
+  body @ 8 8 784 0
+    div @ 50 50 100 100
+    "\n"

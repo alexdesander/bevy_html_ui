@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- Boxes at fractions of a pixel inside moved, scaled and turned ones at fractions. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.o { width: 50px; height: 50px; background: #ddd; }
+.i { left: 10.3px; top: 5.6px; width: 20.4px; height: 15.5px; background: #363; border: 1px solid #000; }
+.i + .i { left: 12.5px; top: 30.5px; width: 10.5px; height: 10.5px; background: #636; }
+#a { left: 5.4px; top: 5.6px; transform: translate(3px, 2px); }
+#b { left: 70.4px; top: 5.6px; transform: translate(3.5px, 2.25px); }
+#c { left: 135.4px; top: 10.6px; transform: scale(1.1); }
+#d { left: 5.4px; top: 75.6px; transform: scale(2); transform-origin: 0 0; width: 30px; height: 25px; }
+#e { left: 80.7px; top: 75.6px; transform: rotate(90deg); }
+#f { left: 140.5px; top: 75.5px; transform: rotate(10deg); }
+#g { left: 80.3px; top: 140.3px; transform: scale(0.75) translate(0.5px, 0.5px); }
+#h { left: 140.3px; top: 140.7px; transform: scale(1); }
+</style>
+</head><body>
+<div class="o" id="a"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="b"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="c"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="d"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="e"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="f"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="g"><div class="i"></div><div class="i"></div></div>
+<div class="o" id="h"><div class="i"></div><div class="i"></div></div>
+</body></html>

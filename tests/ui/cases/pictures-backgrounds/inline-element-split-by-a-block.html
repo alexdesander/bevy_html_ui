@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- The image of an inline element goes on past a block that splits it. -->
+<html><head>
+<style>
+body { margin: 0; }
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { font: 10px/20px Ahem; color: transparent; }
+#a { position: absolute; left: 10px; top: 10px; width: 150px; }
+span { background: linear-gradient(90deg, #f00, #00f); }
+p { margin: 0; height: 10px; width: 40px; background: #0a0; }
+</style>
+</head><body>
+<div id="a">xx<span>xxxxxxx<p></p>xxxxxxxxxx</span></div>
+</body></html>

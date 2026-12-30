@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 0 0 4px } .a::before { content: "x"; display: none } .b::before { content: none; display: block; height: 9px } .c::before { content: normal; display: block; height: 9px } .d::before { display: block; height: 9px } .e { display: none } .e::before { content: "x"; display: block } .f::before { content: "x" } .f.off::before { content: none }
+</style>
+</head>
+<body>
+<p class="a">a</p>
+<p class="b">b</p>
+<p class="c">c</p>
+<p class="d">d</p>
+<p class="e">e</p>
+<p class="f">f</p>
+<p class="f off">f</p>
+</body>
+</html>

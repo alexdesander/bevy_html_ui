@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p::before { content: "x"; background: red; opacity: 1; border: 2px solid blue; white-space: pre; text-decoration: underline; z-index: 3; background-image: linear-gradient(red, blue) } p::after { content: "y" !important; color: red !important } #a::after { content: "z"; color: blue }
+</style>
+</head>
+<body>
+<p id="a"></p>
+</body>
+</html>

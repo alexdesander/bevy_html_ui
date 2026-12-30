@@ -1,0 +1,19 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 76
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { font: 20px Ahem; }\ni { display: inline-block; } .a { min-width: 100px; } .b { max-width: 50px; } .c { min-width: 30px; max-width: 60px; padding: 0 5px; }\n"
+    "\n"
+  body @ 8 8 784 60
+    "\n"
+    div @ 8 8 784 60
+      i.a @ 8 48 100 20
+        "aa" @ 8 48 40 20
+      " " @ 108 48 20 20
+      i.b @ 128 8 50 60
+        "bbb cc dddd" @ 128 8 60 20; 128 28 40 20; 128 48 80 20
+      " " @ 178 48 20 20
+      i.c @ 198 8 70 60
+        "e ff ggg" @ 203 8 20 20; 203 28 40 20; 203 48 60 20
+    "\n\n"

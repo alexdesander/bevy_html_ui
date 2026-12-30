@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Background positions and sizes layer by layer when the counts match, discrete when they do not, and sizes from auto (discrete), with border radii, over a 1s linear animation with fill forwards. -->
+<html><head>
+<style>
+@keyframes layers { from { background-position: 0px 0px, 10% 20%; background-size: 10px 20px, 50% 50%; } to { background-position: 40px 20px, 50% 60%; background-size: 30px 40px, 100% 10%; } }
+@keyframes counts { from { background-position: 0px 0px; background-size: 10px 10px; } to { background-position: 40px 20px, 10px 10px; background-size: 30px 30px, 5px 5px; } }
+@keyframes auto { from { background-size: auto; } to { background-size: 20px 20px; } }
+@keyframes radii { from { border-radius: 0px; } to { border-radius: 10px 20% 30px 40px / 5px 10px 15px 20%; } }
+body { margin: 0; }
+div { width: 40px; height: 20px; background-image: linear-gradient(red, blue), linear-gradient(lime, black); animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }
+#a { animation-name: layers; }
+#b { animation-name: counts; background-image: linear-gradient(red, blue); }
+#c { animation-name: auto; }
+#d { animation-name: radii; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+</body></html>

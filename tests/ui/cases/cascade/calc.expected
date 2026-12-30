@@ -1,0 +1,87 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | padding-left: 0px
+  | font-size: 16px
+  | flex-basis: auto
+  | margin-left: 0px
+  | line-height: normal
+  | border-top-left-radius: 0px
+  head
+    | padding-left: 0px
+    | font-size: 16px
+    | flex-basis: auto
+    | margin-left: 0px
+    | line-height: normal
+    | border-top-left-radius: 0px
+    "\n"
+    style
+      | padding-left: 0px
+      | font-size: 16px
+      | flex-basis: auto
+      | margin-left: 0px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "\nbody { font-size: 10px; }\n.a { padding-left: calc(1em + 2px); font-size: calc(1em + 2px); }\n.b { flex-basis: calc(50% + 10px); }\n.c { flex-basis: calc(50% + 1em - 10px); }\n.d { flex-basis: calc(10px * 3); padding-left: calc(20px - 1em * 3); margin-left: calc(20px - 1em * 3); }\n.e { line-height: calc(1em + 4px); border-top-left-radius: calc(10% + 2px); }\n.f { flex-basis: calc(100% - 2em); }\n"
+    "\n"
+  body
+    | padding-left: 0px
+    | font-size: 10px
+    | flex-basis: auto
+    | margin-left: 8px
+    | line-height: normal
+    | border-top-left-radius: 0px
+    "\n"
+    div.a
+      | padding-left: 14px
+      | font-size: 12px
+      | flex-basis: auto
+      | margin-left: 0px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "a"
+    "\n"
+    div.b
+      | padding-left: 0px
+      | font-size: 10px
+      | flex-basis: calc(50% + 10px)
+      | margin-left: 0px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "b"
+    "\n"
+    div.c
+      | padding-left: 0px
+      | font-size: 10px
+      | flex-basis: 50%
+      | margin-left: 0px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "c"
+    "\n"
+    div.d
+      | padding-left: 0px
+      | font-size: 10px
+      | flex-basis: 30px
+      | margin-left: -10px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "d"
+    "\n"
+    div.e
+      | padding-left: 0px
+      | font-size: 10px
+      | flex-basis: auto
+      | margin-left: 0px
+      | line-height: 14px
+      | border-top-left-radius: calc(10% + 2px)
+      "e"
+    "\n"
+    div.f
+      | padding-left: 0px
+      | font-size: 10px
+      | flex-basis: calc(100% - 20px)
+      | margin-left: 0px
+      | line-height: normal
+      | border-top-left-radius: 0px
+      "f"
+    "\n\n"

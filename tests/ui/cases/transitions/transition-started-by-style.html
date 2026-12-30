@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Transitions started by inline style steps, a discrete property with transition-behavior allow-discrete, and an animation paused and resumed through animation-play-state: values after waits, and the events. -->
+<html><head>
+<style>
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+body { margin: 0; }
+div { width: 10px; height: 10px; }
+#a { background-color: rgb(0, 0, 0); transition: background-color 500ms linear; }
+#b { visibility: visible; transition: visibility 400ms linear allow-discrete; }
+#c { animation: fade 1s linear; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+</body></html>

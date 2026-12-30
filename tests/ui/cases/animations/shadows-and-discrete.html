@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Shadow lists padded with transparent shadows, an inset mismatch flipping halfway, visibility visible over the whole run from hidden, and discrete properties (text-align, position, display from a keyframe) flipping halfway, over a 1s linear animation with fill forwards. -->
+<html><head>
+<style>
+@keyframes pad { from { box-shadow: 2px 2px 4px rgb(255, 0, 0); } to { box-shadow: 10px 0px 0px rgb(0, 0, 255), 0px 6px 2px 1px rgba(0, 0, 0, 0.5); } }
+@keyframes inset { from { box-shadow: 2px 2px 4px rgb(255, 0, 0); } to { box-shadow: inset 10px 0px 0px rgb(0, 0, 255); } }
+@keyframes show { from { visibility: hidden; } to { visibility: visible; } }
+@keyframes hide { from { visibility: visible; } to { visibility: collapse; } }
+@keyframes flip { from { text-align: left; position: static; } to { text-align: right; position: relative; } }
+@keyframes gone { from { display: block; } to { display: none; } }
+body { margin: 0; }
+div { width: 20px; height: 20px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }
+#a { animation-name: pad; }
+#b { animation-name: inset; }
+#c { animation-name: show; }
+#d { animation-name: hide; }
+#e { animation-name: flip; }
+#f { animation-name: gone; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+</body></html>

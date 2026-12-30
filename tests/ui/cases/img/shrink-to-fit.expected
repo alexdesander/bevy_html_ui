@@ -1,0 +1,71 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 695.625
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.c { display: inline-block; vertical-align: top; border: 1px solid; margin: 0 5px 5px 0; }\nimg { vertical-align: top; }\n.b { display: block; }\n.abs { position: absolute; border: 1px solid; }\n"
+    "\n"
+  body @ 0 0 400 695.625
+    "\n"
+    div @ 0 0 400 55
+      div.c @ 0 0 66 50
+        img [src="picture.png"] @ 1 1 64 48
+      div.c @ 71 0 66 50
+        img.b [src="picture.png"] @ 72 1 64 48
+    "\n"
+    div @ 0 55 400 95
+      div.c @ 0 55 66 50
+        img [src="picture.png" style="width: 100%"] @ 1 56 64 48
+      div.c @ 71 55 66 26
+        img.b [src="picture.png" style="width: 50%"] @ 72 56 32 24
+      div.c @ 142 55 66 90
+        "aa" @ 143 56 40 20
+        img.b [src="picture.png" style="width: 100%"] @ 143 76 64 48
+        "b" @ 143 124 20 20
+    "\n"
+    div @ 0 150 400 55
+      div.c @ 0 150 66 50
+        img [src="picture.png" style="max-width: 100%"] @ 1 151 64 48
+      div.c @ 71 150 66 26
+        img.b [src="picture.png" style="max-width: 50%"] @ 72 151 32 24
+    "\n"
+    div @ 0 205 400 55
+      div.c @ 0 205 34 26
+        img.b [src="picture.png" style="height: 24px"] @ 1 206 32 24
+      div.c @ 39 205 34 26
+        img.b [src="picture.png" style="max-height: 24px"] @ 40 206 32 24
+      div.c @ 78 205 66 50
+        img.b [src="picture.png" style="height: 50%"] @ 79 206 64 48
+    "\n"
+    div [style="width: 50px"] @ 0 260 50 173.5
+      div.c @ 0 260 45 34.25
+        img [src="picture.png" style="width: 100%"] @ 1 261 43 32.25
+      div.c @ 0 299.25 45 34.25
+        img.b [src="picture.png" style="max-width: 100%"] @ 1 300.25 43 32.25
+      div.c @ 0 338.5 66 90
+        "a" @ 1 339.5 20 20
+        img [src="picture.png"] @ 1 359.5 64 48
+        "a" @ 1 407.5 20 20
+    "\n"
+    div [style="width: 30px"] @ 0 433.5 30 105.125
+      div.c @ 0 433.5 66 50
+        img.b [src="picture.png"] @ 1 434.5 64 48
+      div.c @ 0 488.5 25 18.125
+        img.b [src="picture.png" style="width: calc(50% + 10px)"] @ 1 489.5 21.5 16.125
+      div.c @ 0 511.625 25 22
+        img [src="picture.png" style="max-width: 100%; min-width: 20px"] @ 1 512.625 23 17.25
+    "\n"
+    div [style="position: relative; height: 120px"] @ 0 538.625 400 120
+      div.abs @ 0 538.625 66 50
+        img [src="picture.png" style="width: 100%"] @ 1 539.625 64 48
+      div.abs [style="left: 100px"] @ 100 538.625 66 62.78125
+        img.b [src="picture.png" style="padding: 10%"] @ 101 539.625 76.78125 60.78125
+      div.abs [style="left: 200px; height: 100px"] @ 200 538.625 135.328125 102
+        img.b [src="picture.png" style="height: 100%"] @ 201 539.625 133.328125 100
+    "\n"
+    div @ 0 658.625 400 37
+      div.c [style="max-width: 40px"] @ 0 658.625 42 32
+        img [src="picture.png" style="max-width: 100%"] @ 1 659.625 40 30
+      div.c [style="width: 40px"] @ 47 658.625 42 32
+        img [src="picture.png" style="width: 100%; height: auto"] @ 48 659.625 40 30
+    "\n\n"

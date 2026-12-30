@@ -1,0 +1,340 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 30
+  | color: rgb(0, 0, 0)
+  | font-size: 16px
+  head
+    | color: rgb(0, 0, 0)
+    | font-size: 16px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | font-size: 16px
+      "\n@keyframes tint { to { color: rgb(200, 200, 200); } }\n@keyframes grow { to { font-size: 20px; } }\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; font-size: 10px; }\n#p { color: rgb(0, 0, 0); transition: color 1s linear; }\n#p.on { color: rgb(200, 200, 200); }\n#h { transition: color 500ms linear; }\n#q { color: rgb(0, 0, 0); }\n#q.on { animation: tint 1s linear; }\n#g { transition: all 500ms linear; }\n#k { color: rgb(0, 0, 0); transition: color 1s linear; }\n#k.on { color: rgb(200, 200, 200); }\n#j { transition: color 500ms linear; animation: grow 4s linear; }\n"
+    "\n"
+  body @ 0 0 800 30
+    | color: rgb(0, 0, 0)
+    | font-size: 16px
+    "\n"
+    div#p @ 0 0 10 10
+      | color: rgb(0, 0, 0)
+      | font-size: 10px
+      div#n @ 0 0 10 10
+        | color: rgb(0, 0, 0)
+        | font-size: 10px
+        div#h @ 0 0 10 10
+          | color: rgb(0, 0, 0)
+          | font-size: 10px
+    div#q @ 0 10 10 10
+      | color: rgb(0, 0, 0)
+      | font-size: 10px
+      div#m @ 0 10 10 10
+        | color: rgb(0, 0, 0)
+        | font-size: 10px
+        div#g @ 0 10 10 10
+          | color: rgb(0, 0, 0)
+          | font-size: 10px
+    div#k @ 0 20 10 10
+      | color: rgb(0, 0, 0)
+      | font-size: 10px
+      div#j @ 0 20 10 10
+        | color: rgb(0, 0, 0)
+        | font-size: 10px
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/3/0 grow 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(0, 0, 0)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(0, 0, 0)
+  | 0/1/3/0 font-size: 10px
+- class #p +on
+  event transitionrun 0/1/1 color 0
+  event transitionstart 0/1/1 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(0, 0, 0)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(0, 0, 0)
+  | 0/1/3/0 font-size: 10px
+- class #q +on
+  event animationstart 0/1/2 tint 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(0, 0, 0)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(0, 0, 0)
+  | 0/1/3/0 font-size: 10px
+- class #k +on
+  event transitionrun 0/1/3 color 0
+  event transitionstart 0/1/3 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(0, 0, 0)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(0, 0, 0)
+  | 0/1/3/0 font-size: 10px
+- wait 250
+  event transitionrun 0/1/1/0/0 color 0
+  event transitionstart 0/1/1/0/0 color 0
+  event transitionrun 0/1/3/0 color 0
+  event transitionstart 0/1/3/0 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(50, 50, 50)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(50, 50, 50)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(0, 0, 0)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(50, 50, 50)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(50, 50, 50)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(50, 50, 50)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(50, 50, 50)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(0, 0, 0)
+  | 0/1/3/0 font-size: 10.625px
+- wait 250
+  event transitionrun 0/1/2/0/0 color 0
+  event transitionstart 0/1/2/0/0 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(100, 100, 100)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(100, 100, 100)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(100, 100, 100)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(100, 100, 100)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(100, 100, 100)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(50, 50, 50)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(100, 100, 100)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(100, 100, 100)
+  | 0/1/3/0 font-size: 11.25px
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(120, 120, 120)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(120, 120, 120)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(140, 140, 140)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(120, 120, 120)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(120, 120, 120)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(40, 40, 40)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(120, 120, 120)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(140, 140, 140)
+  | 0/1/3/0 font-size: 11.5px
+- wait 400
+  event transitionend 0/1/1 color 1
+  event transitionend 0/1/1/0/0 color 0.5
+  event transitionend 0/1/2/0/0 color 0.5
+  event transitionend 0/1/3 color 1
+  event transitionend 0/1/3/0 color 0.5
+  event animationend 0/1/2 tint 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(200, 200, 200)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(200, 200, 200)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(200, 200, 200)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(200, 200, 200)
+  | 0/1/3/0 font-size: 12.5px
+- wait 1000
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0 font-size: 16px
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0 font-size: 16px
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/0/1 font-size: 16px
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1 font-size: 16px
+  | 0/1/1 color: rgb(200, 200, 200)
+  | 0/1/1 font-size: 10px
+  | 0/1/1/0 color: rgb(200, 200, 200)
+  | 0/1/1/0 font-size: 10px
+  | 0/1/1/0/0 color: rgb(200, 200, 200)
+  | 0/1/1/0/0 font-size: 10px
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2 font-size: 10px
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/2/0 font-size: 10px
+  | 0/1/2/0/0 color: rgb(0, 0, 0)
+  | 0/1/2/0/0 font-size: 10px
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3 font-size: 10px
+  | 0/1/3/0 color: rgb(200, 200, 200)
+  | 0/1/3/0 font-size: 15px

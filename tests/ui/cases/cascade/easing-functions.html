@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- Every easing function as `getComputedStyle` writes it; invalid ones are dropped. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { transition-timing-function: steps(7); transition-timing-function: linear; }
+#p1 { transition-timing-function: steps(7); transition-timing-function: ease; }
+#p2 { transition-timing-function: steps(7); transition-timing-function: ease-in; }
+#p3 { transition-timing-function: steps(7); transition-timing-function: ease-out; }
+#p4 { transition-timing-function: steps(7); transition-timing-function: ease-in-out; }
+#p5 { transition-timing-function: steps(7); transition-timing-function: EASE-IN; }
+#p6 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1); }
+#p7 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0, 0, 1, 1); }
+#p8 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.42, 0, 1, 1); }
+#p9 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.1, -0.5, 0.9, 1.5); }
+#p10 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(.1, 2, .3, -3); }
+#p11 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(1.1, 0, 1, 1); }
+#p12 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(-0.1, 0, 1, 1); }
+#p13 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0, 0, 1); }
+#p14 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0 0 1 1); }
+#p15 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(1, 1, 0, 0); }
+#p16 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.5, 1e40, 0.5, 0); }
+#p17 { transition-timing-function: steps(7); transition-timing-function: steps(1); }
+#p18 { transition-timing-function: steps(7); transition-timing-function: steps(4); }
+#p19 { transition-timing-function: steps(7); transition-timing-function: steps(4, end); }
+#p20 { transition-timing-function: steps(7); transition-timing-function: steps(4, start); }
+#p21 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-end); }
+#p22 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-start); }
+#p23 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-none); }
+#p24 { transition-timing-function: steps(7); transition-timing-function: steps(4, jump-both); }
+#p25 { transition-timing-function: steps(7); transition-timing-function: steps(1, jump-none); }
+#p26 { transition-timing-function: steps(7); transition-timing-function: steps(2, jump-none); }
+#p27 { transition-timing-function: steps(7); transition-timing-function: steps(0); }
+#p28 { transition-timing-function: steps(7); transition-timing-function: steps(-1); }
+#p29 { transition-timing-function: steps(7); transition-timing-function: steps(1.5); }
+#p30 { transition-timing-function: steps(7); transition-timing-function: steps(3, middle); }
+#p31 { transition-timing-function: steps(7); transition-timing-function: steps(start, 3); }
+#p32 { transition-timing-function: steps(7); transition-timing-function: steps(); }
+#p33 { transition-timing-function: steps(7); transition-timing-function: step-start; }
+#p34 { transition-timing-function: steps(7); transition-timing-function: step-end; }
+#p35 { transition-timing-function: steps(7); transition-timing-function: steps(1, start); }
+#p36 { transition-timing-function: steps(7); transition-timing-function: steps(1, end); }
+#p37 { transition-timing-function: steps(7); transition-timing-function: linear(); }
+#p38 { transition-timing-function: steps(7); transition-timing-function: linear(0); }
+#p39 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1); }
+#p40 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.5, 1); }
+#p41 { transition-timing-function: steps(7); transition-timing-function: linear(0 0%, 1 100%); }
+#p42 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.25 75%, 1); }
+#p43 { transition-timing-function: steps(7); transition-timing-function: linear(0 0% 50%, 1); }
+#p44 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1 50% 100%); }
+#p45 { transition-timing-function: steps(7); transition-timing-function: linear(0, 2, -1, 1); }
+#p46 { transition-timing-function: steps(7); transition-timing-function: linear(0 20%, 0.5 10%, 1); }
+#p47 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.5 25% 75%, 1 100%); }
+#p48 { transition-timing-function: steps(7); transition-timing-function: linear(0, 1 120%); }
+#p49 { transition-timing-function: steps(7); transition-timing-function: linear(0 -10%, 1); }
+#p50 { transition-timing-function: steps(7); transition-timing-function: linear(0 %, 1); }
+#p51 { transition-timing-function: steps(7); transition-timing-function: linear(0 1px, 1); }
+#p52 { transition-timing-function: steps(7); transition-timing-function: linear(0, , 1); }
+#p53 { transition-timing-function: steps(7); transition-timing-function: linear(1, 0); }
+#p54 { transition-timing-function: steps(7); transition-timing-function: linear(0.5); }
+#p55 { transition-timing-function: steps(7); transition-timing-function: linear(0, 0.2, 0.4, 0.6, 0.8, 1); }
+#p56 { transition-timing-function: steps(7); transition-timing-function: ease, linear; }
+#p57 { transition-timing-function: steps(7); transition-timing-function: ease-in, steps(2), cubic-bezier(0, 0, 1, 1); }
+#p58 { transition-timing-function: steps(7); transition-timing-function: bounce; }
+#p59 { transition-timing-function: steps(7); transition-timing-function: ease ease; }
+#p60 { transition-timing-function: steps(7); transition-timing-function: steps(3, jump-none), step-end; }
+#p61 { transition-timing-function: steps(7); transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1.0); }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+<p id="p45"></p>
+<p id="p46"></p>
+<p id="p47"></p>
+<p id="p48"></p>
+<p id="p49"></p>
+<p id="p50"></p>
+<p id="p51"></p>
+<p id="p52"></p>
+<p id="p53"></p>
+<p id="p54"></p>
+<p id="p55"></p>
+<p id="p56"></p>
+<p id="p57"></p>
+<p id="p58"></p>
+<p id="p59"></p>
+<p id="p60"></p>
+<p id="p61"></p>
+</body></html>

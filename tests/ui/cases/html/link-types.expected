@@ -1,0 +1,30 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    "\n"
+    link [href="link-types-essence.css" rel="stylesheet" type=" TEXT/CSS; charset=utf-8"]
+      | color: rgb(0, 0, 0)
+    "\n"
+    link [href="link-types-blank.css" rel="stylesheet" type=" ;text/css"]
+      | color: rgb(0, 0, 0)
+    "\n"
+    link [href="link-types-plain.css" rel="stylesheet" type="text/plain"]
+      | color: rgb(0, 0, 0)
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    "\n"
+    p#essence
+      | color: rgb(1, 2, 3)
+      "essence"
+    "\n"
+    p#blank
+      | color: rgb(4, 5, 6)
+      "blank"
+    "\n"
+    p#plain
+      | color: rgb(0, 0, 0)
+      "plain"
+    "\n\n"

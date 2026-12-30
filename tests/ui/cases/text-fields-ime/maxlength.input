@@ -1,0 +1,9 @@
+focus #t
+key End
+compose def
+compose defg
+commit defg
+compose x
+commit x
+key Ctrl+z
+key Ctrl+y

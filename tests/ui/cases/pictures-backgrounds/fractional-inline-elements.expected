@@ -1,0 +1,46 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px/20px Ahem; color: transparent }\ndiv { position: absolute; left: 5.3px; width: 87.5px; }\nspan { background: linear-gradient(90deg, #f00, #00f), #0a0; padding: 2px 3.25px; border-right: 2.5px solid rgb(0 0 0 / 20%) }\n.b { background: linear-gradient(45deg, #f00, #00f) 3px 1px / 13px 7px space content-box, #0a0 }\n.c { background: linear-gradient(45deg, #f00, #00f) content-box, linear-gradient(#0a0, #0af); letter-spacing: 0.25px }\n.r { position: relative; top: 2px }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div [style="top: 5px"] @ 5.296875 5 87.5 60
+      span @ 5.296875 8 83.25 54
+        "aaa bbbb cc ddddd e" @ 8.546875 10 80 10; 5.296875 30 80 10; 5.296875 50 10 10
+    "\n"
+    div [style="top: 75.4px"] @ 5.296875 75.390625 87.5 60
+      span.b @ 5.296875 78.390625 83.25 54
+        "aaa bbbb cc ddddd e" @ 8.546875 80.390625 80 10; 5.296875 100.390625 80 10; 5.296875 120.390625 10 10
+    "\n"
+    div [style="top: 140px"] @ 5.296875 140 87.5 40
+      span.c @ 5.296875 143 85.25 34
+        "aaa bbbb " @ 8.546875 145 82 10
+        i @ 5.296875 165 20.5 10
+          "cc" @ 5.296875 165 20.5 10
+        " ddd" @ 25.796875 165 41 10
+    "\n"
+    div [style="top: 5px; left: 105.5px"] @ 105.5 5 87.5 60
+      span.c.r @ 105.5 10 85.25 54
+        "aaa bbbb cc ddddd e" @ 108.75 12 82 10; 105.5 32 82 10; 105.5 52 10.25 10
+    "\n"
+    div [style="top: 75px; left: 105px"] @ 105 75 87.5 60
+      span @ 105 78 87.5 54
+        "aaa" @ 108.25 80 30 10
+        p [style="margin: 0"] @ 105 95 87.5 20
+          "x" @ 105 100 10 10
+        "bbb " @ 105 120 40 10
+        b [style="position: absolute"] @ 145 115 20 20
+          u @ 145 120 20 10
+            "zz" @ 145 120 20 10
+        " cc" @ 145 120 20 10
+    "\n"
+    div [style="top: 150px; left: 105px"] @ 105 150 87.5 20
+      span.b @ 105 153 66.25 14
+        span.c @ 108.25 153 39.25 14
+          "aaa" @ 111.5 155 30.75 10
+        span @ 147.5 153 18.5 14
+          "b" @ 150.75 155 10 10
+    "\n\n"

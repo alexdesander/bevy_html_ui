@@ -1,0 +1,7 @@
+focus #t
+select #t 1 3
+compose e
+compose ef
+commit EF
+key Ctrl+z
+key Ctrl+y

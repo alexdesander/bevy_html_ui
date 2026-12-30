@@ -1,0 +1,45 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | padding-left: 0px
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      "\n#a { color: rgb(1, 0, 0); padding-left: 1px; }\n#b { color: rgb(2, 0, 0) !important; }\n"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    "\n"
+    p#a [style="color: rgb(3, 0, 0)"]
+      | color: rgb(3, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 1px
+      "a"
+    "\n"
+    p#b [style="color: rgb(4, 0, 0); padding-left: 5px"]
+      | color: rgb(2, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 5px
+      "b"
+    "\n"
+    p [style="color: rgb(5, 0, 0); color: rgb(6, 0, 0); colr: red; padding-left: -1px; background-color: rgb(7, 0, 0)"]
+      | color: rgb(6, 0, 0)
+      | background-color: rgb(7, 0, 0)
+      | padding-left: 0px
+      "c"
+    "\n"
+    p [style=""]
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      "empty"
+    "\n\n"

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A range with `appearance: none` whose thumb is not displayed, on a displayed track, has no natural height (#c); with a height (#a), a press on it focuses it but neither moves nor drags the value, where the thumb would be or elsewhere; beside it, a range with its thumb, which a press on the thumb grabs without a change. -->
+<html><head>
+<style>
+body { margin: 0; }
+input { position: absolute; margin: 0; left: 20px; width: 200px; }
+#a { top: 20px; height: 16px; } #b { top: 60px; } #c { top: 100px; }
+#a, #c { appearance: none; }
+#a::-webkit-slider-thumb, #c::-webkit-slider-thumb { display: none; }
+</style>
+</head><body>
+<input type="range" id="a"><input type="range" id="b"><input type="range" id="c">
+</body></html>

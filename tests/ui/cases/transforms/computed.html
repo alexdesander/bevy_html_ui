@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- Computed matrices, of pixels where the box gives them. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { width: 200px; height: 40px; }
+</style>
+</head><body>
+<div style="transform: none"></div>
+<div style="transform: translate(10px)"></div>
+<div style="transform: translate(10%, 2em)"></div>
+<div style="transform: translateX(-3px)"></div>
+<div style="transform: translateY(50%)"></div>
+<div style="transform: translate(calc(10% + 2px), 1px)"></div>
+<div style="transform: scale(2)"></div>
+<div style="transform: scale(50%, -0.5)"></div>
+<div style="transform: scaleX(0)"></div>
+<div style="transform: scaleY(1.5)"></div>
+<div style="transform: rotate(0)"></div>
+<div style="transform: rotate(90deg)"></div>
+<div style="transform: rotate(30deg)"></div>
+<div style="transform: rotate(-0.125turn)"></div>
+<div style="transform: rotate(50grad)"></div>
+<div style="transform: rotate(1rad)"></div>
+<div style="transform: skew(10deg)"></div>
+<div style="transform: skew(10deg, 20deg)"></div>
+<div style="transform: skewX(45deg)"></div>
+<div style="transform: skewY(-30deg)"></div>
+<div style="transform: matrix(1, 2, 3, 4, 5, 6)"></div>
+<div style="transform: translate(10px, 20px) rotate(45deg) scale(2)"></div>
+<div style="transform: scale(2) translate(10px, 20px)"></div>
+<div style="transform: rotate(1)"></div>
+<div style="transform: translate3d(1px, 2px, 0)"></div>
+<div style="transform: scale(1px)"></div>
+<div style="transform: bogus(1px)"></div>
+<div style="transform: scale(1e10)"></div>
+<div style="transform: translate(1px) none"></div>
+<div style="transform: rotate(450deg)"></div>
+<p style="transform: translate(10px, 3px)">x<span style="transform: rotate(90deg)">y</span></p>
+<div style="display: none; transform: translate(10px)"></div>
+<div style="transform: scale(2)"><div style="transform: inherit"></div></div>
+</body></html>

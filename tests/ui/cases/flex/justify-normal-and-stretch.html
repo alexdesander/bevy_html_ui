@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f, #g { display: flex; width: 400px; }
+#g { justify-content: stretch; }
+#f > div, #g > div { width: 50px; height: 20px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"></div>
+</div>
+<div id="g">
+  <div id="b"></div>
+</div>
+</body></html>

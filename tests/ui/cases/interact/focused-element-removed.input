@@ -1,0 +1,6 @@
+focus #f1
+remove #f1
+key a
+focus #f2
+remove #d2
+key a

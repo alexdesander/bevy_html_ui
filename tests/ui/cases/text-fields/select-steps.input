@@ -1,0 +1,8 @@
+focus #t
+select #t 2 5
+key Shift+ArrowRight
+select #t 7 3
+key Shift+ArrowLeft
+select #t 4 100
+key ArrowLeft
+select #t 50 60

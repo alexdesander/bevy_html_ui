@@ -1,0 +1,33 @@
+focus #t
+select #t 1 7
+key ArrowDown
+select #t 1 7
+key ArrowUp
+select #t 2 5
+key ArrowDown
+select #t 2 10
+key ArrowDown
+select #t 7 7
+key Shift+ArrowLeft
+key Shift+ArrowLeft
+key ArrowDown
+select #t 13 13
+key Shift+ArrowUp
+key Shift+ArrowUp
+key ArrowDown
+select #t 13 13
+key Shift+ArrowUp
+key Shift+ArrowUp
+key ArrowUp
+select #t 1 7
+key Home
+select #t 1 7
+key End
+key Ctrl+a
+key ArrowUp
+key Ctrl+a
+key ArrowLeft
+select #t 1 7
+key Enter
+key Ctrl+z
+key Ctrl+y

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { width: 60px; height: 30px; overflow: hidden; margin: 5px } .a::before { content: "wide text"; white-space: nowrap } .b::after { content: ""; display: block; width: 100px; height: 100px }
+</style>
+</head>
+<body>
+<div class="a"></div>
+<div class="b">x</div>
+</body>
+</html>

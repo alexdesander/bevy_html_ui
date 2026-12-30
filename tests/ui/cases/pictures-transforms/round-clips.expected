@@ -1,0 +1,22 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n.c { overflow: hidden; }\n.f { left: -50px; top: -50px; width: 300px; height: 300px; background: #06c; }\n#a { left: 20px; top: 20px; width: 60px; height: 50px; border-radius: 16px; transform: rotate(25deg); }\n#b { left: 120px; top: 20px; width: 30px; height: 30px; border-radius: 10px; border: 2px solid #333; transform: scale(2, 1.5); transform-origin: 0 0; }\n#c { left: 10px; top: 110px; width: 70px; height: 70px; border-radius: 30px; background: #ddd; }\n#c1 { left: 20px; top: 10px; width: 70px; height: 40px; transform: rotate(30deg); }\n#d { left: 110px; top: 110px; width: 70px; height: 70px; border-radius: 20px; }\n#d1 { left: 0; top: 0; width: 60px; height: 60px; background: #a30; transform: rotate(45deg) scale(1.2); }\n"
+    "\n"
+  body
+    "\n"
+    div#a.c
+      div.f
+    "\n"
+    div#b.c
+      div.f
+    "\n"
+    div#c.c
+      div#c1.c
+        div.f
+    "\n"
+    div#d.c
+      div#d1
+    "\n\n"

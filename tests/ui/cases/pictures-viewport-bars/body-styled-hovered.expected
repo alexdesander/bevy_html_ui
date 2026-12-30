@@ -1,0 +1,68 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 782 1000
+  head
+    "\n"
+    style
+      "\nhtml { overflow: auto; }\nbody { margin: 0; background: #fff; }\nbody::-webkit-scrollbar { width: 18px; }\nbody::-webkit-scrollbar-track { background: #ccd; }\nbody::-webkit-scrollbar-thumb { background: #258; }\nbody::-webkit-scrollbar-thumb:hover { background: #e70; }\n.fill div { height: 40px; background: #fdd; }\n.fill div:nth-child(even) { background: #ddf; }\n"
+    "\n"
+  body @ 0 0 782 1000
+    "\n"
+    div.fill @ 0 0 782 1000
+      div @ 0 0 782 40
+      div @ 0 40 782 40
+      div @ 0 80 782 40
+      div @ 0 120 782 40
+      div @ 0 160 782 40
+      div @ 0 200 782 40
+      div @ 0 240 782 40
+      div @ 0 280 782 40
+      div @ 0 320 782 40
+      div @ 0 360 782 40
+      div @ 0 400 782 40
+      div @ 0 440 782 40
+      div @ 0 480 782 40
+      div @ 0 520 782 40
+      div @ 0 560 782 40
+      div @ 0 600 782 40
+      div @ 0 640 782 40
+      div @ 0 680 782 40
+      div @ 0 720 782 40
+      div @ 0 760 782 40
+      div @ 0 800 782 40
+      div @ 0 840 782 40
+      div @ 0 880 782 40
+      div @ 0 920 782 40
+      div @ 0 960 782 40
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- scroll html 0 200
+  event scroll document
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 200
+- move 190 60
+  event pointerover 0/1/1/6
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerenter 0/1/1/6
+  event pointermove 0/1/1/6
+  :hover 0 0/1 0/1/1 0/1/1/6
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 200
+  at 0/1/1/6 0/1/1 0/1 0

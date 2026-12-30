@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- A placeholder transitions its color when a class on its field changes, halfway after 200 ms of 400. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+input { font: 20px Ahem; display: block; margin: 10px; width: 160px; border: none; padding: 0; background: white; outline: none; }
+input::placeholder { color: rgb(0, 0, 0); transition: color 400ms linear; }
+input.on::placeholder { color: rgb(200, 0, 200); }
+</style>
+</head><body><input id="i" placeholder="xxxx"></body></html>

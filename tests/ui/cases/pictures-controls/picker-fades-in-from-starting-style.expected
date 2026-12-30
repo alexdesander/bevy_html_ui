@@ -1,0 +1,103 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 44
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px Ahem; }\nbody { margin: 0; background: white; color: rgb(0, 0, 0); }\nselect, ::picker(select) { appearance: base-select; }\nselect { margin: 10px; }\nselect::picker-icon { color: transparent; }\n::picker(select) { background-color: rgb(0, 0, 160); border: none; padding: 3px; width: 100px; opacity: 1; transition: opacity 400ms linear; }\n@starting-style { ::picker(select) { opacity: 0; } }\noption:focus-visible { outline: none; }\noption { color: rgb(255, 255, 255); }\noption::checkmark { content: \"x\"; color: rgb(255, 0, 0); }\noption:checked::checkmark { transition: color 400ms linear; }\n.on option::checkmark { color: rgb(255, 255, 0); }\n"
+    "\n"
+  body @ 0 0 800 44
+    "\n"
+    select#s @ 10 10 63.59375 24
+      option
+        "aa"
+      option [selected=""]
+        "bbbb"
+      option
+        "cc"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked 0/1/1/1
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 1 value "bbbb"
+- focus #s
+  event focus 0/1/1
+  event focusin 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked 0/1/1/1
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 selectedIndex 1 value "bbbb"
+- key Enter
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/1/1
+  event focusin 0/1/1/1
+  event keyup 0/1/1/1
+  :hover
+  :active
+  :focus 0/1/1/1
+  :focus-visible 0/1/1/1
+  :focus-within 0/1/1/1
+  activeElement 0/1/1/1
+  :checked 0/1/1/1
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 1 value "bbbb"
+- class #s +on
+  event transitionrun 0/1/1/1 color 0 ::checkmark
+  event transitionstart 0/1/1/1 color 0 ::checkmark
+  :hover
+  :active
+  :focus 0/1/1/1
+  :focus-visible 0/1/1/1
+  :focus-within 0/1/1/1
+  activeElement 0/1/1/1
+  :checked 0/1/1/1
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 1 value "bbbb"
+- wait 200
+  :hover
+  :active
+  :focus 0/1/1/1
+  :focus-visible 0/1/1/1
+  :focus-within 0/1/1/1
+  activeElement 0/1/1/1
+  :checked 0/1/1/1
+  :disabled
+  :enabled 0/1/1 0/1/1/0 0/1/1/1 0/1/1/2
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open 0/1/1
+  control 0/1/1 selectedIndex 1 value "bbbb"

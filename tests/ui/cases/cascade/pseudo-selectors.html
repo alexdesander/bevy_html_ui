@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p::before { content: "1" } p.a::before { content: "2" } p:BEFORE { color: red } :is(p, b)::AFTER { content: "3" } p > ::before { content: "4" } ::after { color: blue } p::before::after { content: "5" } p::before b { content: "6" } p::before.a { content: "7" } p::before:hover { content: "8" } :is(b::before) { color: lime } i::before, i::nope { content: "9" } p:first-child:not(.a)::before { content: "10" } [title]::before { content: "11" } p + p::after { content: "12" }
+</style>
+</head>
+<body>
+<div><p>a</p><p class="a">b<b>c</b></p><p title="t"><i>d</i></p></div>
+</body>
+</html>

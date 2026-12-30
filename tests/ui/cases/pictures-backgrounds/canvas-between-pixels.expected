@@ -1,0 +1,9 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 5.796875 3.6875 83.671875 99.6875
+  head
+    "\n"
+    style
+      "\nhtml { margin: 3.7px 0 0 5.8px; width: 70.9px; height: 91.6px; padding: 2.3px 4.1px 3.8px 6.7px; border: 1px solid #080; background: linear-gradient(#dde, #dde) 0 0 / 23px 27px space content-box, linear-gradient(125deg, #bbd 45%, #cce 45%) 40% 60% / 37px 31px round padding-box; }\nbody { margin: 0; position: absolute; left: 20px; top: 20px; width: 40px; height: 40px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 8px; }\n"
+    "\n"
+  body @ 20 20 40 40
+    "\n\n\n"

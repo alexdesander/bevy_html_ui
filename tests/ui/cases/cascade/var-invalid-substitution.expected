@@ -1,0 +1,77 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | background-color: rgba(0, 0, 0, 0)
+  | padding-left: 0px
+  | margin-top: 0px
+  | margin-left: 0px
+  head
+    | color: rgb(0, 0, 0)
+    | background-color: rgba(0, 0, 0, 0)
+    | padding-left: 0px
+    | margin-top: 0px
+    | margin-left: 0px
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 0px
+      | margin-left: 0px
+      "\nbody { color: rgb(1, 1, 1); background-color: rgb(2, 2, 2); padding-left: 3px; }\n:root { --len: 12px; --color: rgb(4, 4, 4); --word: banana; }\n.a { color: var(--len); }\n.b { padding-left: var(--color); }\n.c { background-color: var(--word); }\n.d { padding-left: var(--len) var(--len); }\n.e { margin: var(--word); }\n.f { color: var(--len, red); }\n"
+    "\n"
+  body
+    | color: rgb(1, 1, 1)
+    | background-color: rgb(2, 2, 2)
+    | padding-left: 3px
+    | margin-top: 8px
+    | margin-left: 8px
+    "\n"
+    p.a
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 16px
+      | margin-left: 0px
+      "a"
+    "\n"
+    p.b
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 16px
+      | margin-left: 0px
+      "b"
+    "\n"
+    p.c
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 16px
+      | margin-left: 0px
+      "c"
+    "\n"
+    p.d
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 16px
+      | margin-left: 0px
+      "d"
+    "\n"
+    p.e
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 0px
+      | margin-left: 0px
+      "e"
+    "\n"
+    p.f
+      | color: rgb(1, 1, 1)
+      | background-color: rgba(0, 0, 0, 0)
+      | padding-left: 0px
+      | margin-top: 16px
+      | margin-left: 0px
+      "f"
+    "\n\n"

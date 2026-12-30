@@ -1,0 +1,11 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\nhtml { transform: rotate(10deg); background: linear-gradient(90deg, #cdf 50%, #fdc 50%) 0 0 / 40px 40px; }\nbody { margin: 20px; height: 100px; }\ndiv { width: 80px; height: 60px; background: #484; }\n"
+    "\n"
+  body
+    "\n"
+    div
+    "\n\n"

@@ -1,0 +1,13 @@
+focus #s
+key Space
+key ArrowDown
+key ArrowDown
+key Enter
+key Enter
+key ArrowUp
+key Escape
+click 25 25
+key ArrowUp
+key Enter
+click 25 25
+click 300 250

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- caret-color is auto or a color and inherits; text fields compute their overflow and white-space as Chromium's UA sheet sets them. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+input { font-family: Ahem; background: white; }
+.a { caret-color: rgb(200, 0, 0); }
+.b { caret-color: auto; }
+.c { caret-color: currentcolor; color: rgb(0, 0, 200); }
+.d { caret-color: inherit; }
+</style>
+</head><body>
+<div class="a"><input><input type="password" class="b"><span class="c"><input class="d"></span></div>
+<input class="c" style="overflow: visible; white-space: normal">
+</body></html>

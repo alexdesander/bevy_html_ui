@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Group hit: hit testing with pointer-events, recorded as the elements at points (.points). Text uses Ahem. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+#under { position: absolute; left: 0; top: 0; width: 300px; height: 150px; background: yellow; }
+#p { position: relative; pointer-events: none; margin: 10px; padding: 10px; width: 200px; height: 100px; background: red; }
+#a { pointer-events: auto; width: 50px; height: 30px; background: blue; }
+#b { width: 50px; height: 30px; background: green; }
+#c { pointer-events: auto; width: 60px; height: 20px; background: gray; }
+#d { pointer-events: none; width: 20px; height: 10px; background: black; }
+</style>
+</head><body>
+<div id="under"></div>
+<div id="p"><div id="a"></div><div id="b"><div id="c"><div id="d"></div></div></div></div>
+</body></html>

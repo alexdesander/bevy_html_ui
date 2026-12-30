@@ -1,0 +1,5 @@
+click 5 28
+type x
+click 92 14
+type y
+key Backspace

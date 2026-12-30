@@ -1,0 +1,18 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 70
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np { margin: 10px; width: 180px } p::after { content: \"b \"; text-decoration: underline; color: blue }\ni { font-style: normal; text-decoration: underline; color: blue }\n"
+    "\n"
+  "\n"
+  body @ 0 10 800 50
+    "\n"
+    p @ 10 10 180 20
+      "a" @ 10 10 20 20
+    "\n"
+    p @ 10 40 180 20
+      i @ 10 40 40 20
+        "a " @ 10 40 40 20
+      "c" @ 50 40 20 20
+    "\n\n\n"

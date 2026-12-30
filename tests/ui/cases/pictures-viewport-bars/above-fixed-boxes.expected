@@ -1,0 +1,57 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 786 1000
+  head
+    "\n"
+    style
+      "\nhtml { overflow: scroll; }\nbody { margin: 0; background: #fff; }\nhtml::-webkit-scrollbar { width: 14px; height: 14px; }\nhtml::-webkit-scrollbar-track { background: #ddd; }\nhtml::-webkit-scrollbar-thumb { background: #258; }\nhtml::-webkit-scrollbar-corner { background: #a33; }\n.fill div { height: 40px; background: #fdd; }\n.fill div:nth-child(even) { background: #ddf; }\n.fix { position: fixed; right: -20px; top: 30px; width: 80px; height: 40px; background: #c33; z-index: 5; }\n.ctx { position: absolute; left: 20px; top: 150px; width: 400px; height: 30px; background: #393; opacity: 0.9; z-index: 3; }\n"
+    "\n"
+  body @ 0 0 786 1000
+    "\n"
+    div.fill @ 0 0 786 1000
+      div @ 0 0 786 40
+      div @ 0 40 786 40
+      div @ 0 80 786 40
+      div @ 0 120 786 40
+      div @ 0 160 786 40
+      div @ 0 200 786 40
+      div @ 0 240 786 40
+      div @ 0 280 786 40
+      div @ 0 320 786 40
+      div @ 0 360 786 40
+      div @ 0 400 786 40
+      div @ 0 440 786 40
+      div @ 0 480 786 40
+      div @ 0 520 786 40
+      div @ 0 560 786 40
+      div @ 0 600 786 40
+      div @ 0 640 786 40
+      div @ 0 680 786 40
+      div @ 0 720 786 40
+      div @ 0 760 786 40
+      div @ 0 800 786 40
+      div @ 0 840 786 40
+      div @ 0 880 786 40
+      div @ 0 920 786 40
+      div @ 0 960 786 40
+    "\n"
+    div.fix @ 726 30 80 40
+    "\n"
+    div.ctx @ 20 150 400 30
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- scroll html 0 20
+  event scroll document
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 0 20

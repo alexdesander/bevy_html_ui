@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Garage</title>
+<link rel="stylesheet" href="garage.css">
+</head>
+<body class="screen">
+
+<label class="row">Plate <input type="text" maxlength="8" data-value="truck.plate"></label>
+
+<div class="row">Paint
+  <span class="paints">
+    <input type="radio" name="paint" value="yellow" data-checked="truck.paint">
+    <input type="radio" name="paint" value="red" data-checked="truck.paint">
+    <input type="radio" name="paint" value="green" data-checked="truck.paint">
+    <input type="radio" name="paint" value="purple" data-checked="truck.paint">
+  </span>
+</div>
+
+<label class="row">Height <input type="range" min="0" max="100" data-value="truck.height"></label>
+<label class="row">Wheels <input type="range" min="80" max="150" data-value="truck.wheels"></label>
+
+<button data-on-click="surprise">Surprise me</button>
+
+</body>
+</html>

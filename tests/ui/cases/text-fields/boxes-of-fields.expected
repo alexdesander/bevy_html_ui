@@ -1,0 +1,29 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 125
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ninput { font-family: Ahem; }\ndiv { margin: 4px 0; }\n.big { font-size: 20px; }\n.pad { padding: 5px 9px; }\n.wide { width: 150px; }\n"
+    "\n"
+  body @ 0 4 800 117
+    "\n"
+    div @ 0 4 800 20
+      input [size="1"] @ 0 4 22 20
+      input [size="5"] @ 22 4 74 20
+      input [size="12" value="a long value that does not fit"] @ 96 4 166 20
+    "\n"
+    div @ 0 28 800 29
+      input.big [size="3"] @ 0 28 68 26
+      input.big [size="4" type="password" value="secret"] @ 68 28 88 26
+      input.pad [placeholder="ab cd ef" size="2"] @ 156 29 49 28
+    "\n"
+    div @ 0 61 800 34
+      input.wide [value="x"] @ 0 70 158 20
+      input.wide.big.pad [value="aa bb cc dd ee ff gg"] @ 158 61 172 34
+      " after" @ 330 71 96.015625 16
+    "\n"
+    div.big @ 0 99 800 22
+      "a " @ 0 99 40 20
+      input [size="2" value="b c d e"] @ 40 101 35 20
+      " b" @ 75 99 40 20
+    "\n\n"

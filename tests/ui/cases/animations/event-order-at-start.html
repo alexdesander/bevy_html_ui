@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- The order of the first events: at load, animations that are paused or have ended at their first sample send first, then the others in tree order; animations a later step starts (here at the same clock time) send in tree order. Resuming and pausing send nothing. -->
+<html><head>
+<style>
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+body { margin: 0; }
+div { width: 10px; height: 5px; }
+#a { animation: fade 1s linear; }
+#b { animation: fade 1s linear paused; }
+#c { animation: fade 1s linear -300ms; }
+#d { animation: fade 0s linear; }
+#e { animation: fade 1s linear -300ms paused; }
+#f { animation: fade 1s linear, fade 2s linear paused; }
+#g::before { content: ""; display: block; animation: fade 1s linear paused; }
+.go > .k1 { animation: fade 1s linear; }
+.go > .k2 { animation: fade 1s linear paused; }
+.go > .k3 { animation: fade 0s linear; }
+.go > .k4 { animation: fade 1s linear -2s; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+<div id="r"><div class="k1"></div><div class="k2"></div><div class="k3"></div><div class="k4"></div><div class="k1"></div></div>
+</body></html>

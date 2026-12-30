@@ -1,0 +1,30 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 120
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\ndiv { display: flex; gap: 5px; width: 200px; margin-bottom: 10px } .a::before { content: \"x\" } .a::after { content: \"yy\"; flex: 1 } .o::before { content: \"o\"; order: 1 } .o::after { content: \"\"; order: -1; width: 12px }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 110
+    "\n"
+    div.a @ 0 0 200 20
+      b @ 25 0 20 20
+        "b" @ 25 0 20 20
+    "\n"
+    div.a @ 0 30 200 20
+      "text" @ 25 30 80 20
+    "\n"
+    div.o @ 0 60 200 20
+      b @ 17 60 20 20
+        "b" @ 17 60 20 20
+      "t" @ 42 60 20 20
+      i @ 67 60 20 20
+        "i" @ 67 60 20 20
+    "\n"
+    div.a @ 0 90 200 20
+    "\n\n\n"
+at 5 5: 0/2/1 0/2 0
+at 30 5: 0/2/1/0 0/2/1 0/2 0
+at 150 5: 0/2/1 0/2 0
+at 5 65: 0/2/5 0/2 0

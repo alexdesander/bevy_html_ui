@@ -1,0 +1,6 @@
+li:nth-last-child(1)
+li:nth-last-child(odd)
+li:nth-last-child(2n)
+li:nth-last-child(-n+2)
+li:nth-last-child(n+4)
+li:nth-last-child(3)

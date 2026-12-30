@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Transforms inside transforms, with boxes between them, stacking and an inner clip. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 20px; top: 20px; width: 80px; height: 80px; background: #ccc; transform: rotate(15deg); }
+#b { left: 10px; top: 10px; width: 50px; height: 50px; background: #c33; transform: scale(0.8) rotate(-30deg); }
+#c { left: 5px; top: 5px; width: 20px; height: 20px; background: #33c; transform: translate(50%, 50%) rotate(45deg); }
+#d { left: 110px; top: 20px; width: 70px; height: 70px; overflow: hidden; background: #cdc; transform: rotate(-10deg); }
+#e { left: 30px; top: 30px; width: 60px; height: 60px; background: #282; }
+#f { left: -10px; top: -10px; width: 40px; height: 40px; background: #828; transform: rotate(30deg); }
+#g { left: 20px; top: 120px; width: 70px; height: 60px; overflow: hidden; background: #eed; }
+#h { left: 10px; top: 10px; width: 80px; height: 30px; background: #860; transform: rotate(40deg); }
+#i { left: 110px; top: 120px; width: 70px; height: 60px; overflow: hidden; background: #dee; transform: translate(5px, 3px); }
+#j { left: 10px; top: 10px; width: 80px; height: 30px; background: #068; transform: scale(1.5); }
+</style>
+</head><body>
+<div id="a"><div id="b"><div id="c"></div></div></div>
+<div id="d"><div id="e"></div><div id="f"></div></div>
+<div id="g"><div id="h"></div></div>
+<div id="i"><div id="j"></div></div>
+</body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Westward</title>
+<link rel="stylesheet" href="menu.css">
+</head>
+<body data-on-cancel="back">
+<div class="sea" data-class-night="menu.night">
+<div class="page" data-show="menu.page == 'Title'" data-class-gone="menu.page != 'Title'">
+<div class="kicker">THE OUTER ISLES</div>
+<h1>Westward</h1>
+<button autofocus data-on-click="depart" data-attr-disabled="menu.page != 'Title'">Set sail</button>
+<button data-on-click="settings" data-attr-disabled="menu.page != 'Title'">Settings</button>
+</div>
+<div class="page" data-show="menu.page == 'Settings'" data-class-gone="menu.page != 'Settings'">
+<h2>Settings</h2>
+<label><input type="checkbox" data-checked="menu.night" data-attr-disabled="menu.page != 'Settings'">Night sailing</label>
+<label><input type="checkbox" data-checked="menu.hide_hints" data-attr-disabled="menu.page != 'Settings'">Hide controls</label>
+<button data-on-click="back" data-attr-disabled="menu.page != 'Settings'">Back</button>
+</div>
+<div class="page dialog" data-show="menu.page == 'Confirm'" data-class-gone="menu.page != 'Confirm'">
+<h2>Leave the harbor?</h2>
+<p>Your crew is ready for the crossing.</p>
+<button data-on-click="back" data-attr-disabled="menu.page != 'Confirm'">Go back</button>
+<button data-on-click="sail" data-attr-disabled="menu.page != 'Confirm'">Begin voyage</button>
+</div>
+<div class="page" data-show="menu.page == 'Voyage'" data-class-gone="menu.page != 'Voyage'">
+<div class="kicker">DAY 01</div>
+<h2>Open water</h2>
+<p>{{menu.night ? 'The stars lead you west.' : 'The sun sinks behind the isles.'}}</p>
+<button data-on-click="back" data-attr-disabled="menu.page != 'Voyage'">Return to title</button>
+</div>
+<div class="hints" data-show="!menu.hide_hints">Tab to move   ·   Enter to choose   ·   Esc to go back</div>
+</div>
+</body>
+</html>

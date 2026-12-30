@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- Group paint: overflow of a box with round corners clipped on one axis, recorded as the elements at points (.points). Text uses Ahem. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; }
+div { box-sizing: border-box; }
+#c { position: absolute; left: 400px; top: 0; width: 100px; height: 100px; border-radius: 50px; overflow-x: clip; }
+#c1 { width: 200px; height: 120px; }
+</style>
+</head><body>
+<div id="c"><div id="c1"></div></div>
+</body></html>

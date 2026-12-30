@@ -1,0 +1,6 @@
+show #a
+wait 100
+wait 100
+hide #a
+wait 100
+wait 400

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- `scroll-behavior` keywords; it does not inherit. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+body { scroll-behavior: smooth; }
+#p0 { scroll-behavior: smooth; scroll-behavior: auto; }
+#p1 { scroll-behavior: smooth; scroll-behavior: smooth; }
+#p2 { scroll-behavior: smooth; scroll-behavior: SMOOTH; }
+#p3 { scroll-behavior: smooth; scroll-behavior: instant; }
+#p4 { scroll-behavior: smooth; scroll-behavior: none; }
+#p5 { scroll-behavior: smooth; scroll-behavior: smooth auto; }
+#p6 {  }
+#p7 { scroll-behavior: inherit; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+</body></html>

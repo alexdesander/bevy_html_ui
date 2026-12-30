@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 880
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; font-size: 0; }\nsection { position: relative; width: 200px; height: 130px; }\ndiv { display: flex; }\n.a { position: absolute; }\n.i { display: inline-flex; }\n.c { flex-direction: column; }\n"
+    "\n"
+  body @ 0 0 800 880
+    "\n"
+    section @ 0 0 200 130
+      div.i @ 0 0 32 19.1875
+        img [src="leaf.png" style="padding: 5%"] @ 0 0 19.1875 19.1875
+        img [src="leaf.png" style="flex: 0 0 auto"] @ 19.1875 0 16 19.1875
+    "\n"
+    section @ 0 130 200 130
+      div.i [style="padding: 3px 8px"] @ 0 130 96 62
+        img [src="leaf.png" style="height: 100%"] @ 8 133 16 16
+        img [src="picture.png" style="padding: 5%"] @ 24 133 72 56
+    "\n"
+    section @ 0 260 200 130
+      div.a.c @ 0 260 16 16
+        img [src="leaf.png"] @ 0 260 16 16
+    "\n"
+    section @ 0 390 200 130
+      div.a.c [style="height: 120px"] @ 0 390 64 120
+        img [src="picture.png"] @ 0 390 64 48
+    "\n"
+    section @ 0 520 200 130
+      div.c [style="align-items: center; max-height: 20px"] @ 0 520 200 20
+        img [src="leaf.png"] @ 92 520 16 16
+        img [src="wide.png" style="height: 20px"] @ 88 536 24 8
+    "\n"
+    section [style="height: 100px"] @ 0 650 200 100
+      div.c [style="height: 30px; align-items: flex-start"] @ 0 650 200 30
+        img [src="leaf.png" style="max-height: 100%; padding: 5%"] @ 0 650 36 36
+        img [src="leaf.png" style="width: auto; height: 20px; padding: 2px 6px"] @ 0 686 28 20
+    "\n"
+    section @ 0 750 200 130
+      div.a [style="flex-wrap: wrap; width: 90px; height: 80px; padding: 10%; align-items: flex-start"] @ 0 750 130 120
+        img [src="picture.png" style="flex: 0 1 30px; box-sizing: border-box"] @ 20 770 64 48
+        img [src="leaf.png" style="height: 50%; max-height: 100%; padding: 5%"] @ 20 818 49 49
+    "\n\n"

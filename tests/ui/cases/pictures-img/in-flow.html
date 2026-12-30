@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; position: relative; font: 20px/1 Ahem }
+img { image-rendering: pixelated }
+.r { position: relative; left: 4px; top: 6px }
+.c { width: 90px; height: 30px; background-color: #ccc; margin: 4px; overflow: hidden }
+.f { display: flex; gap: 3px; width: 190px; height: 40px; background-color: #eee; align-items: center }
+p { margin: 4px; font: 20px/1 Ahem; color: transparent; width: 180px; background-color: #def }
+</style>
+</head>
+<body>
+<p>a<img src="wide.png">b<img src="leaf.png" style="vertical-align: middle">c<img src="tile.png" class="r"></p>
+<div class="c"><img src="picture.png" style="display: block"></div>
+<div class="f"><img src="tile.png"><img src="wide.png" style="flex: 1; height: 20px"><img src="picture.png" style="height: 100%"></div>
+<div class="c"><img src="picture.png" style="width: 100%"></div>
+</body>
+</html>

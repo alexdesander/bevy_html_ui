@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.f { display: inline-flex; vertical-align: top; margin: 0 5px 5px 0; border: 1px solid; }
+.w { width: 50px; }
+</style>
+</head><body>
+<div><div class="f"><img src="picture.png"><img src="wide.png"></div><div class="f" style="height: 60px"><img src="wide.png"></div></div>
+<div><div class="f"><img src="picture.png" style="width: 100%"></div><div class="f"><img src="picture.png" style="max-width: 100%"></div></div>
+<div class="w"><div class="f"><img src="picture.png"></div><div class="f"><img src="picture.png" style="min-width: 0"></div></div>
+<div class="w"><div class="f"><img src="picture.png" style="max-width: 100%"></div><div class="f"><img src="picture.png" style="width: 100%"></div></div>
+<div class="w"><div class="f" style="align-items: flex-start"><img src="picture.png" style="max-width: 100%; height: auto"></div></div>
+<div><div class="f" style="align-items: flex-start"><img src="picture.png" style="max-height: 24px"></div><div class="f"><img src="picture.png" style="height: 24px"></div></div>
+<div><div class="f" style="flex-direction: column"><img src="picture.png"><img src="wide.png"></div><div class="f" style="flex-direction: column; height: 100px"><img src="picture.png" style="flex: 1"></div></div>
+</body></html>

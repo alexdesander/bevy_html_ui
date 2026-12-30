@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- An open picker of a select with appearance: base-select in the top layer, above a box painted after the select: author styles on ::picker(select), the options (the checked one, a disabled one) and their ::checkmark. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px Ahem; }
+body { margin: 0; background: white; color: rgb(0, 0, 0); }
+select, ::picker(select) { appearance: base-select; }
+select { margin: 10px; }
+::picker(select) { background-color: rgb(255, 250, 220); border: 2px solid rgb(0, 0, 160); padding: 3px; width: 100px; }
+option:focus-visible { outline: none; }
+option { color: rgb(0, 90, 0); }
+option:checked { background-color: rgb(200, 230, 255); }
+option:disabled { color: rgb(160, 160, 160); }
+option::checkmark { content: "x"; color: rgb(220, 0, 0); }
+.after { position: relative; height: 30px; width: 120px; margin: 0 10px; background-color: rgb(120, 120, 120); }
+</style>
+</head><body>
+<select id="s"><option>aa</option><option selected>bbbb</option><option disabled>cc</option><option>dd</option></select>
+<div class="after"></div>
+</body></html>

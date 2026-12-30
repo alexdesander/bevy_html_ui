@@ -1,0 +1,97 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#p { position: absolute; left: 10px; top: 10px; width: 300px; height: 100px; background: #ddd; }\n#p div { position: absolute; top: 10px; width: 100px; height: 80px; }\n#a { left: 10px; background: #c00; }\n#b { left: 110px; background: #0c0; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#p @ 10 10 300 100
+      div#a @ 20 20 100 80
+      div#b @ 120 20 100 80
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+- move 15 15
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- move 50 50
+  event pointerout 0/1/1
+  event pointerover 0/1/1/0
+  event pointerenter 0/1/1/0
+  event pointermove 0/1/1/0
+  :hover 0 0/1 0/1/1 0/1/1/0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/0 0/1/1 0
+- move 150 50
+  event pointerout 0/1/1/0
+  event pointerleave 0/1/1/0
+  event pointerover 0/1/1/1
+  event pointerenter 0/1/1/1
+  event pointermove 0/1/1/1
+  :hover 0 0/1 0/1/1 0/1/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/1 0/1/1 0
+- move 280 50
+  event pointerout 0/1/1/1
+  event pointerleave 0/1/1/1
+  event pointerover 0/1/1
+  event pointermove 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0
+- move 150 50
+  event pointerout 0/1/1
+  event pointerover 0/1/1/1
+  event pointerenter 0/1/1/1
+  event pointermove 0/1/1/1
+  :hover 0 0/1 0/1/1 0/1/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1/1 0/1/1 0
+- move 400 400
+  event pointerout 0/1/1/1
+  event pointerleave 0/1/1/1
+  event pointerleave 0/1/1
+  event pointerleave 0/1
+  event pointerover 0
+  event pointermove 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0

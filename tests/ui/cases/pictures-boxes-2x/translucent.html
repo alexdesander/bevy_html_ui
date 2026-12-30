@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Overlapping translucent fills blend on sRGB-encoded values. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 20px; top: 20px; width: 100px; height: 100px; background: rgb(255 0 0 / 50%); }
+#b { left: 60px; top: 60px; width: 100px; height: 100px; background: rgb(0 0 255 / 50%); }
+#c { left: 40px; top: 100px; width: 100px; height: 60px; background: rgb(0 255 0 / 25%); }
+#d { left: 100px; top: 10px; width: 80px; height: 80px; background: rgb(0 0 0 / 3%); }
+#e { left: 0; top: 170px; width: 100px; height: 30px; background: #000; }
+#f { left: 50px; top: 160px; width: 100px; height: 40px; background: rgb(255 255 255 / 50%); }
+#g { left: 120px; top: 120px; width: 70px; height: 70px; border-radius: 35px; background: rgb(255 128 0 / 75%); }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+</body></html>

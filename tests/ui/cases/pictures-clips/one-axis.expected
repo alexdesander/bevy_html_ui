@@ -1,0 +1,18 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\n.f { left: -5px; top: -5px; width: 90px; height: 75px; background: #06c; }\n#a { left: 10px; top: 20px; width: 70px; height: 60px; border-radius: 25px; overflow-x: clip; }\n#b { left: 110px; top: 20px; width: 50px; height: 50px; border: 5px solid #333; border-radius: 25px; overflow-y: clip; }\n#c { left: 10px; top: 120px; width: 70px; height: 60px; border-radius: 25px; overflow: clip hidden; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 20 70 60
+      div.f @ 5 15 90 75
+    "\n"
+    div#b @ 110 20 60 60
+      div.f @ 110 20 90 75
+    "\n"
+    div#c @ 10 120 70 60
+      div.f @ 5 115 90 75
+    "\n\n"

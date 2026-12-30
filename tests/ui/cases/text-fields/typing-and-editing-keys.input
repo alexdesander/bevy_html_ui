@@ -1,0 +1,18 @@
+focus #t
+type ab cd
+key Backspace
+key ArrowLeft
+key ArrowLeft
+key Delete
+key Home
+type x
+key End
+key ArrowRight
+type  ef gh
+key Ctrl+Backspace
+key Ctrl+Backspace
+key Home
+key ArrowRight
+key Ctrl+Delete
+key Backspace
+key Delete

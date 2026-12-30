@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- A relatively positioned inline element whose first line holds nothing of it but its start, with and without a background: its absolutely positioned child starts there. -->
+<html><head><style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px Ahem; width: 60px; }
+div { height: 40px; }
+b { position: absolute; left: 0; right: 0; height: 2px; }
+i { font-style: normal; }
+.r { position: relative; }
+.g { background: red; }
+</style></head><body>
+<div>aaaaaa<i class="r"><b></b> bbb</i></div>
+<div>aaaaaa<i class="r g"><b></b> bbb</i></div>
+<div>aaaaaa<i class="r"><u><b></b></u> bbb</i></div>
+<div>aaaaaa<i class="r g"><u><b></b></u> bbb</i></div>
+</body></html>

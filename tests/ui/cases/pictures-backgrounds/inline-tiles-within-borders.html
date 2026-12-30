@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Tiles of inline elements between the pixels, with an opaque border on all sides, on two, with a translucent one and with none, on one line and on two. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/20px Ahem; color: transparent; }
+div { position: absolute; width: 90.3px; }
+span { padding: 1.4px 2px 0.7px 1.6px; }
+#d0 { left: 2.3px; top: 6.3px; }
+#d0 span { border: 2px solid #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 5px no-repeat border-box border-box }
+#d1 { left: 101.6px; top: 6.3px; }
+#d1 span { border: solid #080; border-width: 2px 0 0 3px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 5px space padding-box border-box }
+#d2 { left: 2.4px; top: 54.6px; }
+#d2 span { border: solid rgba(0, 0, 0, 0.2); border-width: 0 2px 3px 0; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0 0 / 8px 5px space padding-box border-box }
+#d3 { left: 101.7px; top: 54.6px; }
+#d3 span { border: 0; border-color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 5px round content-box border-box }
+#d4 { left: 2.3px; top: 102.4px; }
+#d4 span { border: 2px solid #080; background: linear-gradient(125deg, #f00 45%, #00f 45%) 40% 60% / 8px 5px round content-box border-box }
+#d5 { left: 101.6px; top: 102.4px; }
+#d5 span { border: solid #080; border-width: 2px 0 0 3px; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 5px no-repeat padding-box content-box }
+#d6 { left: 2.4px; top: 150.7px; }
+#d6 span { border: solid rgba(0, 0, 0, 0.2); border-width: 0 2px 3px 0; background: linear-gradient(125deg, #f00 45%, #00f 45%) -10% 110% / 8px 5px no-repeat padding-box content-box }
+#d7 { left: 101.7px; top: 150.7px; }
+#d7 span { border: 0; border-color: rgba(0, 0, 0, 0.2); background: linear-gradient(125deg, #f00 45%, #00f 45%) -3.3px -2.7px / 8px 5px no-repeat border-box border-box }
+</style>
+</head><body>
+<div id="d0"><span>XXXX XXX</span></div>
+<div id="d1"><span>XXXX XXX</span></div>
+<div id="d2"><span>XXXX XXX</span></div>
+<div id="d3"><span>XXXX XXX</span></div>
+<div id="d4"><span>XXXXX XXXXXX XX</span></div>
+<div id="d5"><span>XXXXX XXXXXX XX</span></div>
+<div id="d6"><span>XXXXX XXXXXX XX</span></div>
+<div id="d7"><span>XXXXX XXXXXX XX</span></div>
+</body></html>

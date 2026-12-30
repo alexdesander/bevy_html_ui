@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- Groups under transforms, with transforms inside, and clips around them. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; }
+div { position: absolute; }
+#a { left: 20px; top: 20px; width: 60px; height: 60px; background: #ccc; transform: rotate(20deg); opacity: 0.5; }
+#a1 { left: 20px; top: 20px; width: 60px; height: 20px; background: #c33; }
+#b { left: 120px; top: 20px; width: 40px; height: 40px; background: #cdc; transform: scale(1.5); }
+#b1 { left: 10px; top: 10px; width: 24px; height: 24px; background: #282; opacity: 0.6; }
+#b2 { left: 10px; top: 10px; width: 20px; height: 6px; background: #f0f; }
+#c { left: 20px; top: 120px; width: 60px; height: 50px; background: #eed; opacity: 0.6; }
+#c1 { left: 20px; top: 10px; width: 50px; height: 30px; background: #36c; transform: rotate(-30deg) scale(0.9); }
+#d { left: 110px; top: 110px; width: 70px; height: 70px; overflow: hidden; background: #dee; transform: rotate(10deg); }
+#d1 { left: 30px; top: 30px; width: 60px; height: 60px; background: #850; opacity: 0.5; }
+#d2 { left: 10px; top: -10px; width: 20px; height: 50px; background: #05a; }
+#e { left: 90px; top: 90px; width: 20px; height: 20px; background: #000; opacity: 0.5; transform: scale(0); }
+</style>
+</head><body>
+<div id="a"><div id="a1"></div></div>
+<div id="b"><div id="b1"><div id="b2"></div></div></div>
+<div id="c"><div id="c1"></div></div>
+<div id="d"><div id="d1"><div id="d2"></div></div></div>
+<div id="e"><div id="b2"></div></div>
+</body></html>

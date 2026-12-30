@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Exit: display with allow-discrete keeps the box (display: block) while opacity fades and flips to none at the end, the child keeps running; visibility transitions without allow-discrete (visible to the end), display without allow-discrete changes at once, visibility hidden to visible with allow-discrete is visible at once; transition: all without allow-discrete transitions only opacity, with allow-discrete display and position flip halfway. -->
+<html><head>
+<style>
+body { margin: 0; }
+#e { width: 10px; height: 10px; opacity: 1; transition: opacity 400ms linear, display 400ms allow-discrete; }
+#e.off { display: none; opacity: 0; }
+#f { width: 5px; height: 5px; opacity: 1; transition: opacity 400ms linear; }
+#f.off { opacity: 0; }
+#g { width: 10px; height: 10px; transition: visibility 400ms linear; }
+#g.off { visibility: hidden; }
+#h { width: 10px; height: 10px; transition: display 400ms linear; }
+#h.off { display: none; }
+#i { width: 10px; height: 10px; transition: visibility 400ms linear allow-discrete; visibility: hidden; }
+#i.on { visibility: visible; }
+#j { width: 10px; height: 10px; transition: all 400ms linear; opacity: 1; position: static; }
+#j.off { opacity: 0; position: relative; display: inline-block; }
+#k { width: 10px; height: 10px; transition: all 400ms linear allow-discrete; opacity: 1; position: static; }
+#k.off { opacity: 0; position: relative; display: inline-block; }
+</style>
+</head><body>
+<div id="e"><div id="f"></div></div><div id="g"></div><div id="h"></div><div id="i"></div><div id="j"></div><div id="k"></div>
+</body></html>

@@ -1,0 +1,54 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | line-height: normal
+  | font-size: 16px
+  head
+    | line-height: normal
+    | font-size: 16px
+    "\n"
+    style
+      | line-height: normal
+      | font-size: 16px
+      "\nbody { font-size: 10px; }\n.normal { line-height: normal; }\n.number { line-height: 1.5; }\n.length { line-height: 20px; }\n.percent { line-height: 150%; }\n.em { line-height: 2em; }\n.big { font-size: 20px; }\n"
+    "\n"
+  body
+    | line-height: normal
+    | font-size: 10px
+    "\n"
+    div.number
+      | line-height: 15px
+      | font-size: 10px
+      "number"
+      div.big
+        | line-height: 30px
+        | font-size: 20px
+        "inherits the number"
+    "\n"
+    div.percent
+      | line-height: 15px
+      | font-size: 10px
+      "percent"
+      div.big
+        | line-height: 15px
+        | font-size: 20px
+        "inherits the length"
+    "\n"
+    div.em
+      | line-height: 20px
+      | font-size: 10px
+      "em"
+      div.big
+        | line-height: 20px
+        | font-size: 20px
+        "inherits the length"
+    "\n"
+    div.length
+      | line-height: 20px
+      | font-size: 10px
+      "length"
+    "\n"
+    div.normal
+      | line-height: normal
+      | font-size: 10px
+      "normal"
+    "\n\n"

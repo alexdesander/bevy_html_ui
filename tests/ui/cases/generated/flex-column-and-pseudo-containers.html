@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { display: flex; flex-direction: column; width: 100px; align-items: flex-end } .a::before { content: "x" } p { margin: 0 } p::after { content: "in flex"; display: flex; width: 60px; padding: 2px } span::before { content: "f"; display: inline-flex; width: 30px }
+</style>
+</head>
+<body>
+<div class="a"><b>bb</b></div>
+<p>pp</p>
+<p><span>s</span></p>
+</body>
+</html>

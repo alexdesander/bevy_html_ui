@@ -1,0 +1,631 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ninput { position: absolute; margin: 0; left: 20px; width: 200px; }\n#a { top: 20px; } #b { top: 60px; } #c { top: 100px; } #d { top: 140px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    input#a [type="range"] @ 20 20 200 16
+    input#b [max="5" min="-5" step="0.5" type="range" value="1"] @ 20 60 200 16
+    input#c [max="1" min="0" step="any" type="range" value="0.3"] @ 20 100 200 16
+    input#d [max="7" min="0" step="2" type="range" value="3"] @ 20 140 200 16
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "50"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- click 120 28 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "50"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowRight
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "51"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowLeft
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "50"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowLeft
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "49"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key End
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "100"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowRight
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "100"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key Home
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowLeft
+  event keydown 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageUp
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageUp
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "20"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageDown
+  event keydown 0/1/1
+  event input 0/1/1
+  event change 0/1/1
+  event keyup 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key Tab
+  event keydown 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  event keyup 0/1/2
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "1"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key ArrowLeft
+  event keydown 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  event keyup 0/1/2
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "0.5"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageUp
+  event keydown 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  event keyup 0/1/2
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "1.5"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageDown
+  event keydown 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  event keyup 0/1/2
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "0.5"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key End
+  event keydown 0/1/2
+  event input 0/1/2
+  event change 0/1/2
+  event keyup 0/1/2
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/2
+  :focus-visible 0/1/2
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key Tab
+  event keydown 0/1/2
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0.3"
+  control 0/1/4 value "4"
+- key PageUp
+  event keydown 0/1/3
+  event input 0/1/3
+  event change 0/1/3
+  event keyup 0/1/3
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0.4"
+  control 0/1/4 value "4"
+- key ArrowRight
+  event keydown 0/1/3
+  event input 0/1/3
+  event change 0/1/3
+  event keyup 0/1/3
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0.41"
+  control 0/1/4 value "4"
+- key PageDown
+  event keydown 0/1/3
+  event input 0/1/3
+  event change 0/1/3
+  event keyup 0/1/3
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0.31"
+  control 0/1/4 value "4"
+- key Home
+  event keydown 0/1/3
+  event input 0/1/3
+  event change 0/1/3
+  event keyup 0/1/3
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "4"
+- key Tab
+  event keydown 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/4
+  event focusin 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "4"
+- key PageUp
+  event keydown 0/1/4
+  event input 0/1/4
+  event change 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "6"
+- key ArrowRight
+  event keydown 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "6"
+- key End
+  event keydown 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "6"
+- key ArrowLeft
+  event keydown 0/1/4
+  event input 0/1/4
+  event change 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "4"
+- key PageDown
+  event keydown 0/1/4
+  event input 0/1/4
+  event change 0/1/4
+  event keyup 0/1/4
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/4
+  :focus-visible 0/1/4
+  :focus-within 0 0/1 0/1/4
+  activeElement 0/1/4
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/4
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "10"
+  control 0/1/2 value "5"
+  control 0/1/3 value "0"
+  control 0/1/4 value "2"

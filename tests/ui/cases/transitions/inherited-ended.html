@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A child with transition: color 500ms under a parent with a 1s color transition, sampled after its own transition ended while the parent's still runs, and again after that. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { width: 10px; height: 10px; }
+#p { color: rgb(0, 0, 0); transition: color 1s linear; }
+#p.on { color: rgb(200, 200, 200); }
+#c { transition: color 500ms linear; }
+</style>
+</head><body>
+<div id="p"><div id="c"></div></div>
+</body></html>

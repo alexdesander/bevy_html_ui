@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+#x { color: rgb(1, 0, 0); }
+.y.y { color: rgb(2, 0, 0); }
+div.y { color: rgb(3, 0, 0); }
+div { color: rgb(4, 0, 0); }
+:where(#w) { color: rgb(5, 0, 0); }
+div div { color: rgb(6, 0, 0); }
+:is(#i, p) { color: rgb(7, 0, 0); }
+:not(#n) span { color: rgb(8, 0, 0); }
+span { color: rgb(9, 0, 0); }
+* { background-color: rgb(0, 1, 0); }
+body > * { background-color: rgb(0, 2, 0); }
+[data-k] { background-color: rgb(0, 3, 0); }
+section [data-k="v"] { background-color: rgb(0, 4, 0); }
+</style>
+</head><body>
+<div id="x" class="y">x</div>
+<div class="y y2">y</div>
+<div id="w"><div>w</div></div>
+<div id="i">i</div>
+<p>p</p>
+<section><span data-k="v">span</span></section>
+<section><span data-k="u">span</span></section>
+</body></html>

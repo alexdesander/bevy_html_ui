@@ -1,0 +1,760 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ninput { position: absolute; margin: 0; left: 20px; width: 200px; }\n#a { top: 20px; } #b { top: 60px; } #c { top: 100px; } #d { top: 140px; } #e { top: 180px; } #f { top: 220px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    input#a [type="range"] @ 20 20 200 16
+    input#b [max="10" min="-10" step="3" type="range" value="0"] @ 20 60 200 16
+    input#c [max="1" min="0" step="0.1" type="range" value="0.5"] @ 20 100 200 16
+    input#d [disabled="" type="range"] @ 20 140 200 16
+    input#e [step="any" type="range"] @ 20 180 200 16
+    input#f [max="1" min="0" step="any" type="range" value="0.5"] @ 20 220 200 16
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "50"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- click 60 28 1
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointerdown 0/1/1
+  event input 0/1/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event pointerup 0/1/1
+  event change 0/1/1
+  event click 0/1/1
+  :hover 0 0/1 0/1/1
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "17"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 50 28 left
+  event pointerdown 0/1/1
+  event input 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "12"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 51 28
+  event pointermove 0/1/1
+  event input 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "13"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 80 30
+  event pointermove 0/1/1
+  event input 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0/1/1 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "28"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 300 50
+  event pointermove 0/1/1
+  event input 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "100"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 0 28
+  event pointermove 0/1/1
+  event input 0/1/1
+  :hover 0 0/1 0/1/1
+  :active 0 0/1 0/1/1
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- up 0 28 left
+  event pointerup 0/1/1
+  event change 0/1/1
+  event click 0/1/1
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerleave 0/1
+  event pointerover 0
+  :hover 0
+  :active
+  :focus 0/1/1
+  :focus-visible
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 112 68 left
+  event pointerout 0
+  event pointerover 0/1/2
+  event pointerenter 0/1
+  event pointerenter 0/1/2
+  event pointerdown 0/1/2
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/2
+  event focusin 0/1/2
+  :hover 0 0/1 0/1/2
+  :active 0 0/1 0/1/2
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0/1/2 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 113 68
+  event pointermove 0/1/2
+  :hover 0 0/1 0/1/2
+  :active 0 0/1 0/1/2
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0/1/2 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "-1"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 200 90
+  event pointermove 0/1/2
+  event input 0/1/2
+  :hover 0 0/1 0/1/2
+  :active 0 0/1 0/1/2
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- up 200 90 left
+  event pointerup 0/1/2
+  event change 0/1/2
+  event click 0/1/2
+  event pointerout 0/1/2
+  event pointerleave 0/1/2
+  event pointerleave 0/1
+  event pointerover 0
+  :hover 0
+  :active
+  :focus 0/1/2
+  :focus-visible
+  :focus-within 0 0/1 0/1/2
+  activeElement 0/1/2
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 116 108 left
+  event pointerout 0
+  event pointerover 0/1/3
+  event pointerenter 0/1
+  event pointerenter 0/1/3
+  event pointerdown 0/1/3
+  event blur 0/1/2
+  event focusout 0/1/2
+  event focus 0/1/3
+  event focusin 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- up 116 108 left
+  event pointerup 0/1/3
+  event click 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 117 108 left
+  event pointerdown 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 118 108
+  event pointermove 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.5"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 131 108
+  event pointermove 0/1/3
+  event input 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.6"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- up 131 108 left
+  event pointerup 0/1/3
+  event change 0/1/3
+  event click 0/1/3
+  :hover 0 0/1 0/1/3
+  :active
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.6"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 40 108 left
+  event pointerdown 0/1/3
+  event input 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0/1/3 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 40 0
+  event pointermove 0/1/3
+  :hover 0 0/1 0/1/3
+  :active 0 0/1 0/1/3
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- up 40 0 left
+  event pointerup 0/1/3
+  event change 0/1/3
+  event click 0/1/3
+  event pointerout 0/1/3
+  event pointerleave 0/1/3
+  event pointerleave 0/1
+  event pointerover 0
+  :hover 0
+  :active
+  :focus 0/1/3
+  :focus-visible
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  at 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- click 100 148 1
+  event pointerout 0
+  event pointerover 0/1/4
+  event pointerenter 0/1
+  event pointerenter 0/1/4
+  event pointerdown 0/1/4
+  event blur 0/1/3
+  event focusout 0/1/3
+  event pointerup 0/1/4
+  :hover 0 0/1 0/1/4
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/4 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- down 115 188 left
+  event pointerout 0/1/4
+  event pointerleave 0/1/4
+  event pointerover 0/1/5
+  event pointerenter 0/1/5
+  event pointerdown 0/1/5
+  event focus 0/1/5
+  event focusin 0/1/5
+  :hover 0 0/1 0/1/5
+  :active 0 0/1 0/1/5
+  :focus 0/1/5
+  :focus-visible
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+  at 0/1/5 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "50"
+  control 0/1/6 value "0.5"
+- move 116 188
+  event pointermove 0/1/5
+  event input 0/1/5
+  :hover 0 0/1 0/1/5
+  :active 0 0/1 0/1/5
+  :focus 0/1/5
+  :focus-visible
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+  at 0/1/5 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.5"
+- up 116 188 left
+  event pointerup 0/1/5
+  event change 0/1/5
+  event click 0/1/5
+  :hover 0 0/1 0/1/5
+  :active
+  :focus 0/1/5
+  :focus-visible
+  :focus-within 0 0/1 0/1/5
+  activeElement 0/1/5
+  at 0/1/5 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.5"
+- down 60 228 left
+  event pointerout 0/1/5
+  event pointerleave 0/1/5
+  event pointerover 0/1/6
+  event pointerenter 0/1/6
+  event pointerdown 0/1/6
+  event input 0/1/6
+  event blur 0/1/5
+  event focusout 0/1/5
+  event focus 0/1/6
+  event focusin 0/1/6
+  :hover 0 0/1 0/1/6
+  :active 0 0/1 0/1/6
+  :focus 0/1/6
+  :focus-visible
+  :focus-within 0 0/1 0/1/6
+  activeElement 0/1/6
+  at 0/1/6 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.173913043478261"
+- move 70 228
+  event pointermove 0/1/6
+  event input 0/1/6
+  :hover 0 0/1 0/1/6
+  :active 0 0/1 0/1/6
+  :focus 0/1/6
+  :focus-visible
+  :focus-within 0 0/1 0/1/6
+  activeElement 0/1/6
+  at 0/1/6 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.228260869565217"
+- move 100 228
+  event pointermove 0/1/6
+  event input 0/1/6
+  :hover 0 0/1 0/1/6
+  :active 0 0/1 0/1/6
+  :focus 0/1/6
+  :focus-visible
+  :focus-within 0 0/1 0/1/6
+  activeElement 0/1/6
+  at 0/1/6 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.391304347826087"
+- move 160 228
+  event pointermove 0/1/6
+  event input 0/1/6
+  :hover 0 0/1 0/1/6
+  :active 0 0/1 0/1/6
+  :focus 0/1/6
+  :focus-visible
+  :focus-within 0 0/1 0/1/6
+  activeElement 0/1/6
+  at 0/1/6 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.717391304347826"
+- up 160 228 left
+  event pointerup 0/1/6
+  event change 0/1/6
+  event click 0/1/6
+  :hover 0 0/1 0/1/6
+  :active
+  :focus 0/1/6
+  :focus-visible
+  :focus-within 0 0/1 0/1/6
+  activeElement 0/1/6
+  at 0/1/6 0
+  :checked
+  :disabled 0/1/4
+  :enabled 0/1/1 0/1/2 0/1/3 0/1/5 0/1/6
+  :placeholder-shown
+  :indeterminate
+  :read-write
+  :open
+  control 0/1/1 value "0"
+  control 0/1/2 value "8"
+  control 0/1/3 value "0.1"
+  control 0/1/4 value "50"
+  control 0/1/5 value "47.8260869565217"
+  control 0/1/6 value "0.717391304347826"

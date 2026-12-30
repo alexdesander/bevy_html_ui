@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- Group pictures-text-fields: styled text and password fields with their values, placeholders and ::placeholder styles, clipped to one line. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; background: white; }
+input { font: 10px Ahem; display: block; margin: 6px; color: rgb(0, 0, 0); background: rgb(255, 255, 255); border: 2px solid rgb(0, 0, 160); padding: 3px; }
+.styled::placeholder { color: rgb(200, 0, 0); }
+.tall { height: 30px; }
+</style>
+</head><body>
+<input placeholder="xxx xx" size="8"><input class="styled" placeholder="xx xxx" size="8"><input value="xx xxxx xxxxx xxx" size="6"><input type="password" value="xxxx" size="8"><input class="tall styled" placeholder="xx" size="4"><input class="tall" value="xx" size="4">
+</body></html>

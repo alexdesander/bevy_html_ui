@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<!-- Group interact: input steps (.input) recorded with the events, states, focus and scroll offsets after each. A press on one child and a release on its sibling click their nearest common ancestor; pointer events still go to the element under the pointer. -->
+<html><head>
+<style>
+body { margin: 0; }
+#p { position: absolute; left: 10px; top: 10px; width: 300px; height: 120px; background: #ddd; }
+#p div { position: absolute; top: 10px; width: 100px; height: 100px; }
+#a { left: 10px; background: #c00; }
+#b { left: 150px; background: #0c0; }
+#b span { position: absolute; left: 10px; top: 10px; width: 50px; height: 50px; background: #060; }
+</style>
+</head><body>
+<div id="p"><div id="a"></div><div id="b"><span></span></div></div>
+</body></html>

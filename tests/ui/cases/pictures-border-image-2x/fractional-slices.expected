@@ -1,0 +1,18 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 46px; height: 40px; border: 24px solid #f0f; background: #cdf }\n#b0 { left: 3px; top: 4px; border-image: url(frame.png) 33% round }\n#b1 { left: 103px; top: 4px; border-image: url(frame.png) 33% repeat }\n#b2 { left: 3px; top: 104px; border-image: url(frame.png) 33% space }\n#b3 { left: 103px; top: 104px; border-image: url(frame.png) 30% fill round stretch }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 3 4 94 88
+    "\n"
+    div#b1 @ 103 4 94 88
+    "\n"
+    div#b2 @ 3 104 94 88
+    "\n"
+    div#b3 @ 103 104 94 88
+    "\n\n\n"

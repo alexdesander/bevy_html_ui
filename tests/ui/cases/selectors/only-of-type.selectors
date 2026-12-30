@@ -1,0 +1,9 @@
+:only-of-type
+p:only-of-type
+div > :only-of-type
+li:only-of-type
+section > :only-of-type
+:only-of-type:not(:only-child)
+:ONLY-OF-TYPE > b
+:only-of-type()
+:only-of-type(p)

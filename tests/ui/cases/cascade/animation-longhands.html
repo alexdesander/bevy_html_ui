@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!-- Each `animation-*` longhand: keywords, names, numbers and lists. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { animation-name: kept; animation-name: none; }
+#p1 { animation-name: kept; animation-name: spin; }
+#p2 { animation-name: kept; animation-name: Spin; }
+#p3 { animation-name: kept; animation-name: spin, fade; }
+#p4 { animation-name: kept; animation-name: none, spin; }
+#p5 { animation-name: kept; animation-name: spin, none; }
+#p6 { animation-name: kept; animation-name: "spin"; }
+#p7 { animation-name: kept; animation-name: 'a b'; }
+#p8 { animation-name: kept; animation-name: initial; }
+#p9 { animation-name: kept; animation-name: default; }
+#p10 { animation-name: kept; animation-name: inherit; }
+#p11 { animation-name: kept; animation-name: ease; }
+#p12 { animation-name: kept; animation-name: infinite; }
+#p13 { animation-name: kept; animation-name: forwards; }
+#p14 { animation-name: kept; animation-name: running; }
+#p15 { animation-name: kept; animation-name: 1px; }
+#p16 { animation-name: kept; animation-name: spin fade; }
+#p17 { animation-name: kept; animation-name: -spin; }
+#p18 { animation-name: kept; animation-name: --spin; }
+#p19 { animation-name: kept; animation-name: spin,; }
+#p20 { animation-name: kept; animation-name: unset, spin; }
+#p21 { animation-name: kept; animation-name: normal; }
+#p22 { animation-name: kept; animation-name: auto; }
+#p23 { animation-duration: 7s; animation-duration: auto; }
+#p24 { animation-duration: 7s; animation-duration: 0s; }
+#p25 { animation-duration: 7s; animation-duration: 1s; }
+#p26 { animation-duration: 7s; animation-duration: 250ms; }
+#p27 { animation-duration: 7s; animation-duration: -1s; }
+#p28 { animation-duration: 7s; animation-duration: 1s, auto; }
+#p29 { animation-duration: 7s; animation-duration: infinite; }
+#p30 { animation-iteration-count: 3; animation-iteration-count: 1; }
+#p31 { animation-iteration-count: 3; animation-iteration-count: 0; }
+#p32 { animation-iteration-count: 3; animation-iteration-count: 2.5; }
+#p33 { animation-iteration-count: 3; animation-iteration-count: infinite; }
+#p34 { animation-iteration-count: 3; animation-iteration-count: INFINITE; }
+#p35 { animation-iteration-count: 3; animation-iteration-count: -1; }
+#p36 { animation-iteration-count: 3; animation-iteration-count: 1, infinite, 0.5; }
+#p37 { animation-iteration-count: 3; animation-iteration-count: 1s; }
+#p38 { animation-iteration-count: 3; animation-iteration-count: auto; }
+#p39 { animation-iteration-count: 3; animation-iteration-count: 1e40; }
+#p40 { animation-direction: alternate; animation-direction: normal; }
+#p41 { animation-direction: alternate; animation-direction: reverse; }
+#p42 { animation-direction: alternate; animation-direction: alternate; }
+#p43 { animation-direction: alternate; animation-direction: alternate-reverse; }
+#p44 { animation-direction: alternate; animation-direction: normal, reverse; }
+#p45 { animation-direction: alternate; animation-direction: forwards; }
+#p46 { animation-fill-mode: both; animation-fill-mode: none; }
+#p47 { animation-fill-mode: both; animation-fill-mode: forwards; }
+#p48 { animation-fill-mode: both; animation-fill-mode: backwards; }
+#p49 { animation-fill-mode: both; animation-fill-mode: both; }
+#p50 { animation-fill-mode: both; animation-fill-mode: forwards, both; }
+#p51 { animation-fill-mode: both; animation-fill-mode: normal; }
+#p52 { animation-play-state: paused; animation-play-state: running; }
+#p53 { animation-play-state: paused; animation-play-state: paused; }
+#p54 { animation-play-state: paused; animation-play-state: paused, running; }
+#p55 { animation-play-state: paused; animation-play-state: stopped; }
+#p56 { animation-delay: 7s; animation-delay: 0s; }
+#p57 { animation-delay: 7s; animation-delay: -1s; }
+#p58 { animation-delay: 7s; animation-delay: 1.5s, 20ms; }
+#p59 { animation-timing-function: linear; animation-timing-function: ease; }
+#p60 { animation-timing-function: linear; animation-timing-function: steps(2, jump-both), linear(0, 1); }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+<p id="p45"></p>
+<p id="p46"></p>
+<p id="p47"></p>
+<p id="p48"></p>
+<p id="p49"></p>
+<p id="p50"></p>
+<p id="p51"></p>
+<p id="p52"></p>
+<p id="p53"></p>
+<p id="p54"></p>
+<p id="p55"></p>
+<p id="p56"></p>
+<p id="p57"></p>
+<p id="p58"></p>
+<p id="p59"></p>
+<p id="p60"></p>
+</body></html>

@@ -1,0 +1,14 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 115
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\nimg { margin: 0 5px 5px 0; vertical-align: top; }\n\n* { width: 40px; }\n:where(.a) { height: 30px; }\nhtml, body, p { width: auto; }\n"
+    "\n"
+  body @ 0 20 800 75
+    "\n"
+    p @ 0 20 800 75
+      img [src="picture.png" width="100"] @ 0 20 40 30
+      img [height="70" src="picture.png" width="100"] @ 45 20 40 70
+      img.a [height="70" src="picture.png"] @ 90 20 40 30
+    "\n\n"

@@ -1,0 +1,8 @@
+focus #a
+keydown Space
+keyup Space
+key Space
+focus #b
+keydown Space
+keyup Space
+key Space

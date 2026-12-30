@@ -1,0 +1,13 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\ndiv { box-sizing: border-box; border-style: solid; }\n#a { left: 10px; top: 10px; width: 80px; height: 80px; border-width: 8px; border-radius: 20px; border-color: #666 #999 #666 #999; }\n#b { left: 110px; top: 10px; width: 50px; height: 50px; border-width: 4px 8px 12px 10px; border-radius: 12px; border-color: #a66 #686 #66a #886; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 80 80
+    "\n"
+    div#b @ 110 10 50 50
+    "\n\n"

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Settings</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body data-on-cancel="pause">
+
+<main data-class-closed="!race.paused">
+  <h1>{{t('settings')}}</h1>
+
+  <h2>{{t('picture')}}</h2>
+  <label class="row">{{t('fov')}}
+    <span class="slider"><input type="range" min="25" max="75" data-value="settings.field_of_view"><b>{{settings.field_of_view}}°</b></span>
+  </label>
+  <label class="row">{{t('smooth')}} <input type="checkbox" data-checked="settings.smooth_edges"></label>
+  <label class="row">{{t('shadows')}} <input type="checkbox" data-checked="settings.shadows"></label>
+
+  <h2>{{t('interface')}}</h2>
+  <label class="row">{{t('language')}}
+    <select data-value="settings.language">
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+    </select>
+  </label>
+  <label class="row">{{t('scale')}}
+    <span class="slider"><input type="range" min="70" max="130" step="5" data-value="settings.ui_scale"><b>{{settings.ui_scale}} %</b></span>
+  </label>
+  <label class="row">{{t('speedometer')}} <input type="checkbox" data-checked="settings.speedometer"></label>
+
+  <h2>{{t('keys')}}</h2>
+  <div class="keys">
+    <button data-for="binding, index : settings.keys" data-on-click="rebind(index)" data-class-waiting="binding.waiting">
+      <span class="key">{{binding.waiting ? '…' : binding.label}}</span>
+      <span>{{t(binding.waiting ? 'press' : binding.action)}}</span>
+    </button>
+  </div>
+
+  <footer>
+    <button class="primary" data-on-click="pause">{{t('resume')}}</button>
+    <button data-on-click="reset">{{t('reset')}}</button>
+  </footer>
+</main>
+
+<button class="open" data-show="!race.paused" data-on-click="pause"><span class="key">Esc</span> {{t('settings')}}</button>
+<div class="speed" data-show="settings.speedometer"><b>{{race.speed}}</b> km/h</div>
+
+</body>
+</html>

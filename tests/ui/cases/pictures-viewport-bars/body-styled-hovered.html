@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Group pictures-viewport-bars: the viewport's scrollbars styled with ::-webkit-scrollbar, in pictures, fixed to the viewport above all content, their thumbs at several offsets. Bars styled by body::-webkit-scrollbar rules, with the hovered thumb taking its :hover style. -->
+<html><head>
+<style>
+html { overflow: auto; }
+body { margin: 0; background: #fff; }
+body::-webkit-scrollbar { width: 18px; }
+body::-webkit-scrollbar-track { background: #ccd; }
+body::-webkit-scrollbar-thumb { background: #258; }
+body::-webkit-scrollbar-thumb:hover { background: #e70; }
+.fill div { height: 40px; background: #fdd; }
+.fill div:nth-child(even) { background: #ddf; }
+</style>
+</head><body>
+<div class="fill"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+</body></html>

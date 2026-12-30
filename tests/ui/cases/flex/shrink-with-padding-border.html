@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Group flex: flexbox layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; width: 200px; }
+#f > div { height: 10px; width: 100px; }
+#a { padding: 0 20px; border: 5px solid; }
+#b { box-sizing: border-box; padding: 0 20px; border: 5px solid; }
+#c { flex-shrink: 3; padding-left: 10px; }
+#d { box-sizing: border-box; padding: 0 60px; width: 0; flex-shrink: 5; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"></div>
+  <div id="b"></div>
+  <div id="c"></div>
+  <div id="d"></div>
+</div>
+</body></html>

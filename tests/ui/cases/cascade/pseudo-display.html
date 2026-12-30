@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+.b::before { content: "a"; display: block } .i::before { content: "a" } .ib::before { content: "a"; display: inline-block } .fl { display: flex } .fl::before { content: "a" } .fl::after { content: "a"; display: inline-flex } .abs::before { content: "a"; position: absolute } .abs::after { content: "b"; position: fixed; display: inline-block } .n::before { content: "a"; display: none } .fx::after { content: ""; display: flex }
+</style>
+</head>
+<body>
+<p class="b"></p>
+<p class="i"></p>
+<p class="ib"></p>
+<p class="fl"></p>
+<p class="abs"></p>
+<p class="n"></p>
+<p class="fx"></p>
+</body>
+</html>

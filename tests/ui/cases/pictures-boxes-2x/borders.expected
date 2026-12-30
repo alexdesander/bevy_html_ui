@@ -1,0 +1,19 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; }\ndiv { box-sizing: border-box; border-style: solid; }\n#a { left: 10px; top: 10px; width: 80px; height: 60px; border-width: 4px 8px 12px 16px; border-color: #c00 #080 #00c #880; }\n#b { left: 110px; top: 10px; width: 80px; height: 60px; border-width: 0.5px; border-color: #333; }\n#c { left: 10px; top: 90px; width: 80px; height: 40px; border-width: 1.5px 2.25px 0.3px 3.75px; border-color: #648 #585 #468 #a75; background: #eee; }\n#d { left: 110px; top: 90px; width: 80px; height: 40px; border-width: 10px; border-color: #444 #555 #666 #777; }\n#e { left: 10px; top: 150px; width: 0; height: 0; border-width: 20px; border-color: #666 #999 #666 #999; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 10 10 80 60
+    "\n"
+    div#b @ 110 10 80 60
+    "\n"
+    div#c @ 10 90 80 40
+    "\n"
+    div#d @ 110 90 80 40
+    "\n"
+    div#e @ 10 150 40 40
+    "\n\n"

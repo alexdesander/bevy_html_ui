@@ -1,0 +1,9 @@
+# Classes, inline styles and display, each undone again.
+class #a +big +red -small
+wait 100
+style #b color rgb(0, 128, 0)
+style #b opacity 0.25
+hide #b
+show #b
+style #b color
+class #a -red +small

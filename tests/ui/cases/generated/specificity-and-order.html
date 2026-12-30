@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 0 0 4px } p::before { content: "a" } .x::before { content: "bb" } p:before { content: "ccc" } #i::before { content: "dddd" } p.x::before { padding-left: 3px } .imp::before { content: "i" !important } #j::before { content: "jjjjj" }
+</style>
+</head>
+<body>
+<p>k</p>
+<p class="x">k</p>
+<p id="i" class="x">k</p>
+<p id="j" class="imp">k</p>
+</body>
+</html>

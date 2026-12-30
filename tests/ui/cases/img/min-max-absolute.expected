@@ -1,0 +1,111 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 4420
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.c { position: relative; height: 130px; width: 200px; } img { position: absolute; left: 3px; top: 2px; }\n"
+    "\n"
+  body @ 0 0 400 4420
+    "\n"
+    div.c @ 0 0 200 130
+      img [src="picture.png" style="max-width: 32px"] @ 3 2 32 24
+    "\n"
+    div.c @ 0 130 200 130
+      img [src="picture.png" style="min-width: 100px"] @ 3 132 100 75
+    "\n"
+    div.c @ 0 260 200 130
+      img [src="picture.png" style="max-height: 24px"] @ 3 262 32 24
+    "\n"
+    div.c @ 0 390 200 130
+      img [src="picture.png" style="min-height: 100px"] @ 3 392 133.328125 100
+    "\n"
+    div.c @ 0 520 200 130
+      img [src="picture.png" style="max-width: 32px; max-height: 24px"] @ 3 522 32 24
+    "\n"
+    div.c @ 0 650 200 130
+      img [src="picture.png" style="max-width: 32px; max-height: 12px"] @ 3 652 16 12
+    "\n"
+    div.c @ 0 780 200 130
+      img [src="picture.png" style="max-width: 16px; max-height: 24px"] @ 3 782 16 12
+    "\n"
+    div.c @ 0 910 200 130
+      img [src="picture.png" style="min-width: 100px; min-height: 100px"] @ 3 912 133.328125 100
+    "\n"
+    div.c @ 0 1040 200 130
+      img [src="picture.png" style="min-width: 200px; min-height: 100px"] @ 3 1042 200 150
+    "\n"
+    div.c @ 0 1170 200 130
+      img [src="picture.png" style="min-width: 100px; max-height: 24px"] @ 3 1172 100 24
+    "\n"
+    div.c @ 0 1300 200 130
+      img [src="picture.png" style="max-width: 32px; min-height: 100px"] @ 3 1302 32 100
+    "\n"
+    div.c @ 0 1430 200 130
+      img [src="picture.png" style="max-width: 100px; max-height: 100px"] @ 3 1432 64 48
+    "\n"
+    div.c @ 0 1560 200 130
+      img [src="picture.png" style="min-width: 10px; min-height: 10px"] @ 3 1562 64 48
+    "\n"
+    div.c @ 0 1690 200 130
+      img [src="picture.png" style="min-width: 90px; max-width: 80px"] @ 3 1692 90 67.5
+    "\n"
+    div.c @ 0 1820 200 130
+      img [src="picture.png" style="min-height: 90px; max-height: 60px"] @ 3 1822 120 90
+    "\n"
+    div.c @ 0 1950 200 130
+      img [src="picture.png" style="max-width: 100px; min-height: 60px"] @ 3 1952 80 60
+    "\n"
+    div.c @ 0 2080 200 130
+      img [src="picture.png" style="max-height: 60px; min-width: 70px"] @ 3 2082 70 52.5
+    "\n"
+    div.c @ 0 2210 200 130
+      img [src="picture.png" style="min-width: 100px; max-width: 120px; min-height: 100px; max-height: 110px"] @ 3 2212 120 100
+    "\n"
+    div.c @ 0 2340 200 130
+      img [src="picture.png" style="max-width: 33.3px"] @ 3 2342 33.28125 24.96875
+    "\n"
+    div.c @ 0 2470 200 130
+      img [src="picture.png" style="max-height: 33.3px"] @ 3 2472 44.390625 33.296875
+    "\n"
+    div.c @ 0 2600 200 130
+      img [src="picture.png" style="max-width: 20px; max-height: 17px"] @ 3 2602 20 15
+    "\n"
+    div.c @ 0 2730 200 130
+      img [src="picture.png" style="min-width: 101px; min-height: 80px"] @ 3 2732 106.65625 80
+    "\n"
+    div.c @ 0 2860 200 130
+      img [src="picture.png" style="max-width: 0"] @ 3 2862 0 0
+    "\n"
+    div.c @ 0 2990 200 130
+      img [src="picture.png" style="max-height: 0"] @ 3 2992 0 0
+    "\n"
+    div.c @ 0 3120 200 130
+      img [src="picture.png" style="max-width: 25%"] @ 3 3122 50 37.5
+    "\n"
+    div.c @ 0 3250 200 130
+      img [src="picture.png" style="min-width: 25%"] @ 3 3252 64 48
+    "\n"
+    div.c @ 0 3380 200 130
+      img [src="picture.png" style="width: 100px; max-width: 80px"] @ 3 3382 80 60
+    "\n"
+    div.c @ 0 3510 200 130
+      img [src="picture.png" style="width: 100px; max-height: 30px"] @ 3 3512 100 30
+    "\n"
+    div.c @ 0 3640 200 130
+      img [src="picture.png" style="width: 20px; min-height: 30px"] @ 3 3642 20 30
+    "\n"
+    div.c @ 0 3770 200 130
+      img [src="picture.png" style="height: 100px; max-width: 30px"] @ 3 3772 30 100
+    "\n"
+    div.c @ 0 3900 200 130
+      img [src="picture.png" style="height: 100px; max-height: 80px"] @ 3 3902 106.65625 80
+    "\n"
+    div.c @ 0 4030 200 130
+      img [src="picture.png" style="height: 20px; min-width: 100px"] @ 3 4032 100 20
+    "\n"
+    div.c @ 0 4160 200 130
+      img [src="picture.png" style="width: 100px; height: 100px; max-width: 50px"] @ 3 4162 50 100
+    "\n"
+    div.c @ 0 4290 200 130
+      img [src="picture.png" style="width: 100px; height: 20px; min-height: 60px"] @ 3 4292 100 60
+    "\n\n"

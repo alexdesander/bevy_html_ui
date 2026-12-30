@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Tab order with radio groups: of a group with a checked radio only that one takes Tab focus, of one without the first, in both directions, and Tab from a radio leaves its group. -->
+<html><head>
+<style>
+body { margin: 0; }
+input, button { position: absolute; margin: 0; width: 20px; height: 20px; }
+#x { left: 10px; top: 10px; } #a1 { left: 50px; top: 10px; } #a2 { left: 90px; top: 10px; } #a3 { left: 130px; top: 10px; }
+#b1 { left: 170px; top: 10px; } #b2 { left: 210px; top: 10px; } #y { left: 250px; top: 10px; } #k { left: 290px; top: 10px; }
+</style>
+</head><body>
+<button id="x"></button><input type="radio" name="a" id="a1"><input type="radio" name="a" id="a2" checked><input type="checkbox" id="k"><input type="radio" name="a" id="a3"><input type="radio" name="b" id="b1"><input type="radio" name="b" id="b2"><button id="y"></button>
+</body></html>

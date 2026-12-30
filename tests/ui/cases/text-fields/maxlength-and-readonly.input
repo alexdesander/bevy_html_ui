@@ -1,0 +1,14 @@
+focus #m
+type abcd
+key Backspace
+type xy
+key Home
+type q
+focus #r
+key End
+type z
+key Backspace
+key ArrowLeft
+key Delete
+focus #z
+type a

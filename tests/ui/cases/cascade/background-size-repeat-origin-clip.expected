@@ -1,0 +1,325 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-size: auto
+  | background-repeat: repeat
+  | background-origin: padding-box
+  | background-clip: border-box
+  head
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    style
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { background-size: auto; }\n#p1 { background-size: auto auto; }\n#p2 { background-size: cover; }\n#p3 { background-size: CONTAIN; }\n#p4 { background-size: 10px; }\n#p5 { background-size: 10px auto; }\n#p6 { background-size: auto 10px; }\n#p7 { background-size: 10px 2em; }\n#p8 { background-size: 10% 20%; }\n#p9 { background-size: 0; }\n#p10 { background-size: calc(10px + 5%) 1em; }\n#p11 { background-size: calc(-5px); }\n#p12 { background-size: calc(5px - 10px) calc(1% - 2px); }\n#p13 { background-size: 1e-30px; }\n#p14 { background-size: 10vw; }\n#p15 { background-size: 1e30px 10%; }\n#p16 { background-size: 5px; background-size: -10px; }\n#p17 { background-size: 5px; background-size: 10px -5%; }\n#p18 { background-size: 5px; background-size: cover contain; }\n#p19 { background-size: 5px; background-size: 1px 2px 3px; }\n#p20 { background-size: 5px; background-size: cover 10px; }\n#p21 { background-size: 5px; background-size: none; }\n#p22 { background-repeat: repeat; }\n#p23 { background-repeat: repeat-x; }\n#p24 { background-repeat: repeat-y; }\n#p25 { background-repeat: no-repeat; }\n#p26 { background-repeat: space; }\n#p27 { background-repeat: round; }\n#p28 { background-repeat: repeat repeat; }\n#p29 { background-repeat: repeat no-repeat; }\n#p30 { background-repeat: no-repeat repeat; }\n#p31 { background-repeat: space round; }\n#p32 { background-repeat: round round; }\n#p33 { background-repeat: SPACE Repeat; }\n#p34 { background-repeat: space; background-repeat: repeat-x repeat; }\n#p35 { background-repeat: space; background-repeat: repeat repeat-y; }\n#p36 { background-repeat: space; background-repeat: none; }\n#p37 { background-repeat: space; background-repeat: repeat repeat repeat; }\n#p38 { background-origin: border-box; }\n#p39 { background-origin: padding-box; }\n#p40 { background-origin: content-box; }\n#p41 { background-origin: content-box; background-origin: text; }\n#p42 { background-origin: content-box; background-origin: margin-box; }\n#p43 { background-origin: content-box; background-origin: border-box border-box; }\n#p44 { background-clip: border-box; }\n#p45 { background-clip: padding-box; }\n#p46 { background-clip: content-box; }\n#p47 { background-clip: content-box; background-clip: no-clip; }\n#p48 { background-clip: content-box; background-clip: margin-box; }\n#p49 { background-clip: content-box; background-clip: border-box border-box; }\n"
+    "\n"
+  body
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    p#p0
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p1
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p2
+      | background-size: cover
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p3
+      | background-size: contain
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p4
+      | background-size: 10px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p5
+      | background-size: 10px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p6
+      | background-size: auto 10px
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p7
+      | background-size: 10px 20px
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p8
+      | background-size: 10% 20%
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p9
+      | background-size: 0px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p10
+      | background-size: calc(5% + 10px) 10px
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p11
+      | background-size: 0px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p12
+      | background-size: 0px calc(1% - 2px)
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p13
+      | background-size: 1e-30px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p14
+      | background-size: 80px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p15
+      | background-size: 3.35544e+07px 10%
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p16
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p17
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p18
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p19
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p20
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p21
+      | background-size: 5px auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p22
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p23
+      | background-size: auto
+      | background-repeat: repeat-x
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p24
+      | background-size: auto
+      | background-repeat: repeat-y
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p25
+      | background-size: auto
+      | background-repeat: no-repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p26
+      | background-size: auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p27
+      | background-size: auto
+      | background-repeat: round
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p28
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p29
+      | background-size: auto
+      | background-repeat: repeat-x
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p30
+      | background-size: auto
+      | background-repeat: repeat-y
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p31
+      | background-size: auto
+      | background-repeat: space round
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p32
+      | background-size: auto
+      | background-repeat: round
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p33
+      | background-size: auto
+      | background-repeat: space repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p34
+      | background-size: auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p35
+      | background-size: auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p36
+      | background-size: auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p37
+      | background-size: auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p38
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: border-box
+      | background-clip: border-box
+    "\n"
+    p#p39
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p40
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: content-box
+      | background-clip: border-box
+    "\n"
+    p#p41
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: content-box
+      | background-clip: border-box
+    "\n"
+    p#p42
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: content-box
+      | background-clip: border-box
+    "\n"
+    p#p43
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: content-box
+      | background-clip: border-box
+    "\n"
+    p#p44
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+    "\n"
+    p#p45
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: padding-box
+    "\n"
+    p#p46
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: content-box
+    "\n"
+    p#p47
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: content-box
+    "\n"
+    p#p48
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: content-box
+    "\n"
+    p#p49
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: content-box
+    "\n\n"

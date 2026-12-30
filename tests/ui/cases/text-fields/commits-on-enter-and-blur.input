@@ -1,0 +1,16 @@
+focus #a
+type x
+key Enter
+key Enter
+type y
+key Backspace
+key Backspace
+key Enter
+type z
+click 150 20
+type w
+key Tab
+key Tab
+type q
+key Backspace
+key Tab

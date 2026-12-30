@@ -1,0 +1,24 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv.s { position: absolute; width: 100px; height: 100px; overflow: scroll; }\n.fill { height: 50px; background: #888; }\n#a { left: 10px; top: 10px; } #a::-webkit-scrollbar { width: 8px; height: 20px; }\n#b { left: 150px; top: 10px; } #b::-webkit-scrollbar { display: none; }\n#c { left: 290px; top: 10px; scrollbar-width: none; }\n#d { left: 430px; top: 10px; scrollbar-width: thin; }\n#e { left: 570px; top: 10px; } #e::-webkit-scrollbar { width: 0; height: 30px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a.s @ 10 10 100 100
+      div.fill @ 10 10 92 50
+    "\n"
+    div#b.s @ 150 10 100 100
+      div.fill @ 150 10 100 50
+    "\n"
+    div#c.s @ 290 10 100 100
+      div.fill @ 290 10 100 50
+    "\n"
+    div#d.s @ 430 10 100 100
+      div.fill @ 430 10 90 50
+    "\n"
+    div#e.s @ 570 10 100 100
+      div.fill @ 570 10 100 50
+    "\n\n"

@@ -1,0 +1,11 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 770 2000
+  head
+    "\n"
+    style
+      "\nhtml { overflow: auto; }\nbody { margin: 0; }\nhtml::-webkit-scrollbar { width: 20px; }\nbody::-webkit-scrollbar { width: 30px; }\n.fill { height: 2000px; background: #888; }\n"
+    "\n"
+  body @ 0 0 770 2000
+    "\n"
+    div.fill @ 0 0 770 2000
+    "\n\n"

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- `@starting-style` and `@keyframes` rules change no computed value at load, wherever they are, and the rules around them stay. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+@starting-style { #p0 { color: rgb(255, 0, 0); opacity: 0.5; } }
+#p1 { color: rgb(0, 0, 9); @starting-style { color: rgb(255, 0, 0); opacity: 0.25; } opacity: 0.75; }
+@media all { @starting-style { #p2 { color: rgb(255, 0, 0); } } #p2 { opacity: 0.5; } }
+@keyframes k { from { color: rgb(255, 0, 0); } to { opacity: 0; } }
+#p3 { color: rgb(0, 9, 0); }
+@keyframes { from { color: red } }
+#p4 { opacity: 0.5; }
+@keyframes 1bad { from { color: red } }
+#p5 { opacity: 0.5; }
+@keyframes "quoted" { 50% { color: red } }
+#p6 { opacity: 0.5; }
+#p7 { @keyframes inner { from { color: red } } opacity: 0.5; }
+@starting-style { @media all { #p8 { color: rgb(255, 0, 0); } } }
+#p8 { opacity: 0.5; }
+@starting-style bad { #p9 { color: rgb(255, 0, 0); } }
+#p9 { opacity: 0.5; }
+@-webkit-keyframes w { from { color: red } }
+#p10 { opacity: 0.5; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+</body></html>

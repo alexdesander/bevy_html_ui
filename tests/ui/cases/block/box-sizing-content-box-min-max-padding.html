@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Group block: block layout. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#a { width: 200px; max-width: 50px; padding: 10px; border: 3px solid; height: 100px; max-height: 20px; }
+#b { width: 10px; min-width: 50px; padding: 10px; height: 0; min-height: 20px; }
+#c { box-sizing: border-box; width: 10px; min-width: 50px; padding: 10px; min-height: 30px; }
+#d { box-sizing: border-box; min-height: 10px; padding: 12px 0; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+</body></html>

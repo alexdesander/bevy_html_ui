@@ -1,0 +1,29 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 40px; height: 40px; }\n#a { left: 5px; top: 5px; background: linear-gradient(#f00, #00f) 0 0 / 0 0, #0a0; }\n#b { left: 55px; top: 5px; background: linear-gradient(#f00, #00f) 0 0 / 10px 0, linear-gradient(90deg, #0a0, #0af); }\n#c { left: 105px; top: 5px; background: linear-gradient(#f00, #00f) 0 0 / 1e-30px 1e-30px, #0a0; }\n#d { left: 155px; top: 5px; background: linear-gradient(#f00, #00f) content-box, #0a0; width: 30px; height: 30px; padding: 5px; }\n#e { left: 5px; top: 55px; background: linear-gradient(#f00, #00f) padding-box, linear-gradient(90deg, #0a0, #0af) border-box; width: 30px; height: 30px; border: 5px solid rgb(0 0 0 / 20%); }\n#f { left: 55px; top: 55px; background: linear-gradient(#f00, #00f) border-box, linear-gradient(90deg, #0a0, #0af) content-box, #0ff; padding: 5px; width: 30px; height: 30px; }\n#g { left: 105px; top: 55px; background: linear-gradient(rgb(255 0 0 / 50%), #00f), #0a0; }\n#h { left: 155px; top: 55px; background: linear-gradient(#f00, #00f), #0a0; }\n#i { left: 5.4px; top: 105.3px; width: 40.3px; height: 40.5px; background: linear-gradient(#f00, #00f), #0a0; }\n#j { left: 55.5px; top: 105.5px; width: 40px; height: 40px; background: linear-gradient(#f00, #00f) 0 0 / 7.3px 8.7px, #0a0; }\n#k { left: 105.5px; top: 105.5px; width: 40px; height: 40px; background: linear-gradient(#f00, #00f) 0 0 / 7px 8px space, #0a0; }\n#l { left: 155.2px; top: 105.7px; width: 40px; height: 40px; background: linear-gradient(#f00, #00f) 0 0 / 7px 8px round, #0a0; }\n#m { left: 5px; top: 155px; background: radial-gradient(0 0, rgb(0 0 0 / 0), #f00), #0a0; }\n#n { left: 55px; top: 155px; background: radial-gradient(0 0, #f00, rgb(0 0 0 / 0)), #0a0; }\n#o { left: 105px; top: 155px; background: linear-gradient(#f00, #00f) 60px 0 no-repeat, #0a0; }\n#p { left: 155px; top: 155px; width: 0; padding-left: 40px; background: linear-gradient(#f00, #00f) content-box, #0a0; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 5 5 40 40
+    div#b @ 55 5 40 40
+    div#c @ 105 5 40 40
+    div#d @ 155 5 40 40
+    "\n"
+    div#e @ 5 55 40 40
+    div#f @ 55 55 40 40
+    div#g @ 105 55 40 40
+    div#h @ 155 55 40 40
+    "\n"
+    div#i @ 5.390625 105.296875 40.296875 40.5
+    div#j @ 55.5 105.5 40 40
+    div#k @ 105.5 105.5 40 40
+    div#l @ 155.1875 105.6875 40 40
+    "\n"
+    div#m @ 5 155 40 40
+    div#n @ 55 155 40 40
+    div#o @ 105 155 40 40
+    div#p @ 155 155 40 40
+    "\n\n"

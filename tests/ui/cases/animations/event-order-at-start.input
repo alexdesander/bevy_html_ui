@@ -1,0 +1,5 @@
+class #r +go
+wait 100
+style #b animation-play-state running
+style #a animation-play-state paused
+wait 100

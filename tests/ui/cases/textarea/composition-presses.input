@@ -1,0 +1,17 @@
+focus #t
+compose ka
+down 133 120
+up 133 120
+compose kai
+down 133 286
+up 133 286
+click 30 53
+compose ha
+down 10 341
+up 10 341
+click 30 219
+compose ma
+down 30 53
+up 30 53
+compose na
+click 30 53

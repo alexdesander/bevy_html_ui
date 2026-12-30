@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 4px; width: 180px; color: #333 } .a::before { content: "xx "; color: red } .a::after { content: "yy"; background: #08f; color: white; padding: 0 4px; border-radius: 4px } .q::before { content: "q"; position: relative; top: 4px; color: green } .ib::after { content: "ib"; display: inline-block; border: 2px solid red; padding: 2px; background: #eee } .u::after { content: "u"; color: #08f } .u::before { content: "v"; display: inline-block }
+</style>
+</head>
+<body>
+<p class="a">ab</p>
+<p class="q">cd</p>
+<p class="ib">ef</p>
+<p class="u">gh</p>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A transition on ::before started by a class on its element: values of the pseudo-element over time and the events, which carry ::before. -->
+<html><head>
+<style>
+html, body { width: 800px; }
+body { margin: 0; }
+#a { width: 20px; height: 20px; }
+#a::before { content: ""; display: block; width: 10px; height: 10px; background-color: rgb(0, 0, 0); transition: background-color 400ms linear; }
+#a.on::before { background-color: rgb(255, 0, 0); }
+</style>
+</head><body>
+<div id="a"></div>
+</body></html>

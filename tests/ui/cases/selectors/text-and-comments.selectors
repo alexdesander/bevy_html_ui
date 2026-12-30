@@ -1,0 +1,7 @@
+span:first-child
+span:last-child
+span + span
+span:first-child + span
+div > :nth-child(2)
+span:nth-last-child(1)
+p:empty

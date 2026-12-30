@@ -1,0 +1,36 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 183
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np { margin: 0 0 4px } .i::before { content: \"\" } .b::before { content: \"\"; display: block; height: 7px } .p::before { content: \"\"; padding: 0 6px; border-left: 2px solid } .n::after { content: \"\"; display: inline-block; width: 9px; height: 9px } .sp::before { content: \" \" } .clear::after { content: \"\"; display: block }\n"
+    "\n"
+  "\n"
+  body @ 0 4 800 175
+    "\n"
+    p.i @ 0 4 800 0
+    "\n"
+    p.b @ 0 4 800 7
+    "\n"
+    p.p @ 0 15 800 20
+    "\n"
+    p.p @ 0 39 800 20
+      "x" @ 14 39 20 20
+    "\n"
+    p.n @ 0 63 800 20
+    "\n"
+    p.n @ 0 87 800 20
+      "x" @ 0 87 20 20
+    "\n"
+    p.sp @ 0 111 800 0
+    "\n"
+    p.sp @ 0 111 800 20
+      "x" @ 0 111 20 20
+    "\n"
+    p.clear @ 0 135 800 20
+      b @ 0 135 20 20
+        "y" @ 0 135 20 20
+    "\n"
+    p.i @ 0 159 800 20
+      "x" @ 0 159 20 20
+    "\n\n\n"

@@ -1,0 +1,43 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 782 1500
+  head
+    "\n"
+    style
+      "\nhtml { overflow: scroll; }\nbody { margin: 0; }\nbody::-webkit-scrollbar { width: 18px; height: 11px; }\n.fill { width: 1500px; height: 1500px; background: #888; }\n"
+    "\n"
+  body @ 0 0 782 1500
+    "\n"
+    div.fill @ 0 0 1500 1500
+    "\n\n"
+at 790 595:
+at 790 100:
+at 100 595:
+at 781 588: 0/1/1 0/1 0
+at 780 588: 0/1/1 0/1 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 790 595:
+  point 790 100:
+  point 100 595:
+  point 781 588: 0/1/1 0/1 0
+  point 780 588: 0/1/1 0/1 0
+- scroll html 100 150
+  event scroll document
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset viewport 100 150
+  point 790 595:
+  point 790 100:
+  point 100 595:
+  point 781 588: 0/1/1 0
+  point 780 588: 0/1/1 0

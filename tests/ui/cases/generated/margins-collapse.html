@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 10px 0 } .a::before { content: ""; display: block; margin: 20px 0 } .b::before { content: "x"; display: block; margin-top: 30px } .c::after { content: ""; display: block; height: 2px; margin-bottom: 25px } .m::before { content: "" }
+</style>
+</head>
+<body>
+<p class="a">a</p>
+<p class="b">b</p>
+<p class="c">c</p>
+<div class="m"><p>m</p></div>
+<p>e</p>
+</body>
+</html>

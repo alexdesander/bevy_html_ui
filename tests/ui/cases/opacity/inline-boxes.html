@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!-- Inline elements that fade, without anything of their own, around no text on a line. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/30px Ahem; width: 100px; }
+span { opacity: 0.5; }
+</style>
+</head><body>
+<p>aaa <span id="a"><br></span>b</p><p>aa<span id="b"></span>bbb</p><p>aaaa <span id="c"> <b>bbbb</b></span></p><div><span id="d">a<div>b</div></span></div><p><span id="e"><i style="display: inline-block; width: 90px"></i> <i style="display: inline-block; width: 90px"></i></span></p>
+</body></html>

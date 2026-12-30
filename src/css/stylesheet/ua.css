@@ -1,0 +1,273 @@
+/* The default stylesheet: what Chromium's gives the supported elements, as
+   far as this crate's properties go. `li` is `display: list-item` in Chromium
+   and `hr` has `border-style: inset`; this crate lacks both and uses `block`
+   and `solid`. */
+
+html, body, div, p, h1, h2, h3, h4, h5, h6, ul, ol, li, hr, section, header,
+footer, nav, main, article, aside {
+  display: block;
+}
+
+head, title, style, link, meta, script, [hidden] {
+  display: none;
+}
+
+body {
+  margin: 8px;
+}
+
+p {
+  margin: 1em 0;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin: 0.83em 0;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 1.17em;
+  margin: 1em 0;
+  font-weight: bold;
+}
+
+h4 {
+  margin: 1.33em 0;
+  font-weight: bold;
+}
+
+h5 {
+  font-size: 0.83em;
+  margin: 1.67em 0;
+  font-weight: bold;
+}
+
+h6 {
+  font-size: 0.67em;
+  margin: 2.33em 0;
+  font-weight: bold;
+}
+
+ul, ol {
+  margin: 1em 0;
+  padding-left: 40px;
+}
+
+:is(ul, ol) :is(ul, ol) {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+hr {
+  color: gray;
+  border-style: solid;
+  border-width: 1px;
+  margin: 0.5em auto;
+  overflow: hidden;
+}
+
+img {
+  overflow: clip;
+}
+
+a[href] {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+b, strong {
+  font-weight: bolder;
+}
+
+i, em {
+  font-style: italic;
+}
+
+u {
+  text-decoration: underline;
+}
+
+s {
+  text-decoration: line-through;
+}
+
+small {
+  font-size: smaller;
+}
+
+/* Form controls: Chromium's box model, recorded, with `solid` for the
+   `inset` and `outset` borders of fields and buttons. Their default look is
+   painted by this crate, not drawn from these colors. They take the default
+   family, as only loaded fonts exist, and Chromium's control font size. */
+
+input, textarea, button, select {
+  display: inline-block;
+  appearance: auto;
+  font-family: initial;
+  font-size: 13.333333px;
+  font-weight: normal;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-align: start;
+  color: black;
+  cursor: default;
+}
+
+input, textarea {
+  padding: 1px 2px;
+  border: 2px solid rgb(118, 118, 118);
+  background-color: white;
+  cursor: text;
+}
+
+/* Recorded: a text field clips its line, whatever an author says. */
+input:not([type=checkbox i]):not([type=radio i]):not([type=range i]) {
+  overflow: clip !important;
+}
+
+/* Recorded: an input whose type Rust sets to `hidden` (markup cannot) shows
+   nothing, whatever an author says. */
+input[type=hidden i] {
+  display: none !important;
+}
+
+textarea {
+  padding: 2px;
+  border-width: 1px;
+  white-space: pre-wrap;
+  overflow: auto;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgb(117, 117, 117);
+}
+
+input::placeholder {
+  white-space: pre;
+}
+
+input[type=checkbox i], input[type=radio i] {
+  box-sizing: border-box;
+  margin: 3px 3px 3px 4px;
+  padding: 0;
+  border: initial;
+  background-color: initial;
+  cursor: default;
+}
+
+input[type=radio i] {
+  margin: 3px 3px 0 5px;
+  border-radius: 50%;
+}
+
+input[type=range i] {
+  margin: 2px;
+  padding: 0;
+  border: initial;
+  color: rgb(157, 150, 142);
+  cursor: default;
+}
+
+input[type=range i]::-webkit-slider-runnable-track {
+  display: block;
+  box-sizing: border-box;
+}
+
+input[type=range i]::-webkit-slider-thumb {
+  appearance: auto;
+  display: block;
+  box-sizing: border-box;
+}
+
+button {
+  box-sizing: border-box;
+  padding: 1px 6px;
+  border: 2px solid;
+  background-color: rgb(239, 239, 239);
+  text-align: center;
+}
+
+select {
+  box-sizing: border-box;
+  border: 1px solid rgb(118, 118, 118);
+  border-radius: 0;
+  background-color: rgb(239, 239, 239);
+  white-space: pre;
+  align-items: center;
+}
+
+/* Options of a select with `appearance: base-select` take the box model
+   of Chromium's customizable select instead (recorded), which the cascade
+   gives them. */
+option {
+  display: block;
+  padding: 0 2px 1px;
+  min-height: 1.2em;
+  white-space: nowrap;
+}
+
+/* The picker of a select, recorded from Chromium's customizable select. */
+
+select::picker(select) {
+  display: block;
+  box-sizing: border-box;
+  border: 1px solid;
+  padding: 0;
+  background-color: white;
+  overflow-y: auto;
+  white-space: normal;
+}
+
+/* The arrow of a select with `appearance: base-select`, at the end of its
+   line; this crate draws it, as wide as Chromium's glyph (see the cascade), in
+   a line of its own as high as the glyph's. */
+
+select::picker-icon {
+  content: "\a0";
+  display: block;
+  margin-left: auto;
+}
+
+option::checkmark {
+  content: "\2713";
+}
+
+option:not(:checked)::checkmark {
+  visibility: hidden;
+}
+
+progress {
+  appearance: auto;
+  box-sizing: border-box;
+  display: inline-block;
+  width: 10em;
+  height: 1em;
+}
+
+progress::-webkit-progress-bar {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  background-color: gray;
+}
+
+progress::-webkit-progress-value {
+  display: block;
+  box-sizing: border-box;
+  height: 100%;
+  background-color: green;
+}
+
+label {
+  cursor: default;
+}

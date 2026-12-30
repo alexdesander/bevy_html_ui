@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select whose options hold spans: the pointer over a span in an open picker hovers the span and what holds it, inside the picker; beside the span, the option alone. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 20px; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="s"><option><span id="a">aa</span></option><option>b<span id="b"><b>bb</b></span></option></select>
+</body></html>

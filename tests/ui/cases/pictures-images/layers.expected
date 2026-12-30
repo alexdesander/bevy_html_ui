@@ -1,0 +1,26 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 44px; height: 44px; background-color: #ddd }\n#b0 { left: 4px; top: 4px; background: url(leaf.png) center no-repeat, linear-gradient(red, blue) }\n#b1 { left: 52px; top: 4px; background: linear-gradient(90deg, rgba(255,255,255,0.8), transparent), url(picture.png) 0 0 / cover }\n#b2 { left: 100px; top: 4px; background: url(tile.png) 0 0 no-repeat, url(wide.png) right bottom no-repeat, radial-gradient(yellow, green) }\n#b3 { left: 148px; top: 4px; background: url(leaf.png) space, #123 }\n#b4 { left: 4px; top: 52px; background: none, url(tile.png) 0 0 / 22px, url(wide.png) }\n#b5 { left: 52px; top: 52px; background: url(leaf.png) 0 0 / 22px round, url(checker.png) 0 0 / 22px; image-rendering: pixelated }\n#b6 { left: 100px; top: 52px; background: url(missing.png), url(tile.png), red }\n#b7 { left: 148px; top: 52px; background: url(leaf.png), url(leaf.png) 8px 8px, url(leaf.png) 4px 4px, #fff }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 4 4 44 44
+    "\n"
+    div#b1 @ 52 4 44 44
+    "\n"
+    div#b2 @ 100 4 44 44
+    "\n"
+    div#b3 @ 148 4 44 44
+    "\n"
+    div#b4 @ 4 52 44 44
+    "\n"
+    div#b5 @ 52 52 44 44
+    "\n"
+    div#b6 @ 100 52 44 44
+    "\n"
+    div#b7 @ 148 52 44 44
+    "\n\n\n"

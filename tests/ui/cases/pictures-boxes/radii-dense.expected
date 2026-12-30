@@ -1,0 +1,21 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; box-sizing: border-box; border-style: solid; }\n#a { left: 5px; top: 5px; width: 90px; height: 80px; border-width: 2px 14px 10px 4px; border-radius: 6px 20px 30px 14px / 12px 10px 24px 40px; border-color: #369; }\n#b { left: 105px; top: 5px; width: 90px; height: 80px; border-width: 10px 3px 6px 16px; border-radius: 60px 30px 70px 50px; border-color: #666 #777 #888 #777; }\n#c { left: 5px; top: 95px; width: 60px; height: 100px; border-width: 8px; border-radius: 50%; border-color: #c60; }\n#d { left: 75px; top: 95px; width: 70px; height: 60px; border-width: 12px 2px; border-radius: 200px 20px; border-color: rgb(0 0 255 / 50%); background: rgb(255 0 0 / 50%); }\n#e { left: 75px; top: 165px; width: 120px; height: 30px; border-width: 0; border-radius: 15px / 10px; background: #080; }\n#f { left: 155px; top: 95px; width: 40px; height: 60px; border-width: 1px; border-radius: 8px; border-color: #000; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#a @ 5 5 90 80
+    "\n"
+    div#b @ 105 5 90 80
+    "\n"
+    div#c @ 5 95 60 100
+    "\n"
+    div#d @ 75 95 70 60
+    "\n"
+    div#e @ 75 165 120 30
+    "\n"
+    div#f @ 155 95 40 60
+    "\n\n"

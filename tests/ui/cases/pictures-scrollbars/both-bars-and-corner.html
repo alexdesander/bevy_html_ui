@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Group pictures-scrollbars: scrollbars styled with ::-webkit-scrollbar, in pictures. A horizontal bar alone, both bars with the corner between them scrolled on both axes, and bars hidden by display: none. -->
+<html><head>
+<style>
+body { background: #fff; }
+div.s { position: absolute; width: 80px; height: 80px; overflow: scroll; background: #ffe; }
+.s div { width: 240px; height: 200px; }
+.s::-webkit-scrollbar { width: 12px; height: 12px; background: #9b9; }
+.s::-webkit-scrollbar-track { background: #ddd; }
+.s::-webkit-scrollbar-thumb { background: #258; border-radius: 4px; }
+.s::-webkit-scrollbar-corner { background: #a33; }
+#a { left: 10px; top: 10px; overflow-y: hidden; }
+#b { left: 110px; top: 10px; }
+#c { left: 10px; top: 110px; }
+#c::-webkit-scrollbar { display: none; }
+#d { left: 110px; top: 110px; }
+#d::-webkit-scrollbar-track { background: transparent; }
+</style>
+</head><body>
+<div class="s" id="a"><div></div></div>
+<div class="s" id="b"><div></div></div>
+<div class="s" id="c"><div></div></div>
+<div class="s" id="d"><div></div></div>
+</body></html>

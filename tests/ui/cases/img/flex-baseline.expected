@@ -1,0 +1,52 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 362
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; align-items: baseline; margin-bottom: 5px; }\n"
+    "\n"
+  body @ 0 0 400 362
+    "\n"
+    div.f @ 0 0 400 52
+      span @ 0 32 20 20
+        "a" @ 0 32 20 20
+      img [src="picture.png"] @ 20 0 64 48
+      img [src="wide.png"] @ 84 40 24 8
+    "\n"
+    div.f @ 0 57 400 40
+      span [style="font-size: 40px"] @ 0 57 40 40
+        "a" @ 0 57 40 40
+      img [src="wide.png" style="padding: 5px; margin-bottom: 7px"] @ 40 71 34 18
+      img [src="picture.png" style="height: 30px"] @ 74 59 40 30
+    "\n"
+    div @ 0 102 400 52
+      "a" @ 0 134 20 20
+      span [style="display: inline-flex"] @ 20 102 84 48
+        img [src="picture.png"] @ 20 102 64 48
+        "b" @ 84 102 20 20
+      "c" @ 104 134 20 20
+    "\n"
+    div @ 0 154 400 52
+      "a" @ 0 186 20 20
+      span [style="display: inline-block"] @ 20 154 64 52
+        img [src="picture.png"] @ 20 154 64 48
+      "c" @ 84 186 20 20
+      span [style="display: inline-block"] @ 104 154 64 48
+        img [src="picture.png" style="display: block"] @ 104 154 64 48
+    "\n"
+    div @ 0 206 400 40
+      "a" @ 0 214 20 20
+      span [style="display: inline-flex"] @ 20 222 24 8
+        img [src="wide.png"] @ 20 222 24 8
+      span [style="display: inline-flex; align-items: center; height: 40px"] @ 44 206 24 40
+        img [src="wide.png"] @ 44 222 24 8
+    "\n"
+    div @ 0 246 400 116
+      "a" @ 0 294 20 20
+      span [style="display: inline-block"] @ 20 294 64 68
+        "b" @ 20 294 20 20
+        img [src="picture.png" style="display: block"] @ 20 314 64 48
+      span [style="display: inline-block; width: 50px"] @ 84 246 50 68
+        img [src="picture.png" style="display: block"] @ 84 246 64 48
+        "b" @ 84 294 20 20
+    "\n\n"

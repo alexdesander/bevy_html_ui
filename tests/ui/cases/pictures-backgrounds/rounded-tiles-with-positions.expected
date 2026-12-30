@@ -1,0 +1,49 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 41px; height: 25px; }\n#d0 { left: 2.0px; top: 2.0px; width: 41px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 50% / 8.6px 7px round, #ccc; }\n#d1 { left: 51.3px; top: 2.3px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 50% / 8.6px 7px round, #ccc; }\n#d2 { left: 100.6px; top: 2.6px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 50% / 8.6px 7px round, #ccc; }\n#d3 { left: 149.0px; top: 2.0px; width: 46px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 50% / 8.6px 7px round, #ccc; }\n#d4 { left: 2.0px; top: 35.0px; width: 41px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 100% 37% / 8.6px 7px round, #ccc; }\n#d5 { left: 51.3px; top: 35.3px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 100% 37% / 8.6px 7px round, #ccc; }\n#d6 { left: 100.6px; top: 35.6px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 100% 37% / 8.6px 7px round, #ccc; }\n#d7 { left: 149.0px; top: 35.0px; width: 46px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 100% 37% / 8.6px 7px round, #ccc; }\n#d8 { left: 2.0px; top: 68.0px; width: 41px; background: linear-gradient(125deg, #f00 45%, #00f 45%) right 3px bottom 5px / 9px 6px round, #ccc; }\n#d9 { left: 51.3px; top: 68.3px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) right 3px bottom 5px / 9px 6px round, #ccc; }\n#d10 { left: 100.6px; top: 68.6px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) right 3px bottom 5px / 9px 6px round, #ccc; }\n#d11 { left: 149.0px; top: 68.0px; width: 46px; background: linear-gradient(125deg, #f00 45%, #00f 45%) right 3px bottom 5px / 9px 6px round, #ccc; }\n#d12 { left: 2.0px; top: 101.0px; width: 41px; background: linear-gradient(125deg, #f00 45%, #00f 45%) calc(50% + 2px) 0 / 30% 40% round, #ccc; }\n#d13 { left: 51.3px; top: 101.3px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) calc(50% + 2px) 0 / 30% 40% round, #ccc; }\n#d14 { left: 100.6px; top: 101.6px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) calc(50% + 2px) 0 / 30% 40% round, #ccc; }\n#d15 { left: 149.0px; top: 101.0px; width: 46px; background: linear-gradient(125deg, #f00 45%, #00f 45%) calc(50% + 2px) 0 / 30% 40% round, #ccc; }\n#d16 { left: 2.0px; top: 134.0px; width: 41px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 100% / 8.6px auto round, #ccc; }\n#d17 { left: 51.3px; top: 134.3px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 100% / 8.6px auto round, #ccc; }\n#d18 { left: 100.6px; top: 134.6px; width: 41.8px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 100% / 8.6px auto round, #ccc; }\n#d19 { left: 149.0px; top: 134.0px; width: 46px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 50% 100% / 8.6px auto round, #ccc; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 2 2 41 25
+    "\n"
+    div#d1 @ 51.296875 2.296875 41.796875 25
+    "\n"
+    div#d2 @ 100.59375 2.59375 41.796875 25
+    "\n"
+    div#d3 @ 149 2 46 25
+    "\n"
+    div#d4 @ 2 35 41 25
+    "\n"
+    div#d5 @ 51.296875 35.296875 41.796875 25
+    "\n"
+    div#d6 @ 100.59375 35.59375 41.796875 25
+    "\n"
+    div#d7 @ 149 35 46 25
+    "\n"
+    div#d8 @ 2 68 41 25
+    "\n"
+    div#d9 @ 51.296875 68.296875 41.796875 25
+    "\n"
+    div#d10 @ 100.59375 68.59375 41.796875 25
+    "\n"
+    div#d11 @ 149 68 46 25
+    "\n"
+    div#d12 @ 2 101 41 25
+    "\n"
+    div#d13 @ 51.296875 101.296875 41.796875 25
+    "\n"
+    div#d14 @ 100.59375 101.59375 41.796875 25
+    "\n"
+    div#d15 @ 149 101 46 25
+    "\n"
+    div#d16 @ 2 134 41 25
+    "\n"
+    div#d17 @ 51.296875 134.296875 41.796875 25
+    "\n"
+    div#d18 @ 100.59375 134.59375 41.796875 25
+    "\n"
+    div#d19 @ 149 134 46 25
+    "\n\n"

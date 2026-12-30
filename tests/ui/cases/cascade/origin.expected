@@ -1,0 +1,68 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | display: block
+  | margin-top: 0px
+  | margin-left: 0px
+  | padding-left: 0px
+  | font-size: 16px
+  | font-weight: 400
+  head
+    | display: none
+    | margin-top: 0px
+    | margin-left: 0px
+    | padding-left: 0px
+    | font-size: 16px
+    | font-weight: 400
+    "\n"
+    style
+      | display: none
+      | margin-top: 0px
+      | margin-left: 0px
+      | padding-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      "\np { margin: 0 2px; } ul { padding-left: 0; } h1 { font-size: 10px; font-weight: normal; }\n"
+    "\n"
+  body
+    | display: block
+    | margin-top: 8px
+    | margin-left: 8px
+    | padding-left: 0px
+    | font-size: 16px
+    | font-weight: 400
+    "\n"
+    p#a
+      | display: block
+      | margin-top: 0px
+      | margin-left: 2px
+      | padding-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+      "p"
+    "\n"
+    ul
+      | display: block
+      | margin-top: 16px
+      | margin-left: 0px
+      | padding-left: 0px
+      | font-size: 16px
+      | font-weight: 400
+    "\n"
+    h1
+      | display: block
+      | margin-top: 6.7px
+      | margin-left: 0px
+      | padding-left: 0px
+      | font-size: 10px
+      | font-weight: 400
+      "h1"
+    "\n"
+    h2
+      | display: block
+      | margin-top: 19.92px
+      | margin-left: 0px
+      | padding-left: 0px
+      | font-size: 24px
+      | font-weight: 700
+      "h2"
+    "\n\n"

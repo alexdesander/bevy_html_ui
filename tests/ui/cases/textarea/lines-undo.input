@@ -1,0 +1,17 @@
+focus #t
+type abc
+key Enter
+type def
+key Enter
+type ghi
+key Ctrl+z
+key Ctrl+z
+key Ctrl+z
+key Ctrl+y
+key Ctrl+y
+key Ctrl+y
+key Ctrl+Home
+key Enter
+type xy
+key Ctrl+z
+key Ctrl+z

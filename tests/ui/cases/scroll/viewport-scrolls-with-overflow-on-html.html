@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- Group scroll: scroll containers laid out with classic scrollbars. overflow: auto on html makes the viewport scroll: its vertical scrollbar takes 15 px from the initial containing block once the content is taller than the window, and a fixed box is placed against what is left. -->
+<html><head>
+<style>
+html { overflow: auto; }
+body { margin: 0; }
+.tall { height: 1000px; background: #888; }
+.fix { position: fixed; right: 0; top: 0; width: 30px; height: 30px; background: #c00; }
+.pct { width: 50%; height: 20px; background: #444; }
+</style>
+</head><body>
+<div class="pct"></div><div class="tall"></div><div class="fix"></div>
+</body></html>

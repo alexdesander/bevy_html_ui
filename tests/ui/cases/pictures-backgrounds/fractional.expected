@@ -1,0 +1,27 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 50px; height: 40px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(90deg, #f00, #00f); left: 5.4px; width: 50.4px; }\n#d1 { left: 67px; top: 5px; background: linear-gradient(90deg, #f00, #00f) no-repeat 3.3px 2.6px / 20.4px 20.6px; margin: 0.3px; }\n#d2 { left: 129px; top: 5px; background: linear-gradient(90deg, #f00, #00f) no-repeat 3.5px 2.5px / 20.6px 20.4px; margin: 0.6px; }\n#d3 { left: 5px; top: 57px; background: linear-gradient(90deg, #0a0, #00f) no-repeat 50% 50% / 33.3% 33.3%; width: 50.4px; }\n#d4 { left: 67px; top: 57px; background: linear-gradient(90deg, #f80, #00f) no-repeat 100% 100% / 50% 50%; width: 50.6px; height: 30.5px; }\n#d5 { left: 129px; top: 57px; background: linear-gradient(90deg, #f00, #00f) no-repeat -3.3px -2.2px / 20.5px 20.5px; }\n#d6 { left: 5px; top: 109px; background: linear-gradient(#08f, #f00) no-repeat 0.4px 0.4px / 0.4px 100%; }\n#d7 { left: 67px; top: 109px; background: linear-gradient(#f00, #00f) content-box no-repeat; padding: 3.3px 4.6px; width: 30.4px; height: 20.3px; }\n#d8 { left: 129px; top: 109px; background: #0a8 content-box; padding: 3.3px 4.6px; width: 30.4px; height: 20.3px; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5.390625 5 50.390625 40
+    "\n"
+    div#d1 @ 67.296875 5.296875 50 40
+    "\n"
+    div#d2 @ 129.59375 5.59375 50 40
+    "\n"
+    div#d3 @ 5 57 50.390625 40
+    "\n"
+    div#d4 @ 67 57 50.59375 30.5
+    "\n"
+    div#d5 @ 129 57 50 40
+    "\n"
+    div#d6 @ 5 109 50 40
+    "\n"
+    div#d7 @ 67 109 39.578125 26.890625
+    "\n"
+    div#d8 @ 129 109 39.578125 26.890625
+    "\n\n"

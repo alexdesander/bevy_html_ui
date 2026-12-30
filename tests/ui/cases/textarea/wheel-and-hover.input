@@ -1,0 +1,17 @@
+move 20 20
+focus #t
+key ArrowRight
+key ArrowRight
+key ArrowRight
+key ArrowRight
+key ArrowRight
+key ArrowRight
+wheel 20 20 0 -100
+move 300 300
+move 20 20
+type f
+wheel 20 20 0 -100
+key ArrowLeft
+move 20 60
+wheel 20 60 0 100
+move 300 300

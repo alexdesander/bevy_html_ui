@@ -1,0 +1,13 @@
+focus #t
+type abc
+key Enter
+type d
+key Backspace
+key Backspace
+key ArrowLeft
+key Enter
+key ArrowLeft
+key Delete
+focus #r
+key Enter
+type x

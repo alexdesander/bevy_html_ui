@@ -1,0 +1,51 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 224
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px Ahem; }\ndiv { margin: 4px 0; }\ninput, progress, button { display: inline; font: 20px Ahem; }\n.pad { padding: 3px 7px; margin: 2px 5px; border: 3px solid; }\n.wide { width: 60px; height: 30px; }\n"
+    "\n"
+  body @ 0 4 800 216
+    "\n"
+    div @ 0 4 800 26
+      "a " @ 0 15 20 10
+      input [size="3" value="b c d e f"] @ 20 4 68 26
+      " b " @ 88 15 30 10
+      input [size="2" type="password" value="xyz"] @ 118 4 48 26
+      " c" @ 166 15 20 10
+    "\n"
+    div @ 0 34 800 36
+      "a " @ 0 50 20 10
+      input.pad [placeholder="pp qq" size="2"] @ 25 36 60 32
+      " " @ 90 50 10 10
+      input.wide [value="w"] @ 100 34 68 36
+      " b" @ 168 50 20 10
+    "\n"
+    div @ 0 74 800 36
+      "a " @ 0 99 20 10
+      input [type="checkbox"] @ 24 94 13 13
+      " b " @ 40 99 30 10
+      input [checked="" type="radio"] @ 75 94 13 13
+      " c " @ 91 99 30 10
+      input.wide [type="checkbox"] @ 125 77 60 30
+    "\n"
+    div @ 0 114 800 46
+      "a " @ 0 150 20 10
+      input [type="range"] @ 22 142 129 16
+      " b " @ 153 150 30 10
+      input.pad.wide [type="range"] @ 188 116 80 42
+      " c" @ 273 150 20 10
+    "\n"
+    div @ 0 164 800 26
+      "a " @ 0 175 20 10
+      progress [value="0.5"] @ 20 167 200 20
+      " c " @ 220 175 30 10
+      button @ 250 164 36 26
+        "z" @ 258 167 20 20
+    "\n"
+    div @ 0 194 800 26
+      span [style="text-decoration: underline"] @ 0 205 448 10
+        "u " @ 0 205 20 10
+        input [value="dd"] @ 20 194 408 26
+        " v" @ 428 205 20 10
+    "\n\n"

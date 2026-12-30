@@ -1,0 +1,8 @@
+class #p +on
+class #q +on
+class #r +on
+wait 250
+wait 250
+wait 100
+wait 400
+wait 1000

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- An animation gives the parent display: none from 30% to 60%: the samples that see it cancel the child's animation, which shows its start while hidden, and the first that shows the parent again starts it anew. -->
+<html><head>
+<style>
+@keyframes blink { 0%, 25% { display: block; } 30%, 60% { display: none; } 65%, 100% { display: block; } }
+@keyframes grow { from { width: 0px; } to { width: 100px; } }
+html, body, #p { width: 800px; }
+body { margin: 0; }
+div { height: 5px; }
+#p { animation: blink 1s linear; }
+#c { width: 50px; animation: grow 1s linear; }
+</style>
+</head><body>
+<div id="p"><div id="c"></div></div>
+</body></html>

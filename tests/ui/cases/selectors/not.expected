@@ -1,0 +1,43 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    ul
+      li.a
+        "1"
+      li
+        "2"
+      li.b
+        "3"
+    "\n"
+    p
+      "x"
+    "\n\n"
+? li:not(.a)
+0/1/1/1
+0/1/1/2
+? li:not(.a, .b)
+0/1/1/1
+? li:not(:first-child)
+0/1/1/1
+0/1/1/2
+? :not(li)
+0
+0/0
+0/1
+0/1/1
+0/1/3
+? body > :not(ul)
+0/1/3
+? li:not(ul > li)
+? li:not(:not(.a))
+0/1/1/0
+? p:not(div p)
+0/1/3
+? :not()
+! invalid
+? li:not(::before)
+! invalid
+? li:not(.a, :unknown)
+! invalid

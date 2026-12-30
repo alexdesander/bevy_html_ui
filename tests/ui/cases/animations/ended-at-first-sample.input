@@ -1,0 +1,4 @@
+wait 10
+class #g +late2
+class #f +late
+wait 10

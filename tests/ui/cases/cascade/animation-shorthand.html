@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- What `animation` sets: names against keywords, defaults, lists, and invalid values. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { animation: spin; }
+#p1 { animation: spin 1s; }
+#p2 { animation: 1s spin; }
+#p3 { animation: spin 1s 2s; }
+#p4 { animation: spin 1s ease-in 2s infinite alternate both paused; }
+#p5 { animation: paused both alternate infinite 2s ease-in 1s spin; }
+#p6 { animation: none; }
+#p7 { animation: ease; }
+#p8 { animation: ease ease; }
+#p9 { animation: ease ease ease; }
+#p10 { animation: infinite; }
+#p11 { animation: infinite infinite; }
+#p12 { animation: forwards; }
+#p13 { animation: forwards forwards; }
+#p14 { animation: both forwards; }
+#p15 { animation: reverse; }
+#p16 { animation: reverse reverse; }
+#p17 { animation: paused; }
+#p18 { animation: paused paused; }
+#p19 { animation: running running; }
+#p20 { animation: normal; }
+#p21 { animation: normal normal; }
+#p22 { animation: normal normal normal; }
+#p23 { animation: none none; }
+#p24 { animation: spin, fade 2s; }
+#p25 { animation: spin 1s, none; }
+#p26 { animation: none, spin; }
+#p27 { animation: 2 spin; }
+#p28 { animation: spin 2; }
+#p29 { animation: spin 2.5 1s; }
+#p30 { animation: spin, ; }
+#p31 { animation: spin fade; }
+#p32 { animation: "spin" 1s; }
+#p33 { animation: initial; }
+#p34 { animation: default; }
+#p35 { animation: inherit 1s; }
+#p36 { animation: 1s 2s 3s; }
+#p37 { animation: linear spin; }
+#p38 { animation: spin linear; }
+#p39 { animation: steps(2) spin; }
+#p40 { animation: spin -1s; }
+#p41 { animation: spin 1s -1s; }
+#p42 { animation: auto spin; }
+#p43 { animation: spin auto; }
+#p44 { animation: none 1s; }
+#p45 { animation: 1s none; }
+#p46 { animation: infinite 1s infinite; }
+#p47 { animation-duration: 9s; animation: spin; }
+#p48 { animation: spin 1s; animation-delay: 3s, 4s; }
+#p49 { animation: a 1s, b 2s, c 3s; animation-iteration-count: 2, 3; }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+<p id="p24"></p>
+<p id="p25"></p>
+<p id="p26"></p>
+<p id="p27"></p>
+<p id="p28"></p>
+<p id="p29"></p>
+<p id="p30"></p>
+<p id="p31"></p>
+<p id="p32"></p>
+<p id="p33"></p>
+<p id="p34"></p>
+<p id="p35"></p>
+<p id="p36"></p>
+<p id="p37"></p>
+<p id="p38"></p>
+<p id="p39"></p>
+<p id="p40"></p>
+<p id="p41"></p>
+<p id="p42"></p>
+<p id="p43"></p>
+<p id="p44"></p>
+<p id="p45"></p>
+<p id="p46"></p>
+<p id="p47"></p>
+<p id="p48"></p>
+<p id="p49"></p>
+</body></html>

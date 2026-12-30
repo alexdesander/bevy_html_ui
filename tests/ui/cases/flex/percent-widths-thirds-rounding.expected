@@ -1,0 +1,35 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 105
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; width: 100px; }\n#f > div { width: 14.2857%; height: 5px; flex: none; }\n#g { display: flex; flex-wrap: wrap; width: 100px; justify-content: space-evenly; align-content: space-evenly; height: 100px; }\n#g > div { width: 11%; height: 13%; }\n"
+    "\n"
+  body @ 0 0 800 105
+    "\n"
+    div#f @ 0 0 100 5
+      "\n  "
+      div#a1 @ 0 0 14.28125 5
+      div#a2 @ 14.28125 0 14.28125 5
+      div#a3 @ 28.5625 0 14.28125 5
+      div#a4 @ 42.84375 0 14.28125 5
+      div#a5 @ 57.125 0 14.28125 5
+      div#a6 @ 71.40625 0 14.28125 5
+      div#a7 @ 85.6875 0 14.28125 5
+      "\n"
+    "\n"
+    div#g @ 0 5 100 100
+      "\n  "
+      div#b1 @ 0.09375 29.65625 11 13
+      div#b2 @ 11.1875 29.65625 11 13
+      div#b3 @ 22.296875 29.65625 11 13
+      div#b4 @ 33.390625 29.65625 11 13
+      div#b5 @ 44.5 29.65625 11 13
+      div#b6 @ 55.59375 29.65625 11 13
+      div#b7 @ 66.6875 29.65625 11 13
+      div#b8 @ 77.796875 29.65625 11 13
+      div#b9 @ 88.890625 29.65625 11 13
+      div#b10 @ 26 67.328125 11 13
+      div#b11 @ 63 67.328125 11 13
+      "\n"
+    "\n\n"

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select scaled twice around its center: its picker opens under the bounding box of the select as it shows, from its left edge, at least as wide, and is not scaled itself; the points hit the scaled select and the options under it. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 100px; top: 100px; margin: 0; width: 60px; height: 24px; font: inherit; transform: scale(2); }
+</style>
+</head><body>
+<select id="t"><option>aa</option><option>bb</option><option>cc</option></select>
+</body></html>

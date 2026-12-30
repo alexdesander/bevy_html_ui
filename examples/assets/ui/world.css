@@ -1,0 +1,50 @@
+@font-face { font-family: Adwaita; src: url(AdwaitaSans-Regular.ttf) }
+
+body {
+    font-family: Adwaita;
+    margin: 0;
+    font-size: 22px;
+    color: #eefbff;
+}
+
+.panel {
+    --accent: #73f5d6;
+    margin: 8px;
+    padding: 32px;
+    height: 488px;
+    box-sizing: border-box;
+    background: linear-gradient(155deg, #193c52f5, #0d1a32db);
+    border: 2px solid var(--accent);
+    border-radius: 22px;
+}
+
+.kicker {
+    font-size: 17px;
+    letter-spacing: 3px;
+    color: var(--accent);
+}
+
+h1 { margin: 10px 0 24px; font-size: 40px; }
+.caption { margin-top: 20px; }
+
+input, button {
+    display: block;
+    box-sizing: border-box;
+    margin: 10px 0 0;
+    width: 100%;
+    padding: 10px 16px;
+    background: #0b182c;
+    border: 2px solid #456780;
+    border-radius: 8px;
+    color: inherit;
+    font: inherit;
+}
+
+input { caret-color: var(--accent); cursor: text; }
+input::placeholder { color: #9fb5cd; }
+button { cursor: pointer; background: #254359; }
+button:hover, button:focus, input:focus { border-color: var(--accent); }
+.chosen { background: var(--accent); color: #0b182c; }
+.flight { --accent: #ffd594; text-align: center; }
+img { width: 190px; height: 190px; border-radius: 50%; }
+p { margin: 16px 0 22px; }

@@ -1,0 +1,147 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | ::before color: rgb(0, 0, 0)
+  | ::before font-size: 16px
+  | ::before text-align: start
+  | ::before margin-left: 0px
+  | ::before padding-left: 0px
+  | ::before border-left-width: 0px
+  | ::before border-left-color: rgb(0, 0, 0)
+  | ::before --x: 
+  | ::after color: rgb(0, 0, 0)
+  | ::after font-size: 16px
+  | ::after text-align: start
+  | ::after margin-left: 0px
+  | ::after padding-left: 0px
+  | ::after border-left-width: 0px
+  | ::after border-left-color: rgb(0, 0, 0)
+  | ::after --x: 
+  head
+    | ::before color: rgb(0, 0, 0)
+    | ::before font-size: 16px
+    | ::before text-align: start
+    | ::before margin-left: 0px
+    | ::before padding-left: 0px
+    | ::before border-left-width: 0px
+    | ::before border-left-color: rgb(0, 0, 0)
+    | ::before --x: 
+    | ::after color: rgb(0, 0, 0)
+    | ::after font-size: 16px
+    | ::after text-align: start
+    | ::after margin-left: 0px
+    | ::after padding-left: 0px
+    | ::after border-left-width: 0px
+    | ::after border-left-color: rgb(0, 0, 0)
+    | ::after --x: 
+    "\n"
+    style
+      | ::before color: rgb(0, 0, 0)
+      | ::before font-size: 16px
+      | ::before text-align: start
+      | ::before margin-left: 0px
+      | ::before padding-left: 0px
+      | ::before border-left-width: 0px
+      | ::before border-left-color: rgb(0, 0, 0)
+      | ::before --x: 
+      | ::after color: rgb(0, 0, 0)
+      | ::after font-size: 16px
+      | ::after text-align: start
+      | ::after margin-left: 0px
+      | ::after padding-left: 0px
+      | ::after border-left-width: 0px
+      | ::after border-left-color: rgb(0, 0, 0)
+      | ::after --x: 
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np { color: rgb(1, 2, 3); font-size: 10px; text-align: center; margin-left: 4px; --x: 7px } p::before { content: \"a\"; font-size: 2em; padding-left: 1em; border-left: 1px solid } p::after { content: \"b\"; color: inherit; margin-left: inherit; padding-left: var(--x); --x: 9px; text-align: initial } div { color: blue } div::before { content: \"c\" }\n"
+    "\n"
+  "\n"
+  body
+    | ::before color: rgb(0, 0, 0)
+    | ::before font-size: 20px
+    | ::before text-align: start
+    | ::before margin-left: 0px
+    | ::before padding-left: 0px
+    | ::before border-left-width: 0px
+    | ::before border-left-color: rgb(0, 0, 0)
+    | ::before --x: 
+    | ::after color: rgb(0, 0, 0)
+    | ::after font-size: 20px
+    | ::after text-align: start
+    | ::after margin-left: 0px
+    | ::after padding-left: 0px
+    | ::after border-left-width: 0px
+    | ::after border-left-color: rgb(0, 0, 0)
+    | ::after --x: 
+    "\n"
+    p
+      | ::before color: rgb(1, 2, 3)
+      | ::before font-size: 20px
+      | ::before text-align: center
+      | ::before margin-left: 0px
+      | ::before padding-left: 20px
+      | ::before border-left-width: 1px
+      | ::before border-left-color: rgb(1, 2, 3)
+      | ::before --x: 7px
+      | ::after color: rgb(1, 2, 3)
+      | ::after font-size: 10px
+      | ::after text-align: start
+      | ::after margin-left: 4px
+      | ::after padding-left: 9px
+      | ::after border-left-width: 0px
+      | ::after border-left-color: rgb(1, 2, 3)
+      | ::after --x: 9px
+      "t"
+      b
+        | ::before color: rgb(1, 2, 3)
+        | ::before font-size: 10px
+        | ::before text-align: center
+        | ::before margin-left: 0px
+        | ::before padding-left: 0px
+        | ::before border-left-width: 0px
+        | ::before border-left-color: rgb(1, 2, 3)
+        | ::before --x: 7px
+        | ::after color: rgb(1, 2, 3)
+        | ::after font-size: 10px
+        | ::after text-align: center
+        | ::after margin-left: 0px
+        | ::after padding-left: 0px
+        | ::after border-left-width: 0px
+        | ::after border-left-color: rgb(1, 2, 3)
+        | ::after --x: 7px
+        "u"
+    "\n"
+    div
+      | ::before color: rgb(0, 0, 255)
+      | ::before font-size: 20px
+      | ::before text-align: start
+      | ::before margin-left: 0px
+      | ::before padding-left: 0px
+      | ::before border-left-width: 0px
+      | ::before border-left-color: rgb(0, 0, 255)
+      | ::before --x: 
+      | ::after color: rgb(0, 0, 255)
+      | ::after font-size: 20px
+      | ::after text-align: start
+      | ::after margin-left: 0px
+      | ::after padding-left: 0px
+      | ::after border-left-width: 0px
+      | ::after border-left-color: rgb(0, 0, 255)
+      | ::after --x: 
+      span
+        | ::before color: rgb(0, 0, 255)
+        | ::before font-size: 20px
+        | ::before text-align: start
+        | ::before margin-left: 0px
+        | ::before padding-left: 0px
+        | ::before border-left-width: 0px
+        | ::before border-left-color: rgb(0, 0, 255)
+        | ::before --x: 
+        | ::after color: rgb(0, 0, 255)
+        | ::after font-size: 20px
+        | ::after text-align: start
+        | ::after margin-left: 0px
+        | ::after padding-left: 0px
+        | ::after border-left-width: 0px
+        | ::after border-left-color: rgb(0, 0, 255)
+        | ::after --x: 
+        "s"
+    "\n\n\n"

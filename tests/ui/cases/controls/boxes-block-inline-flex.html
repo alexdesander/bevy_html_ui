@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- Group controls: form controls with Chromium's box model. Every control in inline, block and flex layout, with default and author sizes and fonts. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+body { margin: 0; }
+input, button, select { font-family: Ahem; }
+div { margin: 4px 0; }
+.block > * { display: block; }
+.flex { display: flex; align-items: flex-start; }
+.sized { width: 50px; height: 30px; }
+.big { font-size: 20px; }
+</style>
+</head><body>
+<div><input><input size="5"><input type="password" value="ab"><input placeholder="abc"><button>ab</button></div>
+<div><input type="checkbox"><input type="checkbox" checked><input type="radio"><input type="range"><progress value="1" max="4"></progress><label>lab</label></div>
+<div><select><option>xx</option><option>xxxx</option></select><select style="appearance: none"><option>xx</option><option>xxxx</option></select><select><option></option></select></div>
+<div class="block"><input><button>ab</button><input type="checkbox"><input type="range"><progress></progress><select><option>x</option></select></div>
+<div class="flex"><input><button>ab</button><input type="radio"><input type="range"><progress></progress><select><option>x</option></select></div>
+<div><input class="sized"><button class="sized">ab</button><input type="checkbox" class="sized"><input type="range" class="sized"><progress class="sized"></progress></div>
+<div class="big"><input class="big"><button class="big">ab</button><input type="checkbox" style="appearance: none"><input type="radio" style="appearance: none; width: 10px; height: 10px; border: 1px solid"></div>
+</body></html>

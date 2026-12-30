@@ -1,0 +1,5 @@
+focus #t
+key End
+compose xyz
+click 28 15
+key Backspace

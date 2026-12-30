@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Group positioned: relative, absolute and fixed positioning. Cases hold no text; every size comes from CSS. -->
+<html><head>
+<style>
+body { margin: 0; }
+#f { display: flex; position: relative; width: 300px; height: 200px; justify-content: space-between; align-items: flex-end; }
+#f > div { position: absolute; width: 40px; height: 20px; }
+#b { align-self: center; }
+#c { align-self: flex-start; margin: 5px 7px; }
+#d { align-self: stretch; height: auto; }
+#e { margin: auto; }
+#g { display: flex; position: relative; width: 300px; height: 100px; justify-content: space-around; align-items: center; }
+#h { position: absolute; width: 40px; height: 20px; }
+#i { position: absolute; width: 40px; height: 20px; left: 5px; }
+#j { position: absolute; width: 40px; height: 20px; top: 5px; }
+#k { display: flex; position: relative; width: 300px; height: 100px; justify-content: space-evenly; flex-direction: column; align-items: center; }
+#l { position: absolute; width: 40px; height: 20px; }
+</style>
+</head><body>
+<div id="f">
+  <div id="a"></div>
+  <div id="b"></div>
+  <div id="c"></div>
+  <div id="d"></div>
+  <div id="e"></div>
+</div>
+<div id="g">
+  <div id="h"></div>
+  <div id="i"></div>
+  <div id="j"></div>
+</div>
+<div id="k">
+  <div id="l"></div>
+</div>
+</body></html>

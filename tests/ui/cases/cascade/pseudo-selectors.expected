@@ -1,0 +1,61 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | ::before content: none
+  | ::before color: rgb(0, 0, 0)
+  | ::after content: none
+  head
+    | color: rgb(0, 0, 0)
+    | ::before content: none
+    | ::before color: rgb(0, 0, 0)
+    | ::after content: none
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      | ::before content: none
+      | ::before color: rgb(0, 0, 0)
+      | ::after content: none
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\np::before { content: \"1\" } p.a::before { content: \"2\" } p:BEFORE { color: red } :is(p, b)::AFTER { content: \"3\" } p > ::before { content: \"4\" } ::after { color: blue } p::before::after { content: \"5\" } p::before b { content: \"6\" } p::before.a { content: \"7\" } p::before:hover { content: \"8\" } :is(b::before) { color: lime } i::before, i::nope { content: \"9\" } p:first-child:not(.a)::before { content: \"10\" } [title]::before { content: \"11\" } p + p::after { content: \"12\" }\n"
+    "\n"
+  "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | ::before content: none
+    | ::before color: rgb(0, 0, 0)
+    | ::after content: none
+    "\n"
+    div
+      | color: rgb(0, 0, 0)
+      | ::before content: none
+      | ::before color: rgb(0, 0, 0)
+      | ::after content: none
+      p
+        | color: rgb(0, 0, 0)
+        | ::before content: "10"
+        | ::before color: rgb(255, 0, 0)
+        | ::after content: "3"
+        "a"
+      p.a
+        | color: rgb(0, 0, 0)
+        | ::before content: "2"
+        | ::before color: rgb(255, 0, 0)
+        | ::after content: "12"
+        "b"
+        b
+          | color: rgb(0, 0, 0)
+          | ::before content: "4"
+          | ::before color: rgb(0, 0, 0)
+          | ::after content: "3"
+          "c"
+      p [title="t"]
+        | color: rgb(0, 0, 0)
+        | ::before content: "11"
+        | ::before color: rgb(255, 0, 0)
+        | ::after content: "12"
+        i
+          | color: rgb(0, 0, 0)
+          | ::before content: "4"
+          | ::before color: rgb(0, 0, 0)
+          | ::after content: none
+          "d"
+    "\n\n\n"

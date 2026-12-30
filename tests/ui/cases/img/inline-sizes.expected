@@ -1,0 +1,37 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 554.328125
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\nimg { margin: 0 5px 5px 0; vertical-align: top; }\n"
+    "\n"
+  body @ 0 20 400 514.328125
+    "\n"
+    p @ 0 20 400 105
+      img [src="picture.png" style="width: 100px"] @ 0 20 100 75
+      img [src="picture.png" style="height: 100px"] @ 105 20 133.328125 100
+      img [src="picture.png" style="width: 30px; height: 70px"] @ 243.328125 20 30 70
+    "\n"
+    p @ 0 145 400 80
+      img [src="picture.png" style="width: 25%"] @ 0 145 100 75
+      img [src="picture.png" style="width: calc(10% + 7px)"] @ 105 145 47 35.25
+      img [src="picture.png" style="width: 2em"] @ 157 145 40 30
+      img [src="picture.png" style="width: 0"] @ 202 145 0 0
+    "\n"
+    p @ 0 245 400 53
+      img [src="picture.png" style="height: 50%"] @ 0 245 64 48
+      img [src="picture.png" style="max-height: 50%"] @ 69 245 64 48
+      img [src="picture.png" style="min-height: 50%"] @ 138 245 64 48
+    "\n"
+    p @ 0 318 400 38.328125
+      img [src="picture.png" style="width: 33.3px"] @ 0 318 33.296875 24.96875
+      img [src="wide.png" style="height: 33.3px"] @ 38.296875 318 99.890625 33.296875
+      img [src="wide.png" style="width: 100px"] @ 143.1875 318 100 33.328125
+      img [src="wide.png" style="width: 77.7px"] @ 248.1875 318 77.6875 25.890625
+    "\n"
+    p [style="width: 50px"] @ 0 376.328125 50 158
+      img [src="picture.png" style="max-width: 100%"] @ 0 376.328125 50 37.5
+      img [src="wide.png" style="max-width: 100%"] @ 0 418.828125 24 8
+      img [src="picture.png" style="width: 100%"] @ 0 438.828125 50 37.5
+      img [src="picture.png" style="min-width: 100%"] @ 0 481.328125 64 48
+    "\n\n"

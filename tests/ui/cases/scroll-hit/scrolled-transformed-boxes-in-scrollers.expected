@@ -1,0 +1,72 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 368
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n.s { overflow: auto; width: 200px; height: 150px; border: 2px solid #000; margin: 20px; }\n.tall { height: 400px; }\n.rot { width: 80px; height: 80px; margin: 100px 0 0 40px; transform: rotate(45deg); background: #c00; }\n#b { transform: translate(250px, -100px) rotate(10deg); }\n.b { width: 60px; height: 60px; margin: 80px 0 0 20px; background: #00c; }\n"
+    "\n"
+  body @ 0 20 800 328
+    "\n"
+    div#a.s @ 20 20 204 154
+      div.tall @ 22 122 185 400
+        div.rot @ 45.43145751953125 105.43145751953125 113.1370849609375 113.1370849609375
+    "\n"
+    div#b.s @ 258.1787109375 77.45768737792969 227.642578125 187.08460998535156
+      div.tall @ 203.19171142578125 158.55921936035156 251.64871215820313 426.04803466796875
+        div.b @ 281.9282531738281 162.0321807861328 69.50735473632813 69.50735473632813
+    "\n\n"
+at 100 90: 0/1/1 0/1 0
+at 100 125: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+at 63 90: 0/1/1 0/1 0
+at 100 50: 0/1/1 0/1 0
+at 340 120: 0/1/3 0/1 0
+at 320 140: 0/1/3 0/1 0
+at 330 80: 0/1 0
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  point 100 90: 0/1/1 0/1 0
+  point 100 125: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 63 90: 0/1/1 0/1 0
+  point 100 50: 0/1/1 0/1 0
+  point 340 120: 0/1/3 0/1 0
+  point 320 140: 0/1/3 0/1 0
+  point 330 80: 0/1 0
+- scroll #a 0 70
+  event scroll 0/1/1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 70
+  point 100 90: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 100 125: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 63 90: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 100 50: 0/1/1/0/0 0/1/1 0/1 0
+  point 340 120: 0/1/3 0/1 0
+  point 320 140: 0/1/3 0/1 0
+  point 330 80: 0/1 0
+- scroll #b 0 50
+  event scroll 0/1/3
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  offset 0/1/1 0 70
+  offset 0/1/3 0 50
+  point 100 90: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 100 125: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 63 90: 0/1/1/0/0 0/1/1/0 0/1/1 0/1 0
+  point 100 50: 0/1/1/0/0 0/1/1 0/1 0
+  point 340 120: 0/1/3/0/0 0/1/3/0 0/1/3 0/1 0
+  point 320 140: 0/1/3/0/0 0/1/3/0 0/1/3 0/1 0
+  point 330 80: 0/1 0

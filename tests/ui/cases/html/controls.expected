@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    title
+      "controls"
+  body
+    "\n"
+    button [disabled="" type="button" value="v"]
+      "b "
+      b
+        "c"
+    "\n"
+    input
+    input [maxlength="3" name="n" placeholder="p" readonly="" size="4" type="text" value="t"]
+    input [type="PASSWORD"]
+    input [type=""]
+    "\n"
+    input [checked="" type="checkbox" value="x"]
+    input [checked="" name="g" type="radio"]
+    input [max="9" min="1" step="2" type="range" value="4"]
+    "\n"
+    select [disabled="" name="s"]
+      " "
+      option [label="one" selected="" value="1"]
+        "a"
+      "\n"
+      option [disabled=""]
+        i
+          "b"
+        " c"
+      " "
+    "\n"
+    progress [max="2" value="0.5"]
+      "fallback"
+    progress
+    "\n"
+    label [for="x"]
+      "l "
+      input#x [type="checkbox"]
+    option
+      "outside"
+    "\n\n"

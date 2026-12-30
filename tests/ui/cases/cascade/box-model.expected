@@ -1,0 +1,77 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | box-sizing: content-box
+  | max-width: none
+  | max-height: none
+  | padding-top: 0px
+  | padding-right: 0px
+  | padding-bottom: 0px
+  | padding-left: 0px
+  head
+    | box-sizing: content-box
+    | max-width: none
+    | max-height: none
+    | padding-top: 0px
+    | padding-right: 0px
+    | padding-bottom: 0px
+    | padding-left: 0px
+    "\n"
+    style
+      | box-sizing: content-box
+      | max-width: none
+      | max-height: none
+      | padding-top: 0px
+      | padding-right: 0px
+      | padding-bottom: 0px
+      | padding-left: 0px
+      "\n.a { box-sizing: border-box; max-width: 100px; max-height: 50%; padding: 1px 2px 3px 4px; }\n.b { max-width: none; padding: 1px 2px; }\n.c { max-width: 10em; font-size: 10px; padding: 1px 2px 3px; max-height: calc(10px + 1em); }\n.d { padding: 0.5em; font-size: 10px; box-sizing: content-box; }\n"
+    "\n"
+  body
+    | box-sizing: content-box
+    | max-width: none
+    | max-height: none
+    | padding-top: 0px
+    | padding-right: 0px
+    | padding-bottom: 0px
+    | padding-left: 0px
+    "\n"
+    div.a
+      | box-sizing: border-box
+      | max-width: 100px
+      | max-height: 50%
+      | padding-top: 1px
+      | padding-right: 2px
+      | padding-bottom: 3px
+      | padding-left: 4px
+      "a"
+    "\n"
+    div.b
+      | box-sizing: content-box
+      | max-width: none
+      | max-height: none
+      | padding-top: 1px
+      | padding-right: 2px
+      | padding-bottom: 1px
+      | padding-left: 2px
+      "b"
+    "\n"
+    div.c
+      | box-sizing: content-box
+      | max-width: 100px
+      | max-height: 20px
+      | padding-top: 1px
+      | padding-right: 2px
+      | padding-bottom: 3px
+      | padding-left: 2px
+      "c"
+    "\n"
+    div.d
+      | box-sizing: content-box
+      | max-width: none
+      | max-height: none
+      | padding-top: 5px
+      | padding-right: 5px
+      | padding-bottom: 5px
+      | padding-left: 5px
+      "d"
+    "\n\n"

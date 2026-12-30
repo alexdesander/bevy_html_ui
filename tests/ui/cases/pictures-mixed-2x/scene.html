@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<!-- The contents of a panel, at scale 2: a nine-slice frame, an image, shadows, pseudo-elements and text in a round clip in a transformed, fading group. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 10px/10px Ahem; color: #063; background: url(tile.png); }
+section { position: absolute; width: 42px; height: 42px; background: #cde; overflow: hidden; border-radius: 10px; opacity: 0.6; }
+section::before { content: ""; position: absolute; left: 2px; top: 2px; width: 20px; height: 10px; background: linear-gradient(90deg, #f00, #00f); opacity: 0.5; }
+section::after { content: "x"; position: absolute; right: 2px; bottom: 4px; color: #a00; transform: scale(1, 1.5); }
+#a { left: 4px; top: 4px; }
+#b { left: 52px; top: 4px; transform: rotate(-90deg); }
+#c { left: 4px; top: 52px; transform: translate(0.5px, 1.5px); }
+#d { left: 53px; top: 53px; width: 28px; height: 28px; transform: scale(1.5); transform-origin: 0 0; }
+img { position: absolute; left: 20px; top: 12px; width: 32px; height: 24px; opacity: 0.8; }
+p { position: absolute; left: 4px; top: 16px; margin: 0; width: 14px; height: 8px; border: 4px solid #333; border-image: url(frame.png) 8 fill; }
+div { position: absolute; left: 8px; top: 30px; width: 14px; height: 14px; background: #fc0; box-shadow: 2px 2px 0 #000, inset 1px 1px 0 #c0c; }
+</style>
+</head><body>
+<section id="a"><img src="picture.png"><p></p><div></div></section>
+<section id="b"><img src="picture.png"><p></p><div></div></section>
+<section id="c"><img src="picture.png"><p></p><div></div></section>
+<section id="d"><p></p><div></div></section>
+</body></html>

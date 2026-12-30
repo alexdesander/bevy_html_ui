@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 0 0 10px; width: 100px } .a::before { content: "x"; position: relative; left: 5px; top: 3px } .a::after { content: "yy"; display: inline-block; position: relative; left: -10px; top: 10px; z-index: -1 }
+</style>
+</head>
+<body>
+<p class="a">ab</p>
+<p>next</p>
+</body>
+</html>

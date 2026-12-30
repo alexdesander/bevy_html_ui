@@ -1,0 +1,4 @@
+focus #s
+key Enter
+class #s +on
+wait 200

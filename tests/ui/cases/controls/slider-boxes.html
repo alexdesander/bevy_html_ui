@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- Range sliders with Chromium's box model: default ones with fractional and negative ranges, in inline, block and flex layout, sized by the author, and ones without their look whose height their track and thumb set. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+body { margin: 0; }
+div { margin: 4px 0; }
+.block > * { display: block; }
+.flex { display: flex; align-items: flex-start; }
+.sized { width: 50px; height: 30px; }
+.padded { padding: 3px 5px; border: 2px solid; }
+.n { appearance: none; margin: 0; }
+.t1::-webkit-slider-runnable-track { height: 6px; }
+.t1::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; }
+.t2::-webkit-slider-runnable-track { height: 6px; padding: 2px; border: 1px solid; }
+.t2::-webkit-slider-thumb { appearance: none; width: 10px; height: 10px; margin-top: -3px; }
+.t3::-webkit-slider-thumb { appearance: none; width: 12px; height: 30px; }
+.t4::-webkit-slider-runnable-track { height: 40px; }
+.t5 { width: 100px; }
+.t5::-webkit-slider-thumb { appearance: none; width: 8px; height: 8px; }
+</style>
+</head><body>
+<div><input type="range"><input type="range" min="-10" max="10" step="0.5" value="-3.5"><input type="range" min="0" max="1" step="0.1" value="0.35"><input type="range" step="any" value="33.3"><input type="range" min="5" max="1"></div>
+<div class="block"><input type="range"><input type="range" class="padded"></div>
+<div class="flex"><input type="range"><input type="range" class="sized"></div>
+<div><input type="range" class="sized"><input type="range" class="padded"></div>
+<div><input type="range" class="n"><input type="range" class="n t1"><input type="range" class="n t2"><input type="range" class="n t3"><input type="range" class="n t4"><input type="range" class="n t5"></div>
+</body></html>

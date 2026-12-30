@@ -1,0 +1,59 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-image: none
+  head
+    | background-image: none
+    "\n"
+    style
+      | background-image: none
+      "\n#continued { background-image: url(\"ti\\\nle.png\") }\n#nothing-escaped { background-image: url(\"\\tile.png\") }\n#case { background-image: url(\"\\54 ILE.PNG\") }\n#six { background-image: url(\"\\000074ile.png\") }\n#bare-six { background-image: url(\\000074ile.png) }\n#blanks { background-image: url(\ttile.png\n) }\n#bare-parenthesis { background-image: url(a\\)b.png) }\n#quoted-parenthesis { background-image: url(\"a)b.png\") }\n#other-quote { background-image: url(\"a'b.png\") }\n#comment { background-image: url(/**/\"tile.png\"/**/) }\n#comment-between { background-image: url(tile.png)/**/,/**/none }\n#two-strings { background-image: url(\"tile.png\" \"wide.png\") }\n#opening { background-image: url(a(b.png) }\n#after-opening { background-image: url(tile.png) }\n#space-before { background-image: url (\"tile.png\") }\n#identifier { background-image: url; }\n#escaped-function { background-image: u\\72l(\"tile.png\") }\n#escaped-bare-function { background-image: \\75rl(tile.png) }\n#in-function { --x: \"tile.png\"; background-image: url(var(--x)) }\n#unclosed { background-image: url(tile.png\n"
+    "\n"
+  "\n"
+  body
+    | background-image: none
+    "\n"
+    p#continued
+      | background-image: url("tile.png")
+    p#nothing-escaped
+      | background-image: url("tile.png")
+    p#case
+      | background-image: url("TILE.PNG")
+    p#six
+      | background-image: url("tile.png")
+    p#bare-six
+      | background-image: url("tile.png")
+    p#blanks
+      | background-image: url("tile.png")
+    "\n"
+    p#bare-parenthesis
+      | background-image: url("a)b.png")
+    p#quoted-parenthesis
+      | background-image: url("a)b.png")
+    p#other-quote
+      | background-image: url("a'b.png")
+    "\n"
+    p#comment
+      | background-image: none
+    p#comment-between
+      | background-image: url("tile.png"), none
+    p#two-strings
+      | background-image: none
+    "\n"
+    p#opening
+      | background-image: none
+    p#after-opening
+      | background-image: url("tile.png")
+    p#space-before
+      | background-image: none
+    p#identifier
+      | background-image: none
+    p#escaped-function
+      | background-image: url("tile.png")
+    "\n"
+    p#escaped-bare-function
+      | background-image: url("tile.png")
+    p#in-function
+      | background-image: none
+    p#unclosed
+      | background-image: url("tile.png")
+    "\n\n\n"

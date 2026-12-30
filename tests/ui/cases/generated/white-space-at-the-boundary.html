@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+p { margin: 0 0 4px; width: 160px } .a::before { content: "x " } .a::after { content: " y" } .pre::before { content: " x "; white-space: pre } .wrap::after { content: "a  b"; white-space: pre-wrap } .nl::before { content: "l\a m"; white-space: pre-line } .nln::before { content: "l\a m" }
+</style>
+</head>
+<body>
+<p class="a"> ab </p>
+<p class="a">ab</p>
+<p class="a"> </p>
+<p class="pre"> ab</p>
+<p class="wrap">ab </p>
+<p class="nl">k</p>
+<p class="nln">k</p>
+<p>a <b class="a">b</b> c</p>
+<p class="a"><b> c </b></p>
+</body>
+</html>

@@ -1,0 +1,107 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 50
+  | background-color: rgba(0, 0, 0, 0)
+  head
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    style
+      | background-color: rgba(0, 0, 0, 0)
+      "\nbody { margin: 0; }\n#a { width: 50px; height: 50px; background-color: rgb(0, 0, 0); transition: background-color 400ms linear; }\n#a:hover { background-color: rgb(0, 200, 0); }\n"
+    "\n"
+  body @ 0 0 800 50
+    | background-color: rgba(0, 0, 0, 0)
+    "\n"
+    div#a @ 0 0 50 50
+      | background-color: rgb(0, 0, 0)
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 0, 0)
+- move 10 10
+  event pointerover 0/1/1
+  event pointerenter 0
+  event pointerenter 0/1
+  event pointerenter 0/1/1
+  event pointermove 0/1/1
+  event transitionrun 0/1/1 background-color 0
+  event transitionstart 0/1/1 background-color 0
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0/1/1 0/1 0
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 0, 0)
+- wait 200
+  :hover 0 0/1 0/1/1
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 100, 0)
+- move 300 300
+  event pointerout 0/1/1
+  event pointerleave 0/1/1
+  event pointerleave 0/1
+  event pointerover 0
+  event pointermove 0
+  event transitioncancel 0/1/1 background-color 0.2
+  event transitionrun 0/1/1 background-color 0
+  event transitionstart 0/1/1 background-color 0
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  at 0
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 100, 0)
+- wait 100
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 50, 0)
+- wait 500
+  event transitionend 0/1/1 background-color 0.2
+  :hover 0
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 background-color: rgba(0, 0, 0, 0)
+  | 0/0 background-color: rgba(0, 0, 0, 0)
+  | 0/0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1 background-color: rgba(0, 0, 0, 0)
+  | 0/1/1 background-color: rgb(0, 0, 0)

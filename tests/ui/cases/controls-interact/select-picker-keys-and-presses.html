@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select: Space and Enter open its picker, which focuses the selected option; ArrowDown passes over a disabled option; Enter picks, firing `input` and `change`; Escape closes without a change; a press opens it and one outside closes it. The points hit the options in the picker under the select. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 20px; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="s"><option>aa</option><option selected>bbbb</option><option disabled>c</option><option>dd</option></select>
+</body></html>

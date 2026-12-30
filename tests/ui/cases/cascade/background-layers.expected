@@ -1,0 +1,91 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | background-color: rgba(0, 0, 0, 0)
+  | background-image: none
+  | background-position-x: 0%
+  | background-position-y: 0%
+  | background-size: auto
+  | background-repeat: repeat
+  | background-origin: padding-box
+  | background-clip: border-box
+  head
+    | background-color: rgba(0, 0, 0, 0)
+    | background-image: none
+    | background-position-x: 0%
+    | background-position-y: 0%
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    style
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: none
+      | background-position-x: 0%
+      | background-position-y: 0%
+      | background-size: auto
+      | background-repeat: repeat
+      | background-origin: padding-box
+      | background-clip: border-box
+      "\nbody { font-size: 10px; color: rgb(1, 2, 3); }\n#p0 { background-image: linear-gradient(red), linear-gradient(lime), linear-gradient(blue); background-size: 1px, 2px; background-position: 1px 2px; background-repeat: no-repeat, repeat-x, round, space; background-origin: border-box, content-box; background-clip: content-box; }\n#p1 { background: linear-gradient(red), linear-gradient(blue) 5px; background-size: 7px, 8px, 9px; }\n#p2 { background-size: 7px, 8px, 9px; background-repeat: space, round; background-position: 1px, 2px; background-clip: padding-box, border-box; }\n#p3 { background-image: none, none, linear-gradient(red); background-position-x: 1px, 2px; background-position-y: 3px, 4px, 5px, 6px; }\n#p4 { background-image: none, none; background-size: cover, contain, auto; }\n"
+    "\n"
+  body
+    | background-color: rgba(0, 0, 0, 0)
+    | background-image: none
+    | background-position-x: 0%
+    | background-position-y: 0%
+    | background-size: auto
+    | background-repeat: repeat
+    | background-origin: padding-box
+    | background-clip: border-box
+    "\n"
+    p#p0
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: linear-gradient(rgb(255, 0, 0)), linear-gradient(rgb(0, 255, 0)), linear-gradient(rgb(0, 0, 255))
+      | background-position-x: 1px, 1px, 1px
+      | background-position-y: 2px, 2px, 2px
+      | background-size: 1px auto, 2px auto, 1px auto
+      | background-repeat: no-repeat, repeat-x, round
+      | background-origin: border-box, content-box, border-box
+      | background-clip: content-box, content-box, content-box
+    "\n"
+    p#p1
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: linear-gradient(rgb(255, 0, 0)), linear-gradient(rgb(0, 0, 255))
+      | background-position-x: 0%, 5px
+      | background-position-y: 0%, 50%
+      | background-size: 7px auto, 8px auto
+      | background-repeat: repeat, repeat
+      | background-origin: padding-box, padding-box
+      | background-clip: border-box, border-box
+    "\n"
+    p#p2
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: none
+      | background-position-x: 1px
+      | background-position-y: 50%
+      | background-size: 7px auto
+      | background-repeat: space
+      | background-origin: padding-box
+      | background-clip: padding-box
+    "\n"
+    p#p3
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: none, none, linear-gradient(rgb(255, 0, 0))
+      | background-position-x: 1px, 2px, 1px
+      | background-position-y: 3px, 4px, 5px
+      | background-size: auto, auto, auto
+      | background-repeat: repeat, repeat, repeat
+      | background-origin: padding-box, padding-box, padding-box
+      | background-clip: border-box, border-box, border-box
+    "\n"
+    p#p4
+      | background-color: rgba(0, 0, 0, 0)
+      | background-image: none, none
+      | background-position-x: 0%, 0%
+      | background-position-y: 0%, 0%
+      | background-size: cover, contain
+      | background-repeat: repeat, repeat
+      | background-origin: padding-box, padding-box
+      | background-clip: border-box, border-box
+    "\n\n"

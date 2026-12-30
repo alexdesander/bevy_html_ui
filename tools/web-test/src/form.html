@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+body { margin: 0; font: 16px Ahem; }
+button, input, textarea { display: block; width: 180px; height: 40px; margin: 0; box-sizing: border-box; }
+button { background: #e02040; }
+#list { position: absolute; left: 200px; top: 0; width: 200px; height: 200px; overflow: auto; }
+#pad { height: 400px; background: green; }
+#clip { height: 10px; overflow: hidden; }
+#cover { position: absolute; left: 0; top: 200px; background: blue; width: 180px; height: 40px; }
+#label { position: absolute; left: 200px; top: 210px; width: 180px; height: 30px; background: gray; }
+#labeled { position: absolute; left: 200px; top: 250px; }
+#disabled { position: absolute; left: 200px; top: 300px; }
+#off { position: absolute; left: 200px; top: 340px; width: 180px; height: 20px; background: gray; }
+#box { height:1px; width:CALC; } SELECTOR {pointer-events:none;} </style></head>
+<body>
+<button data-on-click="hit()">Hit</button>
+<input data-value="form.name" inputmode="email">
+<textarea data-value="form.note"></textarea>
+<input type="password" data-value="form.password" inputmode="numeric">
+<input readonly value="fixed">
+<input><div id="cover"></div>
+<div id="clip"><input></div>
+<div id="list"><input inputmode="tel"><div id="pad"></div></div>
+<label id="label" for="labeled"></label><input id="labeled" inputmode="url" maxlength="5"><input id="disabled" disabled><label id="off" for="disabled"></label>
+STACK</body></html>

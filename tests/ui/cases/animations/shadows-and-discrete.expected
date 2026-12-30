@@ -1,0 +1,426 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 120
+  | box-shadow: none
+  | visibility: visible
+  | text-align: start
+  | position: static
+  | display: block
+  head
+    | box-shadow: none
+    | visibility: visible
+    | text-align: start
+    | position: static
+    | display: none
+    "\n"
+    style
+      | box-shadow: none
+      | visibility: visible
+      | text-align: start
+      | position: static
+      | display: none
+      "\n@keyframes pad { from { box-shadow: 2px 2px 4px rgb(255, 0, 0); } to { box-shadow: 10px 0px 0px rgb(0, 0, 255), 0px 6px 2px 1px rgba(0, 0, 0, 0.5); } }\n@keyframes inset { from { box-shadow: 2px 2px 4px rgb(255, 0, 0); } to { box-shadow: inset 10px 0px 0px rgb(0, 0, 255); } }\n@keyframes show { from { visibility: hidden; } to { visibility: visible; } }\n@keyframes hide { from { visibility: visible; } to { visibility: collapse; } }\n@keyframes flip { from { text-align: left; position: static; } to { text-align: right; position: relative; } }\n@keyframes gone { from { display: block; } to { display: none; } }\nbody { margin: 0; }\ndiv { width: 20px; height: 20px; animation-duration: 1s; animation-timing-function: linear; animation-fill-mode: forwards; }\n#a { animation-name: pad; }\n#b { animation-name: inset; }\n#c { animation-name: show; }\n#d { animation-name: hide; }\n#e { animation-name: flip; }\n#f { animation-name: gone; }\n"
+    "\n"
+  body @ 0 0 800 120
+    | box-shadow: none
+    | visibility: visible
+    | text-align: start
+    | position: static
+    | display: block
+    "\n"
+    div#a @ 0 0 20 20
+      | box-shadow: rgb(255, 0, 0) 2px 2px 4px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px
+      | visibility: visible
+      | text-align: start
+      | position: static
+      | display: block
+    "\n"
+    div#b @ 0 20 20 20
+      | box-shadow: rgb(255, 0, 0) 2px 2px 4px 0px
+      | visibility: visible
+      | text-align: start
+      | position: static
+      | display: block
+    "\n"
+    div#c @ 0 40 20 20
+      | box-shadow: none
+      | visibility: hidden
+      | text-align: start
+      | position: static
+      | display: block
+    "\n"
+    div#d @ 0 60 20 20
+      | box-shadow: none
+      | visibility: visible
+      | text-align: start
+      | position: static
+      | display: block
+    "\n"
+    div#e @ 0 80 20 20
+      | box-shadow: none
+      | visibility: visible
+      | text-align: left
+      | position: static
+      | display: block
+    "\n"
+    div#f @ 0 100 20 20
+      | box-shadow: none
+      | visibility: visible
+      | text-align: start
+      | position: static
+      | display: block
+    "\n\n"
+steps:
+- load
+  event animationstart 0/1/1 pad 0
+  event animationstart 0/1/3 inset 0
+  event animationstart 0/1/5 show 0
+  event animationstart 0/1/7 hide 0
+  event animationstart 0/1/9 flip 0
+  event animationstart 0/1/11 gone 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(255, 0, 0) 2px 2px 4px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(255, 0, 0) 2px 2px 4px 0px
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: hidden
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: visible
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: left
+  | 0/1/9 position: static
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: block
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(191, 0, 64) 4px 1.5px 3px 0px, rgba(0, 0, 0, 0.125) 0px 1.5px 0.5px 0.25px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(255, 0, 0) 2px 2px 4px 0px
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: visible
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: visible
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: left
+  | 0/1/9 position: static
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: block
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(128, 0, 128) 6px 1px 2px 0px, rgba(0, 0, 0, 0.25) 0px 3px 1px 0.5px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px inset
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: visible
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: visible
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: right
+  | 0/1/9 position: relative
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: block
+- wait 250
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(64, 0, 191) 8px 0.5px 1px 0px, rgba(0, 0, 0, 0.376) 0px 4.5px 1.5px 0.75px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px inset
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: visible
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: visible
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: right
+  | 0/1/9 position: relative
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: block
+- wait 250
+  event animationend 0/1/1 pad 1
+  event animationend 0/1/3 inset 1
+  event animationend 0/1/5 show 1
+  event animationend 0/1/7 hide 1
+  event animationend 0/1/9 flip 1
+  event animationend 0/1/11 gone 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 6px 2px 1px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px inset
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: visible
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: collapse
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: right
+  | 0/1/9 position: relative
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: none
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 box-shadow: none
+  | 0 visibility: visible
+  | 0 text-align: start
+  | 0 position: static
+  | 0 display: block
+  | 0/0 box-shadow: none
+  | 0/0 visibility: visible
+  | 0/0 text-align: start
+  | 0/0 position: static
+  | 0/0 display: none
+  | 0/0/1 box-shadow: none
+  | 0/0/1 visibility: visible
+  | 0/0/1 text-align: start
+  | 0/0/1 position: static
+  | 0/0/1 display: none
+  | 0/1 box-shadow: none
+  | 0/1 visibility: visible
+  | 0/1 text-align: start
+  | 0/1 position: static
+  | 0/1 display: block
+  | 0/1/1 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 6px 2px 1px
+  | 0/1/1 visibility: visible
+  | 0/1/1 text-align: start
+  | 0/1/1 position: static
+  | 0/1/1 display: block
+  | 0/1/3 box-shadow: rgb(0, 0, 255) 10px 0px 0px 0px inset
+  | 0/1/3 visibility: visible
+  | 0/1/3 text-align: start
+  | 0/1/3 position: static
+  | 0/1/3 display: block
+  | 0/1/5 box-shadow: none
+  | 0/1/5 visibility: visible
+  | 0/1/5 text-align: start
+  | 0/1/5 position: static
+  | 0/1/5 display: block
+  | 0/1/7 box-shadow: none
+  | 0/1/7 visibility: collapse
+  | 0/1/7 text-align: start
+  | 0/1/7 position: static
+  | 0/1/7 display: block
+  | 0/1/9 box-shadow: none
+  | 0/1/9 visibility: visible
+  | 0/1/9 text-align: right
+  | 0/1/9 position: relative
+  | 0/1/9 display: block
+  | 0/1/11 box-shadow: none
+  | 0/1/11 visibility: visible
+  | 0/1/11 text-align: start
+  | 0/1/11 position: static
+  | 0/1/11 display: none

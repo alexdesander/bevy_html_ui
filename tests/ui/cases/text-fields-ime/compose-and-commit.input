@@ -1,0 +1,8 @@
+focus #t
+key End
+compose ka
+compose か
+commit 蚊
+key Enter
+commit é
+focus #b

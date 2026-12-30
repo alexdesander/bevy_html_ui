@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- #p comes last so removing it shifts no element's path. A checkbox removed while the pointer holds it, then the parent of a second one, then a third one over a sibling: where :active, the release and any click go. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; top: 0; width: 40px; height: 40px; }
+#d { left: 0; } #p { left: 50px; } #u { left: 100px; } #q { left: 100px; width: 0; height: 0; }
+input { position: absolute; margin: 0; left: 10px; top: 10px; width: 20px; height: 20px; }
+</style>
+</head><body>
+<div id="d"><input type="checkbox" id="a"></div><div id="u"></div><div id="q"><input type="checkbox" id="c"></div><div id="p"><input type="checkbox" id="b"></div>
+</body></html>

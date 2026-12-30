@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- The root element transformed contains its fixed boxes. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { transform: scale(1); width: 400px; margin: 0 auto; height: 300px; }
+body { margin: 0; font: 10px Ahem; }
+.fix { position: fixed; right: 10px; bottom: 5px; width: 10%; height: 20px; }
+.abs { position: absolute; left: 10px; bottom: 5px; width: 10%; height: 20px; }
+</style>
+</head><body>
+<div class="fix"></div><div class="abs"></div>
+</body></html>

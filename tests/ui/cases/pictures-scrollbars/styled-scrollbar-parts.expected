@@ -1,0 +1,12 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv.s { position: absolute; left: 10px; top: 10px; width: 150px; height: 150px; overflow: scroll; background: #fff; }\n.s div { width: 400px; height: 400px; }\n.s::-webkit-scrollbar { width: 16px; height: 16px; }\n.s::-webkit-scrollbar-track { background: #cde; border: 2px solid #89a; }\n.s::-webkit-scrollbar-thumb { background: #469; border-radius: 6px; border: 3px solid #cde; }\n.s::-webkit-scrollbar-corner { background: #c84; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div.s @ 10 10 150 150
+      div @ 10 10 400 400
+    "\n\n"

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Ranges with appearance: none whose ::-webkit-slider-runnable-track is display: none: the thumb, which the track holds, goes with it, styled or keeping its look. -->
+<html><head>
+<style>
+body { margin: 0; background: white; }
+input { appearance: none; display: block; margin: 8px 10px; width: 160px; background: rgb(230, 230, 255); }
+input::-webkit-slider-runnable-track { display: none; height: 6px; background: rgb(120, 120, 120); }
+input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; background: rgb(0, 120, 0); }
+.b::-webkit-slider-thumb { appearance: auto; }
+.c { height: 120px; }
+</style>
+</head><body><input type="range" value="50"><input type="range" class="b" value="50"><input type="range" class="c" value="25"></body></html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!-- animationcancel by phase, when the name is removed: in the before phase (with and without backwards fill), active, after (fill none and forwards, which send none), paused, a reverse animation with a negative delay, and display: none on the element; elapsedTime is the time since the animation started, its delay included. -->
+<html><head>
+<style>
+@keyframes grow { from { width: 0px; } to { width: 100px; } }
+html, body { width: 800px; }
+body { margin: 0; }
+div { width: 50px; height: 5px; }
+#a { animation: grow 1s linear 500ms; }
+#b { animation: grow 1s linear 500ms backwards; }
+#c { animation: grow 200ms linear; }
+#d { animation: grow 200ms linear forwards; }
+#e { animation: grow 1s linear; }
+#f { animation: grow 1s linear paused; }
+#g { animation: grow 1s linear; }
+#h { animation: grow 1s linear 2 -1500ms reverse; }
+.off { animation-name: none !important; }
+.gone { display: none; }
+</style>
+</head><body>
+<div id="a"></div>
+<div id="b"></div>
+<div id="c"></div>
+<div id="d"></div>
+<div id="e"></div>
+<div id="f"></div>
+<div id="g"></div>
+<div id="h"></div>
+</body></html>

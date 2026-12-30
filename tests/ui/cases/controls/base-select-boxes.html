@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- A select with appearance: base-select is an inline flex box of its selected option's label and its ::picker-icon, with Chromium's padding, border, radius, gap and 24 px minimum height in em of its inherited font; the icon's width follows the font size. In inline, block and flex layout, with author paddings, borders, widths and fonts. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font-family: Ahem; }
+body { margin: 0; color: rgb(0, 0, 200); }
+.red { color: rgb(200, 0, 0); }
+div { margin: 4px 0; }
+select, ::picker(select) { appearance: base-select; }
+.f7 { font-size: 7px; } .f10 { font-size: 10px; } .f12 { font-size: 12px; } .f13 { font-size: 13px; } .f20 { font-size: 20px; } .f24 { font-size: 24px; } .f28 { font-size: 28px; } .f32 { font-size: 32px; } .f40 { font-size: 40px; }
+.block > select { display: block; }
+.flex { display: flex; align-items: flex-start; }
+.bare { padding: 0; border: 0; min-height: 0; }
+.icon::picker-icon { width: 20px; margin-left: 3px; }
+</style>
+</head><body>
+<div><select class="f7"><option>xx</option></select></div>
+<div><select class="f10"><option>xx</option></select></div>
+<div><select class="f12"><option>xx</option></select></div>
+<div><select class="f13"><option>xx</option></select></div>
+<div><select><option>xx</option></select></div>
+<div><select class="f20"><option>xx</option></select></div>
+<div><select class="f24"><option>xx</option></select></div>
+<div><select class="f28"><option>xx</option></select></div>
+<div><select class="f32"><option>xx</option></select></div>
+<div><select class="f40"><option>xx</option></select></div>
+<div class="f10">ab <select><option>xxxx</option><option selected>x</option></select> cd <select class="f20"><option>xx</option></select> ef</div>
+<div class="block f10"><select><option>xx</option></select><select style="width: 100px"><option>xx</option></select></div>
+<div class="flex f10"><select><option>xx</option></select><select style="flex: 1"><option>xxx</option></select><select class="bare"><option>xx</option></select></div>
+<div class="f10"><select class="bare"><option>xx</option></select><select style="padding: 3px 7px; border: 2px solid"><option>xx</option></select><select style="width: 100px"><option>xx</option></select><select class="icon"><option>xx</option></select><select class="red"><option>x</option></select></div>
+</body></html>

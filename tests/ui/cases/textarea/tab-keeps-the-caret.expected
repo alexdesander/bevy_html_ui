@@ -1,0 +1,230 @@
+# chromium 158.0.8127.107 viewport 800x600
+html @ 0 0 800 92
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font-family: Ahem; }\ntextarea { font: 20px Ahem; display: block; }\n"
+    "\n"
+  body @ 0 0 800 92
+    "\n"
+    textarea#t @ 0 0 421 46
+      "ab\ncd"
+    "\n"
+    textarea [readonly=""] @ 0 46 421 46
+      "ab\ncd"
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "ab\ncd"
+  control 0/1/3 scrollLeft 0 value "ab\ncd"
+- key Tab
+  event keydown 0/1
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 0 0 forward scrollLeft 0 value "ab\ncd"
+  control 0/1/3 scrollLeft 0 value "ab\ncd"
+- type x
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "xab\ncd"
+  control 0/1/3 scrollLeft 0 value "ab\ncd"
+- key Tab
+  event keydown 0/1/1
+  event change 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xab\ncd"
+  control 0/1/3 selection 0 0 forward scrollLeft 0 value "ab\ncd"
+- key ArrowRight
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xab\ncd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "ab\ncd"
+- type x
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xab\ncd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "ab\ncd"
+- key Enter
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xab\ncd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "ab\ncd"
+- key Backspace
+  event keydown 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xab\ncd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "ab\ncd"
+- key Shift+Tab
+  event keydown 0/1/3
+  event blur 0/1/3
+  event focusout 0/1/3
+  event focus 0/1/1
+  event focusin 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 1 1 forward scrollLeft 0 value "xab\ncd"
+  control 0/1/3 scrollLeft 0 value "ab\ncd"
+- type y
+  event keydown 0/1/1
+  event input 0/1/1
+  event keyup 0/1/1
+  :hover
+  :active
+  :focus 0/1/1
+  :focus-visible 0/1/1
+  :focus-within 0 0/1 0/1/1
+  activeElement 0/1/1
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 selection 2 2 forward scrollLeft 0 value "xyab\ncd"
+  control 0/1/3 scrollLeft 0 value "ab\ncd"
+- key Tab
+  event keydown 0/1/1
+  event change 0/1/1
+  event blur 0/1/1
+  event focusout 0/1/1
+  event focus 0/1/3
+  event focusin 0/1/3
+  event keyup 0/1/3
+  :hover
+  :active
+  :focus 0/1/3
+  :focus-visible 0/1/3
+  :focus-within 0 0/1 0/1/3
+  activeElement 0/1/3
+  :checked
+  :disabled
+  :enabled 0/1/1 0/1/3
+  :placeholder-shown
+  :indeterminate
+  :read-write 0/1/1
+  :open
+  control 0/1/1 scrollLeft 0 value "xyab\ncd"
+  control 0/1/3 selection 1 1 forward scrollLeft 0 value "ab\ncd"

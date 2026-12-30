@@ -1,0 +1,14 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 50
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; position: relative; gap: 10px; justify-content: flex-end; width: 200px; height: 50px; }\n#f > div { width: 20px; height: 20px; }\n#x { order: 2; }\n#y { order: -1; }\n#abs { position: absolute; order: -5; }\n"
+    "\n"
+  body @ 0 0 800 50
+    "\n"
+    div#f @ 0 0 200 50
+      div#x @ 180 0 20 20
+      div#abs @ 180 0 20 20
+      div#y @ 150 0 20 20
+    "\n\n"

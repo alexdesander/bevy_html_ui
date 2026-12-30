@@ -1,0 +1,13 @@
+click 28 13 3
+scroll #t 0 20
+click 2 33 3
+scroll #t 0 20
+click 2 33
+click 2 33 2
+scroll #t 0 40
+click 33 33
+click 33 33 2
+key Ctrl+Home
+select #t 15 15
+key Ctrl+Backspace
+key Ctrl+Backspace

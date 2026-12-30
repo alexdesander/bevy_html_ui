@@ -1,0 +1,62 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | color: rgb(0, 0, 0)
+  | display: block
+  head
+    | color: rgb(0, 0, 0)
+    | display: none
+    "\n"
+    style [type=""]
+      | color: rgb(0, 0, 0)
+      | display: none
+      "#empty { color: rgb(1, 2, 3) }"
+    "\n"
+    style [type="text/css"]
+      | color: rgb(0, 0, 0)
+      | display: none
+      "#css { color: rgb(4, 5, 6) }"
+    "\n"
+    style [type="TEXT/CSS; charset=utf-8"]
+      | color: rgb(0, 0, 0)
+      | display: none
+      "#upper { color: rgb(7, 8, 9) }"
+    "\n"
+    style [type=" "]
+      | color: rgb(0, 0, 0)
+      | display: none
+      "#space { color: rgb(10, 11, 12) }"
+    "\n"
+    style [type="text/plain"]
+      | color: rgb(0, 0, 0)
+      | display: none
+      "#plain { color: rgb(13, 14, 15) }"
+    "\n"
+  body
+    | color: rgb(0, 0, 0)
+    | display: block
+    "\n"
+    p#empty
+      | color: rgb(1, 2, 3)
+      | display: block
+      "empty"
+    "\n"
+    p#css
+      | color: rgb(4, 5, 6)
+      | display: block
+      "css"
+    "\n"
+    p#upper
+      | color: rgb(0, 0, 0)
+      | display: block
+      "upper"
+    "\n"
+    p#space
+      | color: rgb(0, 0, 0)
+      | display: block
+      "space"
+    "\n"
+    p#plain
+      | color: rgb(0, 0, 0)
+      | display: block
+      "plain"
+    "\n\n"

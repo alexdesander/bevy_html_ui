@@ -1,0 +1,14 @@
+focus #t
+type abc
+key Enter
+type d
+key Enter
+type e
+key Enter
+type f
+key ArrowUp
+key ArrowUp
+key Ctrl+Home
+key Ctrl+End
+move 23 23
+wheel 23 23 0 -60

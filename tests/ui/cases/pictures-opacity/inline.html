@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Opacity on inline elements: over two lines, nested, around an inline block, and beside a block that splits one. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; }
+p { margin: 0; position: absolute; left: 10px; width: 120px; font: 20px/30px Ahem; color: #262; }
+span { background: #c66; border: 2px solid #024; }
+.o { opacity: 0.5; }
+i { display: inline-block; width: 30px; height: 26px; background: #66c; margin-left: -10px; }
+b { background: #fc0; font-weight: normal; }
+#s { position: absolute; left: 10px; top: 130px; width: 120px; font: 20px/20px Ahem; color: #444; }
+#s div { background: #8cf; height: 20px; margin-left: 10px; }
+#s div div { background: #808; width: 50px; height: 10px; }
+</style>
+</head><body>
+<p style="top: 5px">a <span class="o">bc de f</span> g</p>
+<p style="top: 75px">a<span class="o">b<b class="o">c</b><i></i></span></p>
+<div id="s">a<span class="o">b<div><div></div></div>c</span></div>
+</body></html>

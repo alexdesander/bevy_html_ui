@@ -1,0 +1,24 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 22
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font-family: Ahem; }\nbody { margin: 0; }\ndiv { margin: 4px 0; }\n.ahem { font: 10px Ahem; }\n.bg { background-color: rgb(255, 220, 160); }\n.none { appearance: none; }\n"
+    "\n"
+  body @ 0 4 800 14
+    "\n"
+    div [style="font-size: 10px"] @ 0 4 800 14
+      "ab " @ 0 6 30 10
+      select.ahem @ 30 4 42 14
+        option
+          "xx"
+      " cd " @ 72 6 40 10
+      select.ahem.bg @ 112 4 42 14
+        option
+          "xx"
+      " ef " @ 154 6 40 10
+      select.ahem.none @ 194 5 22 13
+        option
+          "xx"
+      " gh" @ 216 6 30 10
+    "\n\n"

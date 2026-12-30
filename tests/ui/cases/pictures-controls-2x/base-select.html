@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Closed selects with appearance: base-select: Chromium's border, radius and padding in the select's color, its label, and its ::picker-icon arrow (a glyph Chromium takes from a fallback font, which this crate draws as a triangle in the icon's box), with UA styles at two font sizes and with author styles on the select and its icon. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px Ahem; }
+body { margin: 0; background: white; color: rgb(0, 0, 0); }
+div { height: 40px; }
+select, ::picker(select) { appearance: base-select; }
+select { vertical-align: top; margin: 4px; }
+.big { font-size: 20px; color: rgb(0, 0, 255); }
+.icon::picker-icon { color: rgb(255, 0, 0); }
+.styled { background-color: rgb(255, 230, 160); border: 3px solid rgb(0, 140, 0); border-radius: 0; padding: 6px; }
+.styled::picker-icon { background-color: rgb(160, 200, 255); width: 14px; }
+</style>
+</head><body>
+<div><select><option>xx</option></select><select class="big"><option>xx</option></select><select class="icon"><option>x</option></select></div>
+<div><select class="styled"><option>xx</option></select><select style="width: 90px"><option>x</option></select></div>
+</body></html>

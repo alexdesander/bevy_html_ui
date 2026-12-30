@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!-- Group interact: input steps (.input) recorded with the events, states, focus and scroll offsets after each. Tab visits positive tabindex in order, then zero tabindex and natively focusable elements in tree order; negative tabindex, display: none and visibility: hidden are skipped; Shift+Tab goes back. -->
+<html><head>
+<style>
+body { margin: 0; }
+div, a, button { display: block; width: 50px; height: 20px; margin: 2px; }
+.gone { display: none; } .hidden { visibility: hidden; }
+</style>
+</head><body>
+<div id="z1" tabindex="0"></div>
+<button id="b1"></button>
+<div id="p2" tabindex="2"></div>
+<div id="n" tabindex="-1"></div>
+<a id="l" href="#x"></a>
+<div id="p1" tabindex="1"></div>
+<button id="g" class="gone"></button>
+<div id="h" class="hidden" tabindex="0"></div>
+<div class="gone"><div id="gc" tabindex="0"></div></div>
+<a id="nohref"></a>
+<div id="p1b" tabindex="1"></div>
+<div id="z2" tabindex="0"></div>
+</body></html>

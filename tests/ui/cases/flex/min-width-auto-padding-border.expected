@@ -1,0 +1,24 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 14
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; width: 100px; }\n#f > div { height: 10px; padding: 0 6px; border: 2px solid; }\n.w { width: 90px; height: 5px; }\n#a { width: 30px; }\n#b { width: 120px; box-sizing: border-box; }\n#c { overflow: hidden; }\n#d { min-width: 0; width: 100px; }\n"
+    "\n"
+  body @ 0 0 800 14
+    "\n"
+    div#f @ 0 0 100 14
+      "\n  "
+      div#a @ 0 0 46 14
+        div.w @ 8 2 90 5
+      "\n  "
+      div#b @ 46 0 106 10
+        div.w @ 54 2 90 5
+      "\n  "
+      div#c @ 152 0 16 14
+        div.w @ 160 2 90 5
+      "\n  "
+      div#d @ 168 0 16 14
+        div.w @ 176 2 90 5
+      "\n"
+    "\n\n"

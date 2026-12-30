@@ -1,0 +1,42 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; position: relative }\ndiv { position: absolute; width: 44px; height: 44px; background-color: #ddd }\n#b0 { left: 4px; top: 4px; background: url(texel.png) }\n#b1 { left: 52px; top: 4px; background: #ddd url(texel.png) 3px 5px / 20px no-repeat }\n#b2 { left: 100px; top: 4px; background: url(texel.png) 2px 2px / 6px space }\n#b3 { left: 148px; top: 4px; background: url(texel-column.png) repeat-x }\n#b4 { left: 4px; top: 52px; background: url(texel-column.png) 0 0 / 44px 32px no-repeat; image-rendering: pixelated }\n#b5 { left: 52px; top: 52px; background: #ddd url(texel-column.png) 5px 3px / 1px 8px no-repeat }\n#b6 { left: 100px; top: 52px; background: #ddd url(texel-column.png) 0 0 / 4px 4px }\n#b7 { left: 148px; top: 52px; background: #ddd url(texel-column.png) 0 0 / 2px 16px }\n#b8 { left: 4px; top: 100px; background: url(texel-row.png) repeat-y }\n#b9 { left: 52px; top: 100px; background: url(texel-row.png) 0 0 / 32px 44px no-repeat; image-rendering: pixelated }\n#b10 { left: 100px; top: 100px; background: #ddd url(texel-row.png) 5px 3px / 8px 1px no-repeat }\n#b11 { left: 148px; top: 100px; background: #ddd url(texel-row.png) 0 0 / 8px 44px }\n#b12 { left: 4px; top: 148px; background: #ddd url(texel-row.png) center / contain no-repeat; image-rendering: pixelated }\n#b13 { left: 52px; top: 148px; background: #ddd url(texel-column.png) center / cover; image-rendering: pixelated }\n#b14 { left: 100px; top: 148px; background: #ddd url(texel-row.png) round; image-rendering: pixelated }\n#b15 { left: 148px; top: 148px; background: #ddd url(texel-column.png) -0px -7px no-repeat }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#b0 @ 4 4 44 44
+    "\n"
+    div#b1 @ 52 4 44 44
+    "\n"
+    div#b2 @ 100 4 44 44
+    "\n"
+    div#b3 @ 148 4 44 44
+    "\n"
+    div#b4 @ 4 52 44 44
+    "\n"
+    div#b5 @ 52 52 44 44
+    "\n"
+    div#b6 @ 100 52 44 44
+    "\n"
+    div#b7 @ 148 52 44 44
+    "\n"
+    div#b8 @ 4 100 44 44
+    "\n"
+    div#b9 @ 52 100 44 44
+    "\n"
+    div#b10 @ 100 100 44 44
+    "\n"
+    div#b11 @ 148 100 44 44
+    "\n"
+    div#b12 @ 4 148 44 44
+    "\n"
+    div#b13 @ 52 148 44 44
+    "\n"
+    div#b14 @ 100 148 44 44
+    "\n"
+    div#b15 @ 148 148 44 44
+    "\n\n\n"

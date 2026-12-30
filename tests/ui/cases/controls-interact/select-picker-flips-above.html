@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select near the bottom of the viewport: its picker has no room below it and opens above it, ending at the select's top edge; the points hit its options and its border. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 200px; top: 540px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="t"><option>aa</option><option>bb</option><option>cc</option><option>dd</option></select>
+</body></html>

@@ -1,0 +1,36 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 400
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\n#f { display: flex; position: relative; width: 300px; height: 200px; justify-content: space-between; align-items: flex-end; }\n#f > div { position: absolute; width: 40px; height: 20px; }\n#b { align-self: center; }\n#c { align-self: flex-start; margin: 5px 7px; }\n#d { align-self: stretch; height: auto; }\n#e { margin: auto; }\n#g { display: flex; position: relative; width: 300px; height: 100px; justify-content: space-around; align-items: center; }\n#h { position: absolute; width: 40px; height: 20px; }\n#i { position: absolute; width: 40px; height: 20px; left: 5px; }\n#j { position: absolute; width: 40px; height: 20px; top: 5px; }\n#k { display: flex; position: relative; width: 300px; height: 100px; justify-content: space-evenly; flex-direction: column; align-items: center; }\n#l { position: absolute; width: 40px; height: 20px; }\n"
+    "\n"
+  body @ 0 0 800 400
+    "\n"
+    div#f @ 0 0 300 200
+      "\n  "
+      div#a @ 0 180 40 20
+      "\n  "
+      div#b @ 0 90 40 20
+      "\n  "
+      div#c @ 7 5 40 20
+      "\n  "
+      div#d @ 0 0 40 20
+      "\n  "
+      div#e @ 0 180 40 20
+      "\n"
+    "\n"
+    div#g @ 0 200 300 100
+      "\n  "
+      div#h @ 130 240 40 20
+      "\n  "
+      div#i @ 5 240 40 20
+      "\n  "
+      div#j @ 130 205 40 20
+      "\n"
+    "\n"
+    div#k @ 0 300 300 100
+      "\n  "
+      div#l @ 130 340 40 20
+      "\n"
+    "\n\n"

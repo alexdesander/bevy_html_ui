@@ -1,0 +1,16 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 6.3px; height: 4.1px; }\n#d0 { left: 0.7px; top: 0.6px; background: linear-gradient(125deg, #f00 45%, #00f 45%) 0.1px 0.3px / 1.3px 0.9px, #ccc; }\n#d1 { left: 8.6px; top: 0.6px; background: radial-gradient(circle 1.5px, #f00, #0a0 99%, #00f); }\n#d2 { left: 0.7px; top: 5.8px; background: linear-gradient(to right top, #f00, 30%, #00f) content-box, #ccc; padding: 0.35px; width: 5.6px; height: 3.4px; border: 0.5px solid rgba(0, 0, 0, 0.3); }\n#d3 { left: 8.6px; top: 5.8px; background: linear-gradient(90deg, #f00, #00f) 0.4px 0.2px / 1.1px 1.7px round no-repeat, #ccc; }\n#d4 { left: 0.7px; top: 11px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 1.1px 0.7px space, #ccc; }\n#d5 { left: 8.6px; top: 11px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 0.04px 100%, #ccc; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 0.6875 0.59375 6.296875 4.09375
+    div#d1 @ 8.59375 0.59375 6.296875 4.09375
+    div#d2 @ 0.6875 5.796875 8.28125 6.078125
+    div#d3 @ 8.59375 5.796875 6.296875 4.09375
+    div#d4 @ 0.6875 11 6.296875 4.09375
+    div#d5 @ 8.59375 11 6.296875 4.09375
+    "\n\n"

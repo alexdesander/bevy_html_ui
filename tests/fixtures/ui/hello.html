@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hello</title>
+<link rel="stylesheet" href="hello.css">
+</head>
+<body>
+<div class="panel" id="panel" data-class-tick="clock.seconds % 2 == 1">
+<h1>Hello from HTML</h1>
+<img class="landscape" src="landscape.png" alt="Mountains in the evening">
+<div class="intro">
+<p>This panel is a document styled with CSS. Seconds since start: <span id="seconds">{{clock.seconds}}</span>, cheers: <span class="count">{{clock.cheers}}</span>, fades: <span class="count">{{clock.fades}}</span></p>
+<button class="button" data-on-click="cheer(1)">Cheer</button>
+<button class="button quiet" data-on-click="cheer(-1)">Hush</button>
+</div>
+<div class="quests">
+<div class="quest" tabindex="0" data-for="quest, index : clock.quests" data-on-click="pick(index)" data-class-chosen="index == clock.chosen">{{index + 1}}. {{quest}}</div>
+</div>
+<div class="log" style="margin: 0 0 16px; font-size: 14px; color: #b8b2c8">
+<div data-for="entry, index : clock.log">{{index + 1}}. {{entry}}</div>
+</div>
+<div class="row">
+<div class="card">
+<div class="porthole"><img src="planet.png" alt="A planet with a ring"></div>
+<div class="badge">New</div>
+</div>
+<div class="card"><img class="radar" src="texture:radar" alt="Turning squares, drawn by the game"></div>
+<div class="card accent"><div class="signal" id="signal" data-style-opacity="clock.fade"><span class="light"></span>Signal</div></div>
+</div>
+<div class="toast" data-show="clock.seconds % 4 < 2" data-class-gone="clock.seconds % 4 >= 2" data-on-transitionend="faded()">A message that fades in for two seconds, then out</div>
+</div>
+</body>
+</html>

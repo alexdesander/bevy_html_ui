@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Group pictures-scrollbars: scrollbars styled with ::-webkit-scrollbar, in pictures. Track, thumb and corner styled as boxes: colors, borders and round corners. -->
+<html><head>
+<style>
+body { margin: 0; }
+div.s { position: absolute; left: 10px; top: 10px; width: 150px; height: 150px; overflow: scroll; background: #fff; }
+.s div { width: 400px; height: 400px; }
+.s::-webkit-scrollbar { width: 16px; height: 16px; }
+.s::-webkit-scrollbar-track { background: #cde; border: 2px solid #89a; }
+.s::-webkit-scrollbar-thumb { background: #469; border-radius: 6px; border: 3px solid #cde; }
+.s::-webkit-scrollbar-corner { background: #c84; }
+</style>
+</head><body>
+<div class="s"><div></div></div>
+</body></html>

@@ -1,0 +1,37 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 60px; height: 30px; }\n#d0 { left: 5px; top: 5px; background-image: radial-gradient(circle at 30% 40%, #f00, #ff0 50%, #00f); }\n#d1 { left: 71px; top: 5px; background-image: radial-gradient(ellipse at 30% 40%, #f00, #ff0 50%, #00f); }\n#d2 { left: 137px; top: 5px; background-image: radial-gradient(circle closest-side at 30% 40%, #f00, #ff0 50%, #00f); }\n#d3 { left: 5px; top: 41px; background-image: radial-gradient(closest-side at 30% 40%, #f00, #ff0 50%, #00f); }\n#d4 { left: 71px; top: 41px; background-image: radial-gradient(circle farthest-side at 30% 40%, #f00, #ff0 50%, #00f); }\n#d5 { left: 137px; top: 41px; background-image: radial-gradient(farthest-side at 30% 40%, #f00, #ff0 50%, #00f); }\n#d6 { left: 5px; top: 77px; background-image: radial-gradient(circle closest-corner at 30% 40%, #f00, #ff0 50%, #00f); }\n#d7 { left: 71px; top: 77px; background-image: radial-gradient(closest-corner at 30% 40%, #f00, #ff0 50%, #00f); }\n#d8 { left: 137px; top: 77px; background-image: radial-gradient(circle farthest-corner at 30% 40%, #f00, #ff0 50%, #00f); }\n#d9 { left: 5px; top: 113px; background-image: radial-gradient(farthest-corner at 30% 40%, #f00, #ff0 50%, #00f); }\n#d10 { left: 71px; top: 113px; background-image: radial-gradient(15px at 30% 40%, #f00, #ff0 50%, #00f); }\n#d11 { left: 137px; top: 113px; background-image: radial-gradient(10px 25px at 30% 40%, #f00, #ff0 50%, #00f); }\n#d12 { left: 5px; top: 149px; background-image: radial-gradient(20% 60% at 30% 40%, #f00, #ff0 50%, #00f); }\n#d13 { left: 71px; top: 149px; background-image: radial-gradient(circle 2em at 30% 40%, #f00, #ff0 50%, #00f); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 60 30
+    "\n"
+    div#d1 @ 71 5 60 30
+    "\n"
+    div#d2 @ 137 5 60 30
+    "\n"
+    div#d3 @ 5 41 60 30
+    "\n"
+    div#d4 @ 71 41 60 30
+    "\n"
+    div#d5 @ 137 41 60 30
+    "\n"
+    div#d6 @ 5 77 60 30
+    "\n"
+    div#d7 @ 71 77 60 30
+    "\n"
+    div#d8 @ 137 77 60 30
+    "\n"
+    div#d9 @ 5 113 60 30
+    "\n"
+    div#d10 @ 71 113 60 30
+    "\n"
+    div#d11 @ 137 113 60 30
+    "\n"
+    div#d12 @ 5 149 60 30
+    "\n"
+    div#d13 @ 71 149 60 30
+    "\n\n"

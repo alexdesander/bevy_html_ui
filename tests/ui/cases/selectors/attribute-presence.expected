@@ -1,0 +1,41 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+  body
+    "\n"
+    div [title="t"]
+      "1"
+    "\n"
+    div [data-x=""]
+      "2"
+    "\n"
+    div [data-x="v" title=""]
+      "3"
+    "\n"
+    span [data-y="Q"]
+      "4"
+    "\n\n"
+? [title]
+0/1/1
+0/1/5
+? [TITLE]
+0/1/1
+0/1/5
+? [data-x]
+0/1/3
+0/1/5
+? div[data-x]
+0/1/3
+0/1/5
+? [data-x][title]
+0/1/5
+? [ data-x ]
+0/1/3
+0/1/5
+? [data-y]
+0/1/7
+? span[DATA-Y]
+0/1/7
+? [data-z]
+? []
+! invalid

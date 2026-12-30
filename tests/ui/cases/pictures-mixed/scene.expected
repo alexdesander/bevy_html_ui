@@ -1,0 +1,28 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 10px/10px Ahem; color: #063; background: linear-gradient(#eef, #fed); }\nsection { position: absolute; width: 80px; height: 80px; background: #cde; overflow: hidden; border-radius: 16px; opacity: 0.6; }\nsection::before { content: \"\"; position: absolute; left: 4px; top: 4px; width: 30px; height: 20px; background: linear-gradient(90deg, #f00, #00f); opacity: 0.5; }\nsection::after { content: \"xx\"; position: absolute; right: 2px; bottom: 6px; color: #a00; transform: scale(1.5, 2); }\n#a { left: 10px; top: 10px; }\n#b { left: 110px; top: 10px; transform: translate(4px, 6px); }\n#c { left: 10px; top: 110px; transform: rotate(90deg); }\n#d { left: 120px; top: 120px; width: 40px; height: 40px; transform: scale(1.5); transform-origin: 0 0; }\nimg { position: absolute; left: 40px; top: 20px; width: 64px; height: 48px; opacity: 0.8; }\np { position: absolute; left: 10px; top: 34px; margin: 0; width: 40px; height: 24px; border: 8px solid #333; border-image: url(frame.png) 8 fill; }\ndiv { position: absolute; left: 12px; top: 60px; width: 30px; height: 30px; background: #fc0; box-shadow: 4px 4px 0 #000, inset 2px 2px 0 #c0c; }\n"
+    "\n"
+  body
+    "\n"
+    section#a
+      img [src="picture.png"]
+      p
+      div
+    "\n"
+    section#b
+      img [src="picture.png"]
+      p
+      div
+    "\n"
+    section#c
+      img [src="picture.png"]
+      p
+      div
+    "\n"
+    section#d
+      p
+      div
+    "\n\n"

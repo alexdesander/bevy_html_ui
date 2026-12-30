@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+html { display: inline; }
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.abs { position: absolute; }
+.fixed { position: fixed; display: inline-flex; }
+.ib { display: inline-block; }
+.none { display: none; }
+</style>
+</head><body>
+<div class="flex"><span>span</span><span class="ib">inline-block</span><span class="inline-flex">inline-flex</span><span class="none">none</span><div class="flex">flex</div></div>
+<div class="inline-flex"><span>span <span>grandchild</span></span></div>
+<span class="abs">absolute</span>
+<span class="fixed">fixed</span>
+<span class="ib">inline-block</span>
+<div class="none"><span>child of none</span></div>
+</body></html>

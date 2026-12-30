@@ -1,0 +1,27 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 55px; height: 30px; }\n#d0 { left: 5px; top: 5px; background-image: linear-gradient(to top, #000, #fff 50%, #0a4); }\n#d1 { left: 68px; top: 5px; background-image: linear-gradient(to right, #000, #fff 50%, #0a4); }\n#d2 { left: 131px; top: 5px; background-image: linear-gradient(to bottom, #000, #fff 50%, #0a4); }\n#d3 { left: 5px; top: 43px; background-image: linear-gradient(to left, #000, #fff 50%, #0a4); }\n#d4 { left: 68px; top: 43px; background-image: linear-gradient(to top left, #000, #fff 50%, #0a4); }\n#d5 { left: 131px; top: 43px; background-image: linear-gradient(to top right, #000, #fff 50%, #0a4); }\n#d6 { left: 5px; top: 81px; background-image: linear-gradient(to bottom left, #000, #fff 50%, #0a4); }\n#d7 { left: 68px; top: 81px; background-image: linear-gradient(to left bottom, #000, #fff 50%, #0a4); }\n#d8 { left: 131px; top: 81px; background-image: linear-gradient(to right bottom, #000, #fff 50%, #0a4); }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 55 30
+    "\n"
+    div#d1 @ 68 5 55 30
+    "\n"
+    div#d2 @ 131 5 55 30
+    "\n"
+    div#d3 @ 5 43 55 30
+    "\n"
+    div#d4 @ 68 43 55 30
+    "\n"
+    div#d5 @ 131 43 55 30
+    "\n"
+    div#d6 @ 5 81 55 30
+    "\n"
+    div#d7 @ 68 81 55 30
+    "\n"
+    div#d8 @ 131 81 55 30
+    "\n\n"

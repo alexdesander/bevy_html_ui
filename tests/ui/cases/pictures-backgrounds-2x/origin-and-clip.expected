@@ -1,0 +1,27 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 0
+  head
+    "\n"
+    style
+      "\nbody { margin: 0; }\ndiv { position: absolute; width: 14px; height: 14px; border: solid rgb(0 0 0 / 30%); border-width: 1px 1.5px 2.5px 2px; padding: 1.5px 1px 2px 0.5px; border-radius: 4px; }\n#d0 { left: 5px; top: 5px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% border-box border-box #ccc; }\n#d1 { left: 37px; top: 5px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% padding-box border-box #ccc; }\n#d2 { left: 69px; top: 5px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% content-box border-box #ccc; }\n#d3 { left: 5px; top: 37px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% border-box padding-box #ccc; }\n#d4 { left: 37px; top: 37px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% padding-box padding-box #ccc; }\n#d5 { left: 69px; top: 37px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% content-box padding-box #ccc; }\n#d6 { left: 5px; top: 69px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% border-box content-box #ccc; }\n#d7 { left: 37px; top: 69px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% padding-box content-box #ccc; }\n#d8 { left: 69px; top: 69px; background: linear-gradient(90deg, #f00, #00f) 0 0 / 8px 100% content-box content-box #ccc; }\n"
+    "\n"
+  body @ 0 0 800 0
+    "\n"
+    div#d0 @ 5 5 18.5 20.5
+    "\n"
+    div#d1 @ 37 5 18.5 20.5
+    "\n"
+    div#d2 @ 69 5 18.5 20.5
+    "\n"
+    div#d3 @ 5 37 18.5 20.5
+    "\n"
+    div#d4 @ 37 37 18.5 20.5
+    "\n"
+    div#d5 @ 69 37 18.5 20.5
+    "\n"
+    div#d6 @ 5 69 18.5 20.5
+    "\n"
+    div#d7 @ 37 69 18.5 20.5
+    "\n"
+    div#d8 @ 69 69 18.5 20.5
+    "\n\n"

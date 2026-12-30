@@ -1,0 +1,77 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | content: normal
+  | ::before content: none
+  | ::after content: none
+  head
+    | content: normal
+    | ::before content: none
+    | ::after content: none
+    "\n"
+    style
+      | content: normal
+      | ::before content: none
+      | ::after content: none
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem }\n#a { content: \"x\" } #a::before { content: inherit } #b { content: none } #b::before { content: normal } #c::before { content: \"a\" \"b\\\"\\\\\\a q\" } #d:before { content: \"\" } #e { content: \"a\" \"b\" } #e::after { content: none } #f::before { content: unset } #g::before { content: \"a\" } #g::before { content: bogus } #h { --s: \"v\" \"w\" } #h::before { content: var(--s) } #h::after { content: var(--none) } #i::after { content: initial } #j::before { content: 1px } #j::after { content: \"a\" none } #k::before { content: 'q' }\n"
+    "\n"
+  "\n"
+  body
+    | content: normal
+    | ::before content: none
+    | ::after content: none
+    "\n"
+    p#a
+      | content: "x"
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#b
+      | content: normal
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#c
+      | content: normal
+      | ::before content: "ab\"\\\a q"
+      | ::after content: none
+    "\n"
+    p#d
+      | content: normal
+      | ::before content: ""
+      | ::after content: none
+    "\n"
+    p#e
+      | content: "ab"
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#f
+      | content: normal
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#g
+      | content: normal
+      | ::before content: "a"
+      | ::after content: none
+    "\n"
+    p#h
+      | content: normal
+      | ::before content: "vw"
+      | ::after content: none
+    "\n"
+    p#i
+      | content: normal
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#j
+      | content: normal
+      | ::before content: none
+      | ::after content: none
+    "\n"
+    p#k
+      | content: normal
+      | ::before content: "q"
+      | ::after content: none
+    "\n\n\n"

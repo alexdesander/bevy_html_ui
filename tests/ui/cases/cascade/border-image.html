@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Every part of `border-image`, the shorthand, and the reset by `border`. -->
+<html><head>
+<style>
+body { font-size: 10px; color: rgb(1, 2, 3); }
+#p0 { border-image-source: url(tile.png); border-image-slice: 1 2 3 4 fill }
+#p1 { border-image-slice: fill 10%; border-image-width: auto 1 2px 3% }
+#p2 { border-image-slice: 10% 5 10% 5; border-image-width: 1em 2em 1em 2em; border-image-outset: 1em 2 }
+#p3 { border-image: url(tile.png) 30 round }
+#p4 { border-image: round 5 / 1px / 2 linear-gradient(currentcolor, red 1em) }
+#p5 { border-image: 5 / / 2px url(tile.png) }
+#p6 { border-image: 5 fill / 1 2 / 3px 4 space stretch }
+#p7 { border-image: url(tile.png) 5 / 5px; border: 1px solid red }
+#p8 { border-image: url(tile.png) 5 / 5px; border-top: 1px solid red; border-width: 2px }
+#p9 { border-image: none }
+#p10 { border-image: url(tile.png) 5; border-image: initial }
+#p11 { border-image: url(tile.png) 5; border-image: 5 / url(tile.png) }
+#p12 { border-image-slice: -1; border-image-width: -1px; border-image-outset: 5%; border-image-repeat: no-repeat }
+#p13 { border-image-slice: 1px; border-image-width: 1px 2px 3px 4px 5px; border-image-outset: auto; border-image-repeat: round round round }
+#p14 { border-image-slice: 1 fill 2; border-image-repeat: stretch stretch; border-image-width: 0 0px 0% 0 }
+#p15 { border-image-slice: 5 5 5 6; border-image-width: 1.5 2.25 1.5; border-image-outset: 0 1 0 2; border-image-repeat: repeat space }
+#p16 { border-image-slice: fill; border-image-source: url(tile.png), none }
+#p17 { border-image-slice: 1 2 3 fill fill; border-image: fill }
+#p18 { border-image-width: calc(1em + 2px) calc(5% + 1px); border-image-outset: calc(1em - 20px) 1vw; border-image-slice: 200% 1e9 }
+#p19 { border-image: 5 / 1px 2px / 3 4 url(tile.png) stretch repeat }
+#p20 { border-image: url(tile.png) 5 / 1px / }
+#p21 { border-image: stretch 5 stretch }
+#p22 { border-image-slice: calc(10% + 5%) 1 calc(10% - 20%) calc(1% - 1%) }
+#p23 { border-image: url(tile.png) calc(5% * 2) fill / calc(1em + 1%) }
+</style>
+</head><body>
+<p id="p0"></p>
+<p id="p1"></p>
+<p id="p2"></p>
+<p id="p3"></p>
+<p id="p4"></p>
+<p id="p5"></p>
+<p id="p6"></p>
+<p id="p7"></p>
+<p id="p8"></p>
+<p id="p9"></p>
+<p id="p10"></p>
+<p id="p11"></p>
+<p id="p12"></p>
+<p id="p13"></p>
+<p id="p14"></p>
+<p id="p15"></p>
+<p id="p16"></p>
+<p id="p17"></p>
+<p id="p18"></p>
+<p id="p19"></p>
+<p id="p20"></p>
+<p id="p21"></p>
+<p id="p22"></p>
+<p id="p23"></p>
+</body></html>

@@ -1,0 +1,12 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 5 3 790 84
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative }\nhtml { margin: 3px 5px } body { margin: 10px; border: 2px solid #000; height: 60px; background: url(leaf.png) 4px 2px / 24px, #fea } p { margin: 0; height: 20px; background: url(tile.png) right no-repeat }\n"
+    "\n"
+  "\n"
+  body @ 15 13 770 64
+    "\n"
+    p @ 17 15 766 20
+    "\n\n\n"

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem }
+div { display: flex; gap: 5px; width: 200px; margin-bottom: 10px } .a::before { content: "x" } .a::after { content: "yy"; flex: 1 } .o::before { content: "o"; order: 1 } .o::after { content: ""; order: -1; width: 12px }
+</style>
+</head>
+<body>
+<div class="a"><b>b</b></div>
+<div class="a">text</div>
+<div class="o"><b>b</b>t<i>i</i></div>
+<div class="a"></div>
+</body>
+</html>

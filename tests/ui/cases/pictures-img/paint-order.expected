@@ -1,0 +1,30 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 187
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; position: relative; font: 20px/1 Ahem }\nimg { image-rendering: pixelated; padding: 4px; background-color: #f80 }\n.b { display: block }\n.over { margin-top: -20px; width: 60px; height: 30px; background-color: rgba(0, 160, 0, 0.9) }\n.f { display: flex }\n.n { position: relative; z-index: -1 }\n.p { position: absolute; left: 110px; top: 10px }\n.q { position: absolute; left: 130px; top: 40px; width: 50px; height: 50px; background-color: rgba(0, 0, 200, 0.8) }\n"
+    "\n"
+  "\n"
+  body @ 0 0 800 187
+    "\n"
+    img.b [src="picture.png"] @ 0 0 72 56
+    "\n"
+    div.over @ 0 36 60 30
+    "\n"
+    div [style="margin-top: 5px"] @ 0 71 800 60
+      img [src="picture.png"] @ 0 71 72 56
+    "\n"
+    div.over @ 0 111 60 30
+    "\n"
+    div.f @ 0 141 800 16
+      img [src="wide.png"] @ 12 141 32 16
+      img [src="wide.png" style="margin-left: -20px; order: -1"] @ -20 141 32 16
+    "\n"
+    img.n [src="wide.png"] @ 0 157 32 16
+    "\n"
+    div.over @ 0 157 60 30
+    "\n"
+    img.p [src="picture.png"] @ 110 10 72 56
+    div.q @ 130 40 50 50
+    "\n\n\n"

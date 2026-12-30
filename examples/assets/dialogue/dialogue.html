@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dialogue</title>
+<link rel="stylesheet" href="dialogue.css">
+</head>
+<body>
+<div class="screen" data-on-click="next">
+
+  <div class="at" data-style-left="heads.moss.x + 'px'" data-style-top="heads.moss.y + 'px'">
+    <div class="bubble" data-if="talk.words | len">
+      <div class="name">Moss</div>
+      <p data-class-said="talk.said"><span class="{{word.tone}}" data-for="word : talk.words"><i data-for="letter : word.letters" data-style-animation-delay="letter.at + 's, ' + letter.at * -4 + 's'">{{letter.text}}</i></span></p>
+    </div>
+  </div>
+
+  <div class="at" data-style-left="heads.pip.x + 'px'" data-style-top="heads.pip.y + 'px'">
+    <div class="replies">
+      <button data-for="reply, index : talk.replies" data-on-click="reply(index)" data-stop-click data-style-animation-delay="index * 0.09 + 's'"><b>{{index + 1}}</b>{{reply ? reply : '…'}}</button>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

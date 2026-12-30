@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<!-- A customizable select: a click opens its picker, the pointer moving over the options hovers them, and a click on an option picks it, firing `input` and `change`, and closes the picker; a click on a disabled option does nothing. -->
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+html { font: 10px/1 Ahem; }
+body { margin: 0; }
+select, ::picker(select) { appearance: base-select; }
+select { position: absolute; left: 20px; top: 20px; margin: 0; width: 60px; height: 24px; font: inherit; }
+</style>
+</head><body>
+<select id="s"><option>aa</option><option>bbbb</option><option disabled>c</option><option>dd</option></select>
+</body></html>

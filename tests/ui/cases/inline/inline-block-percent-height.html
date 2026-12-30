@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; }
+div { width: 100px; margin-bottom: 5px; }
+i { display: inline-block; width: 20px; height: 50%; }
+</style>
+</head><body>
+<div style="height: 60px">a<i></i></div>
+<div>a<i></i></div>
+<div style="height: 60px; padding: 5px; box-sizing: border-box">a<i style="height: 100%">b</i></div>
+<div style="height: 60px"><p style="margin: 0; height: 50%">a<i></i></p></div>
+<div style="height: 60px; max-height: 40px">a<i style="height: auto; min-height: 100%"></i></div>
+<div style="min-height: 60px">a<i style="max-height: 50%; height: 30px"></i></div>
+<div style="display: flex; height: 60px"><span>a<i></i></span></div>
+</body></html>

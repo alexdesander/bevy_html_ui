@@ -1,0 +1,72 @@
+[package]
+name = "bevy_html_ui-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+bevy_html_ui = { path = "..", default-features = false }
+bevy_reflect = "0.20"
+font-test-data = "0.10"
+libfuzzer-sys = "0.4"
+
+[workspace]
+
+[[bin]]
+name = "ui_html"
+path = "fuzz_targets/ui_html.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_css"
+path = "fuzz_targets/ui_css.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_layout"
+path = "fuzz_targets/ui_layout.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_mutate"
+path = "fuzz_targets/ui_mutate.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_expr"
+path = "fuzz_targets/ui_expr.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_bind"
+path = "fuzz_targets/ui_bind.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_interact"
+path = "fuzz_targets/ui_interact.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ui_motion"
+path = "fuzz_targets/ui_motion.rs"
+test = false
+doc = false
+bench = false

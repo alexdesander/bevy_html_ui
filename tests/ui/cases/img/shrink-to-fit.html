@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+@font-face { font-family: Ahem; src: url(ahem.ttf); }
+body { margin: 0; font: 20px/1 Ahem; width: 400px; }
+.c { display: inline-block; vertical-align: top; border: 1px solid; margin: 0 5px 5px 0; }
+img { vertical-align: top; }
+.b { display: block; }
+.abs { position: absolute; border: 1px solid; }
+</style>
+</head><body>
+<div><div class="c"><img src="picture.png"></div><div class="c"><img src="picture.png" class="b"></div></div>
+<div><div class="c"><img src="picture.png" style="width: 100%"></div><div class="c"><img src="picture.png" class="b" style="width: 50%"></div><div class="c">aa<img src="picture.png" class="b" style="width: 100%">b</div></div>
+<div><div class="c"><img src="picture.png" style="max-width: 100%"></div><div class="c"><img src="picture.png" class="b" style="max-width: 50%"></div></div>
+<div><div class="c"><img src="picture.png" class="b" style="height: 24px"></div><div class="c"><img src="picture.png" class="b" style="max-height: 24px"></div><div class="c"><img src="picture.png" class="b" style="height: 50%"></div></div>
+<div style="width: 50px"><div class="c"><img src="picture.png" style="width: 100%"></div><div class="c"><img src="picture.png" class="b" style="max-width: 100%"></div><div class="c">a<img src="picture.png">a</div></div>
+<div style="width: 30px"><div class="c"><img src="picture.png" class="b"></div><div class="c"><img src="picture.png" class="b" style="width: calc(50% + 10px)"></div><div class="c"><img src="picture.png" style="max-width: 100%; min-width: 20px"></div></div>
+<div style="position: relative; height: 120px"><div class="abs"><img src="picture.png" style="width: 100%"></div><div class="abs" style="left: 100px"><img src="picture.png" class="b" style="padding: 10%"></div><div class="abs" style="left: 200px; height: 100px"><img src="picture.png" class="b" style="height: 100%"></div></div>
+<div><div class="c" style="max-width: 40px"><img src="picture.png" style="max-width: 100%"></div><div class="c" style="width: 40px"><img src="picture.png" style="width: 100%; height: auto"></div></div>
+</body></html>

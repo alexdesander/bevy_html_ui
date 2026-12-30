@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head>
+<style>
+body { color: rgb(1, 1, 1); }
+.a { color: var(--missing, rgb(2, 2, 2)); }
+.b { color: var(--missing, var(--also-missing, rgb(3, 3, 3))); }
+.c { --c: rgb(4, 4, 4); color: var(--c, rgb(5, 5, 5)); }
+.d { padding-left: var(--missing, 6px); }
+.e { padding-left: var(--missing); color: var(--missing); }
+.f { --f: var(--missing, 7px); padding-left: var(--f); }
+</style>
+</head><body>
+<p class="a">a</p>
+<p class="b">b</p>
+<p class="c">c</p>
+<p class="d">d</p>
+<p class="e">e</p>
+<p class="f">f</p>
+</body></html>

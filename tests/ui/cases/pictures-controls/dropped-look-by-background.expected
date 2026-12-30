@@ -1,0 +1,63 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 154
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; background: white; }\ndiv { height: 22px; }\ninput, button, select { font: 10px Ahem; margin: 2px 4px; vertical-align: top; color: rgb(0, 0, 0); }\n.r0 * { background-image: linear-gradient(rgb(255, 200, 0), rgb(0, 120, 255)) }\n.r1 * { background-position-x: 0% }\n.r2 * { background-position-y: 0% }\n.r3 * { background-size: auto }\n.r4 * { background-origin: padding-box }\n.r5 * { background-clip: border-box }\n.r6 * { box-shadow: 0 0 0 2px rgb(255, 0, 0) }\n"
+    "\n"
+  body @ 0 0 800 154
+    "\n"
+    div.r0 @ 0 0 800 22
+      button @ 4 2 36 16
+        "ab" @ 12 5 20 10
+      input [size="3" value="x"] @ 48 2 38 16
+      select @ 94 2 42 14
+        option
+          "xx"
+    "\n"
+    div.r1 @ 0 22 800 22
+      button @ 4 24 36 16
+        "ab" @ 12 27 20 10
+      input [size="3" value="x"] @ 48 24 38 16
+      select @ 94 24 42 14
+        option
+          "xx"
+    "\n"
+    div.r2 @ 0 44 800 22
+      button @ 4 46 36 16
+        "ab" @ 12 49 20 10
+      input [size="3" value="x"] @ 48 46 38 16
+      select @ 94 46 42 14
+        option
+          "xx"
+    "\n"
+    div.r3 @ 0 66 800 22
+      button @ 4 68 36 16
+        "ab" @ 12 71 20 10
+      input [size="3" value="x"] @ 48 68 38 16
+      select @ 94 68 42 14
+        option
+          "xx"
+    "\n"
+    div.r4 @ 0 88 800 22
+      button @ 4 90 36 16
+        "ab" @ 12 93 20 10
+      input [size="3" value="x"] @ 48 90 38 16
+      select @ 94 90 42 14
+        option
+          "xx"
+    "\n"
+    div.r5 @ 0 110 800 22
+      button @ 4 112 36 16
+        "ab" @ 12 115 20 10
+      input [size="3" value="x"] @ 48 112 38 16
+      select @ 94 112 42 14
+        option
+          "xx"
+    "\n"
+    div.r6 @ 0 132 800 22
+      input [size="3" value="x"] @ 4 134 38 16
+      select @ 50 134 42 14
+        option
+          "xx"
+    "\n\n"

@@ -1,0 +1,207 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 30
+  | color: rgb(0, 0, 0)
+  head
+    | color: rgb(0, 0, 0)
+    "\n"
+    style
+      | color: rgb(0, 0, 0)
+      "\n@keyframes tint { to { color: rgb(200, 200, 200); } }\nbody { margin: 0; }\ndiv { width: 10px; height: 10px; }\n#p { color: rgb(0, 0, 0); transition: color 1s linear; }\n#p.on { color: rgb(200, 200, 200); }\n#c { transition: all 500ms linear; }\n#s { transition: color 2s linear; }\n#q { color: rgb(0, 0, 0); }\n#q.on { animation: tint 1s linear; }\n#d { transition: all 500ms linear; }\n#r { color: rgb(0, 0, 0); }\n#r.on { color: rgb(200, 200, 200); }\n#t { transition: color 500ms linear; }\n"
+    "\n"
+  body @ 0 0 800 30
+    | color: rgb(0, 0, 0)
+    "\n"
+    div#p @ 0 0 10 10
+      | color: rgb(0, 0, 0)
+      div#c @ 0 0 10 10
+        | color: rgb(0, 0, 0)
+      div#s @ 0 10 10 10
+        | color: rgb(0, 0, 0)
+    div#q @ 0 10 10 10
+      | color: rgb(0, 0, 0)
+      div#d @ 0 10 10 10
+        | color: rgb(0, 0, 0)
+    div#r @ 0 20 10 10
+      | color: rgb(0, 0, 0)
+      div#t @ 0 20 10 10
+        | color: rgb(0, 0, 0)
+    "\n\n"
+steps:
+- load
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/1 color: rgb(0, 0, 0)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3/0 color: rgb(0, 0, 0)
+- class #p +on
+  event transitionrun 0/1/1 color 0
+  event transitionstart 0/1/1 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/1 color: rgb(0, 0, 0)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3/0 color: rgb(0, 0, 0)
+- class #q +on
+  event animationstart 0/1/2 tint 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/1 color: rgb(0, 0, 0)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(0, 0, 0)
+  | 0/1/3/0 color: rgb(0, 0, 0)
+- class #r +on
+  event transitionrun 0/1/3/0 color 0
+  event transitionstart 0/1/3/0 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(0, 0, 0)
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/1 color: rgb(0, 0, 0)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(0, 0, 0)
+- wait 250
+  event transitionrun 0/1/1/1 color 0
+  event transitionstart 0/1/1/1 color 0
+  event transitionrun 0/1/1/0 color 0
+  event transitionstart 0/1/1/0 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(50, 50, 50)
+  | 0/1/1/0 color: rgb(0, 0, 0)
+  | 0/1/1/1 color: rgb(0, 0, 0)
+  | 0/1/2 color: rgb(50, 50, 50)
+  | 0/1/2/0 color: rgb(50, 50, 50)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(100, 100, 100)
+- wait 250
+  event transitionend 0/1/3/0 color 0.5
+  event transitionrun 0/1/2/0 color 0
+  event transitionstart 0/1/2/0 color 0
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(100, 100, 100)
+  | 0/1/1/0 color: rgb(100, 100, 100)
+  | 0/1/1/1 color: rgb(25, 25, 25)
+  | 0/1/2 color: rgb(100, 100, 100)
+  | 0/1/2/0 color: rgb(50, 50, 50)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(200, 200, 200)
+- wait 100
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(120, 120, 120)
+  | 0/1/1/0 color: rgb(140, 140, 140)
+  | 0/1/1/1 color: rgb(35, 35, 35)
+  | 0/1/2 color: rgb(120, 120, 120)
+  | 0/1/2/0 color: rgb(40, 40, 40)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(200, 200, 200)
+- wait 400
+  event transitionend 0/1/1 color 1
+  event transitionend 0/1/1/0 color 0.5
+  event transitionend 0/1/2/0 color 0.5
+  event animationend 0/1/2 tint 1
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(200, 200, 200)
+  | 0/1/1/0 color: rgb(200, 200, 200)
+  | 0/1/1/1 color: rgb(75, 75, 75)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(200, 200, 200)
+- wait 1000
+  :hover
+  :active
+  :focus
+  :focus-visible
+  :focus-within
+  activeElement 0/1
+  | 0 color: rgb(0, 0, 0)
+  | 0/0 color: rgb(0, 0, 0)
+  | 0/0/1 color: rgb(0, 0, 0)
+  | 0/1 color: rgb(0, 0, 0)
+  | 0/1/1 color: rgb(200, 200, 200)
+  | 0/1/1/0 color: rgb(200, 200, 200)
+  | 0/1/1/1 color: rgb(175, 175, 175)
+  | 0/1/2 color: rgb(0, 0, 0)
+  | 0/1/2/0 color: rgb(0, 0, 0)
+  | 0/1/3 color: rgb(200, 200, 200)
+  | 0/1/3/0 color: rgb(200, 200, 200)

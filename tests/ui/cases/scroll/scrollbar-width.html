@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Group scroll: scroll containers laid out with classic scrollbars. scrollbar-width: thin scrollbars take 10 px, none take none, auto 15 px. -->
+<html><head>
+<style>
+body { margin: 0; }
+.s { overflow: scroll; width: 100px; height: 60px; border: 1px solid #000; margin: 4px; }
+.s > div { width: 100%; height: 100%; background: #888; }
+#thin { scrollbar-width: thin; }
+#none { scrollbar-width: none; }
+#auto-thin { overflow: auto; scrollbar-width: thin; }
+.tall { height: 200px; }
+</style>
+</head><body>
+<div class="s" id="auto"><div></div></div>
+<div class="s" id="thin"><div></div></div>
+<div class="s" id="none"><div></div></div>
+<div class="s" id="auto-thin"><div class="tall"></div></div>
+</body></html>

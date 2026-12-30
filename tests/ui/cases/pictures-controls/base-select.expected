@@ -1,0 +1,28 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 80
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nhtml { font: 10px Ahem; }\nbody { margin: 0; background: white; color: rgb(0, 0, 0); }\ndiv { height: 40px; }\nselect, ::picker(select) { appearance: base-select; }\nselect { vertical-align: top; margin: 4px; }\n.big { font-size: 20px; color: rgb(0, 0, 255); }\n.icon::picker-icon { color: rgb(255, 0, 0); }\n.styled { background-color: rgb(255, 230, 160); border: 3px solid rgb(0, 140, 0); border-radius: 0; padding: 6px; }\n.styled::picker-icon { background-color: rgb(160, 200, 255); width: 14px; }\n"
+    "\n"
+  body @ 0 0 800 80
+    "\n"
+    div @ 0 0 800 40
+      select @ 4 4 43.59375 24
+        option
+          "xx"
+      select.big @ 55.59375 4 85.1875 32
+        option
+          "xx"
+      select.icon @ 148.78125 4 33.59375 24
+        option
+          "x"
+    "\n"
+    div @ 0 40 800 40
+      select.styled @ 4 44 57 28
+        option
+          "xx"
+      select [style="width: 90px"] @ 69 44 90 24
+        option
+          "x"
+    "\n\n"

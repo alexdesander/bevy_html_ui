@@ -1,0 +1,53 @@
+# chromium 158.0.8127.36 viewport 800x600
+html @ 0 0 800 650
+  head
+    "\n"
+    style
+      "\n@font-face { font-family: Ahem; src: url(ahem.ttf); }\nbody { margin: 0; font: 20px/1 Ahem; width: 400px; }\n.f { display: flex; width: 300px; margin-bottom: 5px; }\n"
+    "\n"
+  body @ 0 0 400 645
+    "\n"
+    div.f [style="height: 60px"] @ 0 0 300 60
+      img [src="wide.png"] @ 0 0 180 60
+      img [src="picture.png"] @ 180 0 80 60
+    "\n"
+    div.f [style="height: 60px; align-items: flex-start"] @ 0 65 300 60
+      img [src="wide.png"] @ 0 65 24 8
+      img [src="picture.png"] @ 24 65 64 48
+    "\n"
+    div.f [style="height: 60px; width: 100px"] @ 0 130 100 60
+      img [src="wide.png"] @ 0 130 180 60
+      img [src="picture.png" style="min-width: 0"] @ 180 130 0 60
+    "\n"
+    div.f [style="height: 60px; flex-wrap: wrap"] @ 0 195 300 60
+      img [src="wide.png"] @ 0 195 24 60
+      img [src="picture.png"] @ 24 195 64 60
+    "\n"
+    div.f [style="height: 60px"] @ 0 260 300 60
+      img [src="wide.png" style="height: 50%"] @ 0 260 90 30
+      img [src="picture.png" style="max-height: 30px"] @ 90 260 40 30
+      img [src="leaf.png" style="min-height: 70px"] @ 130 260 70 70
+    "\n"
+    div.f [style="height: 60px"] @ 0 325 300 60
+      img [src="wide.png" style="padding: 5px 3px"] @ 0 325 156 60
+      img [src="picture.png" style="padding: 5px 3px; border: 1px solid; box-sizing: border-box"] @ 156 325 72 60
+    "\n"
+    div.f [style="height: 60px"] @ 0 390 300 60
+      img [src="wide.png" style="margin: 5px auto"] @ 58 395 150 50
+      img [src="wide.png" style="margin: auto 5px"] @ 271 416 24 8
+    "\n"
+    div.f [style="height: 60px"] @ 0 455 300 60
+      img [src="wide.png" style="max-width: 50px"] @ 0 455 50 60
+      img [src="leaf.png" style="flex-basis: 10px"] @ 50 455 60 60
+      img [src="leaf.png" style="flex: 1 1 0; min-width: 0"] @ 110 455 190 60
+    "\n"
+    div.f [style="min-height: 60px"] @ 0 520 300 60
+      img [src="wide.png"] @ 0 520 24 60
+      img [src="leaf.png"] @ 24 520 16 60
+    "\n"
+    div.f [style="height: 60px"] @ 0 585 300 60
+      div [style="display: flex"] @ 0 585 180 60
+        img [src="wide.png"] @ 0 585 180 60
+      div [style="display: flex; align-self: flex-start"] @ 180 585 24 8
+        img [src="wide.png"] @ 180 585 24 8
+    "\n\n"

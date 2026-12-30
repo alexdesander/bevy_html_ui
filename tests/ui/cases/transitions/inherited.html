@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Children with transitions under a parent whose inherited color changes: under #p (a 1s transition) #c with transition: all 500ms and #s with transition: color 2s; under #q (a 1s keyframes animation of color, no transition) #d with transition: all 500ms; under #r (no transition) #t with transition: color 500ms. -->
+<html><head>
+<style>
+@keyframes tint { to { color: rgb(200, 200, 200); } }
+body { margin: 0; }
+div { width: 10px; height: 10px; }
+#p { color: rgb(0, 0, 0); transition: color 1s linear; }
+#p.on { color: rgb(200, 200, 200); }
+#c { transition: all 500ms linear; }
+#s { transition: color 2s linear; }
+#q { color: rgb(0, 0, 0); }
+#q.on { animation: tint 1s linear; }
+#d { transition: all 500ms linear; }
+#r { color: rgb(0, 0, 0); }
+#r.on { color: rgb(200, 200, 200); }
+#t { transition: color 500ms linear; }
+</style>
+</head><body>
+<div id="p"><div id="c"></div><div id="s"></div></div><div id="q"><div id="d"></div></div><div id="r"><div id="t"></div></div>
+</body></html>

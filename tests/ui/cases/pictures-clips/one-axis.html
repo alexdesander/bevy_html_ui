@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- One axis clipped on boxes with round corners. -->
+<html><head>
+<style>
+body { margin: 0; }
+div { position: absolute; }
+.f { left: -5px; top: -5px; width: 90px; height: 75px; background: #06c; }
+#a { left: 10px; top: 20px; width: 70px; height: 60px; border-radius: 25px; overflow-x: clip; }
+#b { left: 110px; top: 20px; width: 50px; height: 50px; border: 5px solid #333; border-radius: 25px; overflow-y: clip; }
+#c { left: 10px; top: 120px; width: 70px; height: 60px; border-radius: 25px; overflow: clip hidden; }
+</style>
+</head><body>
+<div id="a"><div class="f"></div></div>
+<div id="b"><div class="f"></div></div>
+<div id="c"><div class="f"></div></div>
+</body></html>

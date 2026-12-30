@@ -1,0 +1,14 @@
+[package]
+name = "ui-fixtures"
+version = "0.0.0"
+publish = false
+edition = "2024"
+description = "Records Chromium's tree, boxes and pictures for the UI test cases"
+
+[dependencies]
+font-test-data = "0.10"
+# Only to tell which cases bevy_html_ui's parser rejects (`--strict` refuses them).
+bevy_html_ui = { path = "../..", default-features = false }
+# Compare pictures by their pixels.
+png = { version = "0.18", default-features = false }
+serde_json = { version = "1", features = ["float_roundtrip"] }

@@ -1,0 +1,17 @@
+click 28 13
+click 18 13 2
+click 18 33 3
+click 18 53
+down 18 53 left 2
+move 38 93
+up 38 93
+click 18 53 3
+click 18 73 3
+click 18 93 3
+down 23 13
+move 43 53
+move 8 93
+up 8 93
+down 18 13 left 3
+move 38 93
+up 38 93

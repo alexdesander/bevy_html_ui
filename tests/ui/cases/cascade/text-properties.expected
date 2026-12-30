@@ -1,0 +1,86 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | text-align: start
+  | white-space: normal
+  | vertical-align: baseline
+  | text-decoration-line: none
+  | letter-spacing: normal
+  | word-spacing: 0px
+  head
+    | text-align: start
+    | white-space: normal
+    | vertical-align: baseline
+    | text-decoration-line: none
+    | letter-spacing: normal
+    | word-spacing: 0px
+    "\n"
+    style
+      | text-align: start
+      | white-space: normal
+      | vertical-align: baseline
+      | text-decoration-line: none
+      | letter-spacing: normal
+      | word-spacing: 0px
+      "\nbody { font-size: 10px; }\n.a { text-align: center; white-space: nowrap; vertical-align: middle; text-decoration: underline line-through; letter-spacing: 0; word-spacing: 0; }\n.b { text-align: right; white-space: pre-wrap; vertical-align: top; text-decoration: none; letter-spacing: 0.5em; word-spacing: -2px; }\n.c { text-align: justify; white-space: pre-line; vertical-align: bottom; text-decoration: line-through; letter-spacing: normal; word-spacing: normal; }\n.d { text-align: end; white-space: pre; letter-spacing: -1px; word-spacing: 1em; }\n.e { text-align: left; }\n"
+    "\n"
+  body
+    | text-align: start
+    | white-space: normal
+    | vertical-align: baseline
+    | text-decoration-line: none
+    | letter-spacing: normal
+    | word-spacing: 0px
+    "\n"
+    div.a
+      | text-align: center
+      | white-space: nowrap
+      | vertical-align: middle
+      | text-decoration-line: underline line-through
+      | letter-spacing: normal
+      | word-spacing: 0px
+      "a "
+      span
+        | text-align: center
+        | white-space: nowrap
+        | vertical-align: baseline
+        | text-decoration-line: none
+        | letter-spacing: normal
+        | word-spacing: 0px
+        "inherits"
+    "\n"
+    div.b
+      | text-align: right
+      | white-space: pre-wrap
+      | vertical-align: top
+      | text-decoration-line: none
+      | letter-spacing: 5px
+      | word-spacing: -2px
+      "b"
+    "\n"
+    div.c
+      | text-align: justify
+      | white-space: pre-line
+      | vertical-align: bottom
+      | text-decoration-line: line-through
+      | letter-spacing: normal
+      | word-spacing: 0px
+      "c"
+    "\n"
+    div.d
+      | text-align: end
+      | white-space: pre
+      | vertical-align: baseline
+      | text-decoration-line: none
+      | letter-spacing: -1px
+      | word-spacing: 10px
+      "d"
+    "\n"
+    div.e
+      | text-align: left
+      | white-space: normal
+      | vertical-align: baseline
+      | text-decoration-line: none
+      | letter-spacing: normal
+      | word-spacing: 0px
+      "e"
+    "\n\n"

@@ -1,0 +1,29 @@
+# chromium 158.0.8127.36 viewport 800x600
+html
+  | display: block
+  head
+    | display: none
+    "\n"
+    style
+      | display: none
+      "\n.shown { display: block; }\n.flex { display: flex; }\n"
+    "\n"
+  body
+    | display: block
+    "\n"
+    div [hidden=""]
+      | display: none
+      "hidden"
+    "\n"
+    div.shown [hidden=""]
+      | display: block
+      "shown"
+    "\n"
+    span.flex [hidden=""]
+      | display: flex
+      "flex"
+    "\n"
+    p [hidden="hidden"]
+      | display: none
+      "p"
+    "\n\n"

@@ -59,7 +59,7 @@ The numbers leave out JavaScript and assets, and `wasm-opt` was not used. Of the
 
 This profile trades speed for size: the HUD then takes 92 µs on WebGL2 and 100 µs on WebGPU.
 
-The examples are not tuned for size, and also contain 3D rendering. The menu takes 86.0 MB on WebGL2 (13.5 MB with gzip) and 82.3 MB on WebGPU (12.3 MB).
+The examples are not tuned for size, and also contain 3D rendering. The menu takes 94.0 MB on WebGL2 (14.9 MB with gzip) and 90.3 MB on WebGPU (13.7 MB).
 
 ## Measuring
 

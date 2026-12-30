@@ -2,7 +2,7 @@
 
 This project follows [semantic versioning](https://semver.org). Before 1.0, a new minor version can break your code.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-30)
 
 The first release, for Bevy 0.20.
 

@@ -1,5 +1,7 @@
 # bevy_html_ui
 
+> **AI disclosure:** This crate, including its tests and docs, was largely developed by AI. It is carefully designed and very well tested, with more than 1,600 automated tests and pictures compared with Chromium's.
+
 Write your game's UI in HTML and CSS, and bind it to Bevy resources and components.
 
 ![Items are dragged from a chest into a bag, with tooltips and stacks that merge](docs/images/inventory.gif)
